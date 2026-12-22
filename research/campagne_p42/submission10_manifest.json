@@ -1,0 +1,25 @@
+{
+  "recipe": "S9 on firm; 0.5 S9 + 0.5 P42 full on negotiable",
+  "local_oof_mae": 3.167287333409593,
+  "full_fit_fold_convention": 1,
+  "market_seed": 220419,
+  "ridge_seed": 220456,
+  "train_rows": 5000,
+  "test_rows": 3000,
+  "test_firm": 736,
+  "diagnostics": {
+    "recording": "Fit passed its gradient checks before a manifest-only NameError."
+  },
+  "seconds": 0.08914679998997599,
+  "resumed_archive": true,
+  "sha256": {
+    "submissions/submission10_blend_s9_p42.csv": "07b4817a8f217f4880e36fa648e729fc21c6aa32e8bf45c8f0cc63369ed8381b",
+    "research/campagne_p42/submission10_predictions.npz": "f8672ae83c5b6b0292f21b674924fc0e9aea992f8c77b6e4ba3af288537f419d",
+    "research/campagne_p42/prepare_submission.py": "e558b40ac8d468d94367e5e8b519bdc65595321dba0b029bec60c752d72accf2",
+    "submissions/submission9_blend_p26.csv": "391decc7f006f5fdc766e65a2b95bd3c1cc3cd4f7e79eaab5b6f3fbca0f0f162",
+    "data/test.csv": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research/campagne_p42/model.py": "39c3a45aa90bed8c7c452accc1588545d0e9f4d7146491332978ace0ea47b167",
+    "research/campagne_p42/manifest.json": "3de152aeec7e3bf7927b0243429670a1c599f42239651e503f64b45d7be059c8"
+  }
+}

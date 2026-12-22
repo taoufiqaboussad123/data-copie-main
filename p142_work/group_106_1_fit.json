@@ -1,0 +1,53 @@
+{
+  "fusion_smooth_masked": {
+    "converged": true,
+    "slopes": [
+      0.8724186986852612,
+      0.09706033503904783,
+      0.0
+    ],
+    "objective": 0.406520451795971
+  },
+  "standalone_smooth_masked": {
+    "converged": true,
+    "slopes": [
+      1.059223815432801,
+      0.01711456642660838
+    ],
+    "objective": 0.4212785450413512
+  },
+  "fusion_smooth_marginal": {
+    "converged": true,
+    "slopes": [
+      0.8672158040917771,
+      0.10455345552587453,
+      0.0
+    ],
+    "objective": 0.4064012776228606
+  },
+  "standalone_smooth_marginal": {
+    "converged": true,
+    "slopes": [
+      1.054705278985349,
+      0.019716534229437838
+    ],
+    "objective": 0.4202694196003897
+  },
+  "fusion_hgb_masked": {
+    "converged": true,
+    "slopes": [
+      0.8381984266185473,
+      0.13288955811725353,
+      0.0
+    ],
+    "objective": 0.405824590413613
+  },
+  "standalone_hgb_masked": {
+    "converged": true,
+    "slopes": [
+      0.979184836614505,
+      0.0
+    ],
+    "objective": 0.4114867394849664
+  }
+}

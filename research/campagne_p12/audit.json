@@ -1,0 +1,22 @@
+{
+  "entrees": {
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research/campagne_p9/lambda12_oof_predictions.npz": "402af186c15c2b9ba83ff1a5d1b5904bd15a5e155d19eb6724513180b8c7f34c",
+    "research/campagne_p10/rank2_full_oof_predictions.npz": "7061b629abc63ac03aab5fad30675ad576bea708de4d491e290ab586a5db33d3",
+    "submissions/submission5_decote_net_20261213.csv": "eb1240c1773aa6be554380bf872b6bad19db96cfab9d8fba3d8577303c2bbd92",
+    "submissions/submission_p10_rank2_decote_net_20261214.csv": "32e1ee2614d0f2c62dc5aede367390effe5f7ce921f644812cce64a837d5d462"
+  },
+  "seed": 947123,
+  "tirages": 5000,
+  "seed_bootstrap": 120026,
+  "optimum_descriptif_S5": 0.4968834452694638,
+  "mae_optimum": 3.159032477651312,
+  "frequences_minimum_grille": {
+    "S5": 0.0,
+    "75_25": 0.0084,
+    "50_50": 0.8108,
+    "25_75": 0.1808,
+    "S6": 0.0
+  },
+  "marge_simultanee_95": 0.023152608577977882
+}

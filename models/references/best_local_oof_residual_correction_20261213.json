@@ -1,0 +1,32 @@
+{
+  "candidate": "market_gap_hgb_plus_oof_hgb_residual_correction",
+  "reference_type": "reproducible_cross_validation_candidate_recipe_not_full_data_fitted_bundle",
+  "mean_cv_mae": 3.293804317810519,
+  "protocol_mae": {
+    "KFold_42": 3.2836492589847803,
+    "KFold_2025": 3.301765703194881,
+    "GroupKFold_seller": 3.2959979912518946
+  },
+  "residual_model": {
+    "loss": "quantile",
+    "quantile": 0.5,
+    "max_iter": 120,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 45,
+    "learning_rate": 0.04,
+    "l2_regularization": 8
+  },
+  "base_model_parameters_source": "kit/research_features.py::HGB_PARAMS",
+  "training_recipe": "kit/research_oof_residual_correction.py",
+  "outer_validation_reproduction_and_audit": "kit/research_missingness_local_20261213.py",
+  "results": "models/oof_residual_correction_results_20261213.json",
+  "nested_validation_results": "models/missingness_local_results_20261213.json",
+  "external_data_used": false,
+  "n_messages_used_as_predictor": false,
+  "kaggle_submission_created": false,
+  "sha256": {
+    "research_oof_residual_correction.py": "728a89dcbbd8aacc933a22ff2ca3f5c5f888c7f3b459c512a46d7634a8721b9a",
+    "research_missingness_local_20261213.py": "a19a6197b2b270c788cd80ac7560c3c46ef355b2519d0c70b0abcf1d0193a488",
+    "missingness_local_results_20261213.json": "0a9b23645ad03f95d6e57fb801c119f09df188f017c71c431bbd9b80e8f4ba67"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "reference_status": "official_kaggle_reference",
+  "submitted_on": "2026-12-14",
+  "model": "decote_net",
+  "kaggle_score_mae": 3.07324,
+  "kaggle_rank": 8,
+  "total_submissions_after_upload": 5,
+  "previous_best_kaggle_score_mae": 3.31446,
+  "kaggle_improvement_percent": 7.28,
+  "confirmed_local_mae": 3.20607,
+  "artifacts": {
+    "model_bundle": {
+      "path": "models/decote_net_submission5_20261213.joblib",
+      "sha256": "17f382e3e94cf3e7ccdb833074d71cea2077a5392b2da8821b951e827444a4b8",
+      "bytes": 2785495
+    },
+    "model_metadata": {
+      "path": "models/decote_net_submission5_20261213.json",
+      "sha256": "c0497701e32449402181f12e9495100df73c77dd504ad82a484f165a03e67941",
+      "bytes": 3933
+    },
+    "submission_csv": {
+      "path": "submissions/submission5_decote_net_20261213.csv",
+      "sha256": "eb1240c1773aa6be554380bf872b6bad19db96cfab9d8fba3d8577303c2bbd92",
+      "bytes": 61789
+    }
+  },
+  "validation": {
+    "protocol": "confirmation_p3",
+    "partitions": [731, 1907],
+    "local_mae": 3.20607
+  },
+  "rules": {
+    "official_challenge_data_only": true,
+    "external_data": false,
+    "pretrained_models": false
+  },
+  "notes": "Score, rank, and submission count reported by the team. This manifest points to the original model and CSV; neither artifact was copied, moved, or modified."
+}

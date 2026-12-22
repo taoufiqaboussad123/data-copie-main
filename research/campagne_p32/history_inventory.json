@@ -1,0 +1,79 @@
+{
+  "scope": [
+    "kit",
+    "research",
+    "notebooks"
+  ],
+  "matches": [
+    {
+      "path": "kit/append_advanced_results_to_notebook.py",
+      "lines": [
+        50
+      ],
+      "sha256": "f1674a72fee5b4cf79bc3f73b80e58d509842daa45d3ac51957413fac255db9d"
+    },
+    {
+      "path": "kit/research_advanced_candidates.py",
+      "lines": [
+        14,
+        95,
+        103,
+        113,
+        127,
+        182,
+        184,
+        201,
+        207,
+        211,
+        212
+      ],
+      "sha256": "0ff22499b93e13c497148add2dc3c7219eb14246263921693d028066e6459c57"
+    },
+    {
+      "path": "kit/research_expert_algorithms.py",
+      "lines": [
+        9,
+        28,
+        36,
+        79,
+        83,
+        84
+      ],
+      "sha256": "a72f41f15f95fa7bfcc5743569bb145d167c232ffe000489274e2a694563dc5a"
+    },
+    {
+      "path": "research/HANDOVER.md",
+      "lines": [
+        52
+      ],
+      "sha256": "bc8ba6f8b59766caffd1831923f3edadecbdc9b410e4dc0fa7f09fc4297788f5"
+    },
+    {
+      "path": "research/audit_20261213/PLAN.md",
+      "lines": [
+        38,
+        39
+      ],
+      "sha256": "e96f28b517bd2b209a53113e8a022e4f25a008752797c2e8af9523276e5d4e27"
+    },
+    {
+      "path": "notebooks/mae_model_improvement.ipynb",
+      "lines": [
+        12,
+        14,
+        25,
+        26,
+        90,
+        103,
+        118,
+        227,
+        306,
+        432,
+        451,
+        454,
+        539
+      ],
+      "sha256": "c2a60eaa5a2ba6f3b6575f76a82de0838e9c9d4fb8da88cf156fcf900ee699a3"
+    }
+  ]
+}

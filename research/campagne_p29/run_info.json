@@ -1,0 +1,28 @@
+{
+  "seed": 220319,
+  "seconds": 48.836686599999666,
+  "pilot_seconds": 7.51544119999744,
+  "fold_seconds": [
+    10.117815099976724,
+    14.861885499994969,
+    8.212953999987803,
+    7.643409800017253,
+    7.898381799983326
+  ],
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "reserved_seeds_used": [],
+  "script_sha256": "08498752c36ea82dc2f2d6a039c34d9ae69b03316b5b982e05d526a20735643d",
+  "model_sha256": "2c5d46cc415b8d0dd5f2b27e6e6e7c2462f53cd8f2de03cc7ffc1928cb89e4af",
+  "protocol_sha256": "23d1d1173c4476ee0abf6dfb98093b3b54534bae38850c0e45905442b4fdea87",
+  "levels": [
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    0.95
+  ]
+}

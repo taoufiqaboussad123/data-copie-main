@@ -1,0 +1,32 @@
+{
+  "field_econ": {
+    "converged": false,
+    "nit": 350,
+    "objective": 1.1331257754039321
+  },
+  "field_private": {
+    "converged": false,
+    "nit": 350,
+    "objective": 1.1013317119684474
+  },
+  "field_econ_hetero": {
+    "converged": false,
+    "nit": 350,
+    "objective": 1.1330188268298715
+  },
+  "field_hedonic": {
+    "converged": false,
+    "nit": 350,
+    "objective": 1.1224862739617942
+  },
+  "field_four": {
+    "converged": false,
+    "nit": 350,
+    "objective": 1.0931923384484306
+  },
+  "field_robust": {
+    "converged": false,
+    "nit": 350,
+    "objective": 0.6528347327781607
+  }
+}

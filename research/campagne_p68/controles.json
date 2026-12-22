@@ -1,0 +1,30 @@
+{
+  "oof_sha": "22fcde6244e6816b4c668fc636c65220674396d5a37ba2a3ea1cc6fd1f2e78bc",
+  "train_sha": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "test_sha": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+  "seuil100": 13.310042185809293,
+  "rang101": 13.293506447218652,
+  "share100": 0.11176490543107749,
+  "share100flex": 0.13329783873141474,
+  "rank_s9_overlap": 88,
+  "oracle8groups": 0.001133677428452171,
+  "oracle100_interpolation": 15.600808919836544,
+  "sign_agreement": 2679,
+  "loss_agreement": 2.32439935940808,
+  "large2": [
+    2041,
+    1394
+  ],
+  "large3": [
+    1375,
+    1010
+  ],
+  "strict2": [
+    1173,
+    887
+  ],
+  "strict3": [
+    659,
+    531
+  ]
+}

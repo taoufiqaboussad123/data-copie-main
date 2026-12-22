@@ -1,0 +1,53 @@
+{
+  "versions": [
+    "3.12.13",
+    "1.9.1",
+    "4.7.0",
+    "3.1.1",
+    "2.5.4"
+  ],
+  "sha256": {
+    "research/campagne_01/validation.py": "f9ef1155ea51ccf74aa63f44eabc26232a5482e14d45628f9e247f7c9f187ab4",
+    "research/campagne_01/decote.py": "c6d3fa8fbbad105dddd909bdd7600363c842d047cf41aaf0d8f6cdfd6f5f4ed2",
+    "research/campagne_01/distribution.py": "de61b8efa2860c9cc23a1645e0105650dac02f409a1316314c0675b5628bdcf1",
+    "research/campagne_01/temoin.py": "9a253c7ad62114a57f28624d0babe4b9f423faead3de888a893372efc028071b",
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "kit/data.py": "e8e292450d133ac84c277d82043807b828ad276b076118c5fed0d1a586a24f65",
+    "kit/research_advanced_candidates.py": "0ff22499b93e13c497148add2dc3c7219eb14246263921693d028066e6459c57",
+    "kit/research_features.py": "9e270aa7f3497aa40745a1d45326831fc0c658fc97b3752d3daf85893f1cd6e3",
+    "kit/research_four_hypotheses.py": "3c8a00b13a17cf536d86c2f1b0f874056dfc511e6a39e60c0cbb3501ff156355",
+    "kit/research_missingness_local_20261213.py": "a19a6197b2b270c788cd80ac7560c3c46ef355b2519d0c70b0abcf1d0193a488"
+  },
+  "partitions": [
+    731,
+    1907
+  ],
+  "controles": [
+    "identité des sources et de train.csv",
+    "disjonction des indices externes et internes",
+    "couverture unique par partition",
+    "cibles de validation masquées pour les dix plis",
+    "aucune prédiction manquante",
+    "prédiction nulle des prix fermes"
+  ],
+  "replay": [
+    {
+      "seed": 731,
+      "fold": 1,
+      "max_abs_diff": {
+        "strict": 0.0,
+        "decote_net": 0.0
+      },
+      "elapsed": 108.1561190999928
+    },
+    {
+      "seed": 1907,
+      "fold": 1,
+      "max_abs_diff": {
+        "strict": 0.0,
+        "decote_net": 0.0
+      },
+      "elapsed": 106.75877690000925
+    }
+  ]
+}

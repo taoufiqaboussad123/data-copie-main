@@ -1,0 +1,358 @@
+{
+  "actions": [
+    "base",
+    "base+0.25*surrogate",
+    "base+0.5*surrogate",
+    "base+0.75*surrogate",
+    "base+1*surrogate",
+    "base+0.25*dist",
+    "base+0.5*dist",
+    "base+0.75*dist",
+    "base+1*dist",
+    "base+0.25*direct",
+    "base+0.5*direct",
+    "base+0.75*direct",
+    "base+1*direct",
+    "base+0.25*ordinal",
+    "base+0.5*ordinal",
+    "base+0.75*ordinal",
+    "base+1*ordinal",
+    "base+0.25*ordinal_focus",
+    "base+0.5*ordinal_focus",
+    "base+0.75*ordinal_focus",
+    "base+1*ordinal_focus",
+    "base+0.25*param",
+    "base+0.5*param",
+    "base+0.75*param",
+    "base+1*param",
+    "base+0.25*param_missing",
+    "base+0.5*param_missing",
+    "base+0.75*param_missing",
+    "base+1*param_missing",
+    "base+0.25*hurdle",
+    "base+0.5*hurdle",
+    "base+0.75*hurdle",
+    "base+1*hurdle",
+    "base+0.25*domain_lad",
+    "base+0.5*domain_lad",
+    "base+0.75*domain_lad",
+    "base+1*domain_lad",
+    "base+0.25*geo_kernel",
+    "base+0.5*geo_kernel",
+    "base+0.75*geo_kernel",
+    "base+1*geo_kernel",
+    "base+0.25*zero",
+    "base+0.5*zero",
+    "base+0.75*zero",
+    "base+1*zero",
+    "base+0.25*atom",
+    "base+0.5*atom",
+    "base+0.75*atom",
+    "base+1*atom",
+    "surrogate+dist",
+    "surrogate+direct",
+    "surrogate+ordinal",
+    "surrogate+ordinal_focus",
+    "surrogate+param",
+    "surrogate+param_missing",
+    "surrogate+hurdle",
+    "surrogate+domain_lad",
+    "surrogate+geo_kernel",
+    "dist+direct",
+    "dist+ordinal",
+    "dist+ordinal_focus",
+    "dist+param",
+    "dist+param_missing",
+    "dist+hurdle",
+    "dist+domain_lad",
+    "dist+geo_kernel",
+    "direct+ordinal",
+    "direct+ordinal_focus",
+    "direct+param",
+    "direct+param_missing",
+    "direct+hurdle",
+    "direct+domain_lad",
+    "direct+geo_kernel",
+    "ordinal+ordinal_focus",
+    "ordinal+param",
+    "ordinal+param_missing",
+    "ordinal+hurdle",
+    "ordinal+domain_lad",
+    "ordinal+geo_kernel",
+    "ordinal_focus+param",
+    "ordinal_focus+param_missing",
+    "ordinal_focus+hurdle",
+    "ordinal_focus+domain_lad",
+    "ordinal_focus+geo_kernel",
+    "param+param_missing",
+    "param+hurdle",
+    "param+domain_lad",
+    "param+geo_kernel",
+    "param_missing+hurdle",
+    "param_missing+domain_lad",
+    "param_missing+geo_kernel",
+    "hurdle+domain_lad",
+    "hurdle+geo_kernel",
+    "domain_lad+geo_kernel"
+  ],
+  "variants": {
+    "d0_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 75,
+        "leaf": true,
+        "mean_loss": 2.9670328001723996
+      },
+      "actions": {
+        "ordinal+param_missing": 1000
+      }
+    },
+    "d1_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 75,
+        "leaf": false,
+        "mean_loss": 2.9670328001723996,
+        "feature": "engine",
+        "threshold": 1.2,
+        "gain": 0.05209019649337688,
+        "left": {
+          "n": 636,
+          "action": 92,
+          "leaf": true,
+          "mean_loss": 2.5350660949274477
+        },
+        "right": {
+          "n": 3364,
+          "action": 75,
+          "leaf": true,
+          "mean_loss": 3.0206348420515505
+        }
+      },
+      "actions": {
+        "ordinal+param_missing": 843,
+        "hurdle+geo_kernel": 157
+      }
+    },
+    "d2_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 75,
+        "leaf": false,
+        "mean_loss": 2.9670328001723996,
+        "feature": "engine",
+        "threshold": 1.2,
+        "gain": 0.05209019649337688,
+        "left": {
+          "n": 636,
+          "action": 92,
+          "leaf": false,
+          "mean_loss": 2.5350660949274477,
+          "feature": "p0",
+          "threshold": 0.18997897111656345,
+          "gain": 0.014593101324054033,
+          "left": {
+            "n": 317,
+            "action": 92,
+            "leaf": true,
+            "mean_loss": 3.056137813398151
+          },
+          "right": {
+            "n": 319,
+            "action": 87,
+            "leaf": true,
+            "mean_loss": 1.9067332525007619
+          }
+        },
+        "right": {
+          "n": 3364,
+          "action": 75,
+          "leaf": false,
+          "mean_loss": 3.0206348420515505,
+          "feature": "n_photos",
+          "threshold": 7.0,
+          "gain": 0.012674355241616241,
+          "left": {
+            "n": 2870,
+            "action": 75,
+            "leaf": true,
+            "mean_loss": 3.1378028563621747
+          },
+          "right": {
+            "n": 494,
+            "action": 83,
+            "leaf": true,
+            "mean_loss": 2.195453483609853
+          }
+        }
+      },
+      "actions": {
+        "ordinal+param_missing": 717,
+        "ordinal_focus+geo_kernel": 126,
+        "param+geo_kernel": 89,
+        "hurdle+geo_kernel": 68
+      }
+    },
+    "d2_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 75,
+        "leaf": false,
+        "mean_loss": 2.9670328001723996,
+        "feature": "engine",
+        "threshold": 1.2,
+        "gain": 0.05209019649337688,
+        "left": {
+          "n": 636,
+          "action": 92,
+          "leaf": true,
+          "mean_loss": 2.5350660949274477
+        },
+        "right": {
+          "n": 3364,
+          "action": 75,
+          "leaf": false,
+          "mean_loss": 3.0206348420515505,
+          "feature": "surrogate",
+          "threshold": 2.2463894092738985,
+          "gain": 0.008087381245687083,
+          "left": {
+            "n": 1648,
+            "action": 84,
+            "leaf": true,
+            "mean_loss": 1.7407110473244707
+          },
+          "right": {
+            "n": 1716,
+            "action": 75,
+            "leaf": true,
+            "mean_loss": 4.212503930865581
+          }
+        }
+      },
+      "actions": {
+        "ordinal+param_missing": 408,
+        "param+param_missing": 435,
+        "hurdle+geo_kernel": 157
+      }
+    },
+    "d3_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 75,
+        "leaf": false,
+        "mean_loss": 2.9670328001723996,
+        "feature": "engine",
+        "threshold": 1.2,
+        "gain": 0.05209019649337688,
+        "left": {
+          "n": 636,
+          "action": 92,
+          "leaf": false,
+          "mean_loss": 2.5350660949274477,
+          "feature": "p0",
+          "threshold": 0.18997897111656345,
+          "gain": 0.014593101324054033,
+          "left": {
+            "n": 317,
+            "action": 92,
+            "leaf": true,
+            "mean_loss": 3.056137813398151
+          },
+          "right": {
+            "n": 319,
+            "action": 87,
+            "leaf": true,
+            "mean_loss": 1.9067332525007619
+          }
+        },
+        "right": {
+          "n": 3364,
+          "action": 75,
+          "leaf": false,
+          "mean_loss": 3.0206348420515505,
+          "feature": "n_photos",
+          "threshold": 7.0,
+          "gain": 0.012674355241616241,
+          "left": {
+            "n": 2870,
+            "action": 75,
+            "leaf": true,
+            "mean_loss": 3.1378028563621747
+          },
+          "right": {
+            "n": 494,
+            "action": 83,
+            "leaf": true,
+            "mean_loss": 2.195453483609853
+          }
+        }
+      },
+      "actions": {
+        "ordinal+param_missing": 717,
+        "ordinal_focus+geo_kernel": 126,
+        "param+geo_kernel": 89,
+        "hurdle+geo_kernel": 68
+      }
+    },
+    "d3_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 75,
+        "leaf": false,
+        "mean_loss": 2.9670328001723996,
+        "feature": "engine",
+        "threshold": 1.2,
+        "gain": 0.05209019649337688,
+        "left": {
+          "n": 636,
+          "action": 92,
+          "leaf": true,
+          "mean_loss": 2.5350660949274477
+        },
+        "right": {
+          "n": 3364,
+          "action": 75,
+          "leaf": false,
+          "mean_loss": 3.0206348420515505,
+          "feature": "surrogate",
+          "threshold": 2.2463894092738985,
+          "gain": 0.008087381245687083,
+          "left": {
+            "n": 1648,
+            "action": 84,
+            "leaf": false,
+            "mean_loss": 1.7407110473244707,
+            "feature": "p0",
+            "threshold": 0.4624641526057975,
+            "gain": 0.016937651049234944,
+            "left": {
+              "n": 518,
+              "action": 40,
+              "leaf": true,
+              "mean_loss": 1.7355155684668355
+            },
+            "right": {
+              "n": 1130,
+              "action": 84,
+              "leaf": true,
+              "mean_loss": 1.6903241370429998
+            }
+          },
+          "right": {
+            "n": 1716,
+            "action": 75,
+            "leaf": true,
+            "mean_loss": 4.212503930865581
+          }
+        }
+      },
+      "actions": {
+        "base+1*geo_kernel": 148,
+        "ordinal+param_missing": 408,
+        "param+param_missing": 287,
+        "hurdle+geo_kernel": 157
+      }
+    }
+  }
+}

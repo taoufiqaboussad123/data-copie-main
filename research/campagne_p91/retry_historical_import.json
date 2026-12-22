@@ -1,0 +1,18 @@
+{
+  "seed": 84471613,
+  "fold": 1,
+  "n": 1000,
+  "parity_max": 1.4486975273353533,
+  "parity_mean": 0.1541617395349419,
+  "discrepancies": 535,
+  "historical_n_jobs": 4,
+  "difference_from_first_cdf": {
+    "p0": 0.0,
+    "pm": 0.0,
+    "q": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "amount": 0.0
+  },
+  "passed": false
+}

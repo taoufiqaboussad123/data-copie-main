@@ -1,0 +1,24 @@
+{
+  "experiment": "only Ridge auxiliary target changed to log(P)+lambda*log(1-discount/100)",
+  "lambdas": [
+    1.0,
+    1.5,
+    2.0,
+    3.0
+  ],
+  "development_seed": 947123,
+  "screen_folds": [
+    1,
+    2
+  ],
+  "reserved_splits_used": [],
+  "same_outer_and_inner_partitions": true,
+  "baseline_lambda1_parity_fold1": true,
+  "hgb_and_residual_params_unchanged": true,
+  "all_transformers_fit_inside_fold": true,
+  "official_data_only": true,
+  "external_or_pretrained": false,
+  "n_messages_used": false,
+  "submission_modified": false,
+  "elapsed_seconds": 464.8024235999983
+}

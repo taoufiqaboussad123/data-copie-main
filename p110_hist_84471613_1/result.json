@@ -1,0 +1,36 @@
+{
+  "status": "complete_new_model_not_historical_parity",
+  "split": "historical",
+  "seed": 84471613,
+  "fold": 1,
+  "seconds": 18.161997318267822,
+  "mae": {
+    "fresh_raw": 3.137535619850936,
+    "fresh_global": 3.1395688161144664,
+    "fresh_context": 3.03008025352786,
+    "fresh_raw_context_pool": 3.067074330733446,
+    "P104T": 2.685506772227624,
+    "P104T_fresh_context_route": 2.694061602139184
+  },
+  "cal_global": {
+    "success": true,
+    "nit": 3,
+    "loss": 0.5181640705437927,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+  },
+  "cal_context": {
+    "success": true,
+    "nit": 16,
+    "loss": 0.5075727275548583,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+  },
+  "python": "3.12.10",
+  "pandas": "3.1.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.10.0",
+  "lightgbm": "4.7.0",
+  "p28_sha256": "332a18931a9017fe293d10dca17359629a78a2d717de48a9a333b3c56b0bbf17",
+  "p22_sha256": "6bc827aa450befd4b7fc47a1bb501ba6265f1bdeda80754dccef67ddffe6b2d9",
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0"
+}

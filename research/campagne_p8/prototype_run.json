@@ -1,0 +1,26 @@
+{
+  "protocol": "KFold seed 537031, folds 1 and 2",
+  "reserved_partitions_used": [],
+  "official_data_only": true,
+  "external_or_pretrained": false,
+  "n_messages_used": false,
+  "submission_modified": false,
+  "candidate_models": [
+    {
+      "name": "QRF empirical leaf-weighted conditional median",
+      "trees": 250,
+      "min_samples_leaf": 12,
+      "max_features": 0.5
+    },
+    {
+      "name": "semi-parametric log final/asking price ratio median",
+      "target": "log(1-discount/100)",
+      "spline_knots": 4,
+      "spline_degree": 2,
+      "quantile_alpha": 0.01,
+      "rare_category_min_count": 12
+    }
+  ],
+  "fit_transformers_inside_outer_fold": true,
+  "total_elapsed_seconds": 22.88060519999999
+}

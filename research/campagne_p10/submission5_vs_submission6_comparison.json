@@ -1,0 +1,39 @@
+{
+  "global": {
+    "p5_rows": 3000,
+    "p10_rows": 3000,
+    "same_id_set": true,
+    "same_row_order": true,
+    "exactly_identical_predictions_n": 815,
+    "exactly_identical_predictions_pct": 27.166666666666668,
+    "mean_abs_difference": 0.6768401282751662,
+    "median_abs_difference": 0.33613878945999964,
+    "max_abs_difference": 6.77693680931,
+    "mean_signed_delta_p10_minus_p5": -0.05235374041526417,
+    "median_signed_delta_p10_minus_p5": 0.0,
+    "correlation": 0.9746779494417038,
+    "p5_mean": 4.0715079483112255,
+    "p10_mean": 4.019154207895961,
+    "p5_sha256": "eb1240c1773aa6be554380bf872b6bad19db96cfab9d8fba3d8577303c2bbd92",
+    "p10_sha256": "32e1ee2614d0f2c62dc5aede367390effe5f7ce921f644812cce64a837d5d462",
+    "scores_reported_by_user": {
+      "submission5": 3.07324,
+      "submission6": 3.07324
+    }
+  },
+  "provenance": {
+    "metadata_candidate": "P10 rank-2 covariate-adjusted model-year factorization + decote_net",
+    "metadata_rank": 2,
+    "metadata_csv_path_matches": true,
+    "metadata_csv_sha_matches": true,
+    "metadata_train_sha_matches": true,
+    "metadata_test_sha_matches": true,
+    "rank2_screen_source_declares_rank2": true,
+    "full_fit_imports_rank2_factorized_aux": true,
+    "full_fit_calls_rank2_factorized_aux": true,
+    "rank2_screen_source_sha256": "87ec4ea02501341a8709eeda7474fc94b1b10a2a6e348c031de638fb4b892c79",
+    "full_fit_script_sha256": "6be1c724bcc395c44d4adf5fa642bbc17381fa81af2d35a586ec7b247aa89daa",
+    "p5_sha_matches_frozen_manifest": true,
+    "kaggle_submission_reference": "59881848"
+  }
+}

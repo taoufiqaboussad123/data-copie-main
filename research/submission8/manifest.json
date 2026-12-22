@@ -1,0 +1,72 @@
+{
+  "recipe": "(A + (historical + diversified)/2)/2",
+  "weights": {
+    "A": 0.5,
+    "historical": 0.25,
+    "diversified": 0.25
+  },
+  "seed": 170319,
+  "full_fit_fold_convention": 1,
+  "diversified_partition_offset": 1000003,
+  "hgb_params": {
+    "loss": "quantile",
+    "quantile": 0.5,
+    "max_iter": 300,
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.08,
+    "l2_regularization": 3,
+    "min_samples_leaf": 25,
+    "early_stopping": false,
+    "random_state": 170320
+  },
+  "residual_params": {
+    "loss": "quantile",
+    "quantile": 0.5,
+    "max_iter": 120,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 45,
+    "learning_rate": 0.04,
+    "l2_regularization": 8,
+    "early_stopping": false,
+    "random_state": 170320
+  },
+  "ridge": {
+    "alpha": 1.5,
+    "solver": "lsqr",
+    "tol": 1e-06,
+    "outer_folds": 5,
+    "inner_folds": 3
+  },
+  "market": {
+    "objective": "regression_l1",
+    "n_estimators": 350,
+    "num_leaves": 20,
+    "learning_rate": 0.03,
+    "min_child_samples": 35,
+    "reg_lambda": 5,
+    "n_jobs": 4
+  },
+  "train_rows": 5000,
+  "test_rows": 3000,
+  "parity_max_abs_diff": {
+    "A": 0.0,
+    "historical": 0.0,
+    "diversified": 0.0
+  },
+  "seconds": 93.6391161000065,
+  "reserved_seeds_used": [],
+  "external_data": false,
+  "pretrained_models": false,
+  "sha256": {
+    "submissions/submission8_blend_AD.csv": "67232a6f3e5430ef9f971c20668932a398851c531fc99b0f2647b0e7315ee5c3",
+    "research/submission8/prepare.py": "9fcc715167f3e770f795bd7cff244be3f5c34b63b252a460aaea1616212ea9f6",
+    "research/submission8/parity.json": "17f6ba06c16bdb40c0a3ac9403ec929b2ffde93b1f622e6e863692e21e934abf",
+    "research/submission8/branch_predictions.npz": "287341ca3fa30d2d6efc79174fe6c768a99323c3f4169c1091ec709b9b138fb8",
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "data/test.csv": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "data/sample_submission.csv": "ff8f7951d7c974096689546c681e0b3654352368c758a03e23ddf967230370c0",
+    "kit/check_submission.py": "e65932bb1bc16cba6857e5b21ceac15c33da3e6c690a38f495089f07584ffb0c",
+    "research/campagne_p20/run_p20a.py": "d2de11e3c7bcc8e62da68b709394dbc9c868452efd3667363aa3d2d0af5b32a2",
+    "research/campagne_p20/run_p20d.py": "b162c834d253daeed23dfc4642fbf7f9f0f66517916eca7e9e1f72c816a74015"
+  }
+}

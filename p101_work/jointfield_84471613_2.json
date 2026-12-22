@@ -1,0 +1,27 @@
+{
+  "joint_gauss": {
+    "converged": false,
+    "nit": 1000,
+    "objective": 1.0421103738318611
+  },
+  "joint_zone": {
+    "converged": false,
+    "nit": 1000,
+    "objective": 1.0364942254000076
+  },
+  "joint_aux": {
+    "converged": false,
+    "nit": 1000,
+    "objective": 1.1396948174083426
+  },
+  "joint_aux_hard": {
+    "converged": false,
+    "nit": 1000,
+    "objective": 1.2209349062651713
+  },
+  "joint_aux_asinh": {
+    "converged": false,
+    "nit": 1000,
+    "objective": 0.8265825494669946
+  }
+}

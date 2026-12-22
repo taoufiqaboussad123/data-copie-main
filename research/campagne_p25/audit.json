@@ -1,0 +1,198 @@
+{
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "lightgbm": "4.7.0"
+  },
+  "python": "3.12.13",
+  "main_hgb": {
+    "categorical_features": "from_dtype",
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 3,
+    "learning_rate": 0.08,
+    "loss": "quantile",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 300,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 25,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": 0.5,
+    "random_state": 42,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "residual_hgb": {
+    "categorical_features": "from_dtype",
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 8,
+    "learning_rate": 0.04,
+    "loss": "quantile",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 120,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 45,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": 0.5,
+    "random_state": null,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "ridge": {
+    "alpha": 1.5,
+    "copy_X": true,
+    "fit_intercept": true,
+    "max_iter": null,
+    "positive": false,
+    "random_state": null,
+    "solver": "lsqr",
+    "tol": 1e-06
+  },
+  "categorical": {
+    "categories": "auto",
+    "drop": null,
+    "dtype": "<class 'numpy.float64'>",
+    "feature_name_combiner": "concat",
+    "handle_unknown": "ignore",
+    "max_categories": null,
+    "min_frequency": 10,
+    "sparse_output": false
+  },
+  "numeric": {
+    "add_indicator": true,
+    "copy": true,
+    "fill_value": null,
+    "keep_empty_features": false,
+    "missing_values": NaN,
+    "strategy": "median"
+  },
+  "market_explicit": {
+    "objective": "regression_l1",
+    "n_estimators": 350,
+    "num_leaves": 20,
+    "learning_rate": 0.03,
+    "min_child_samples": 35,
+    "reg_lambda": 5,
+    "n_jobs": 4
+  },
+  "market_defaults": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 1.0,
+    "importance_type": "split",
+    "learning_rate": 0.1,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 100,
+    "n_jobs": null,
+    "num_leaves": 31,
+    "objective": null,
+    "random_state": null,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "subsample": 1.0,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0
+  },
+  "weights": {
+    "A": 0.5,
+    "historical": 0.25,
+    "diversified": 0.25
+  },
+  "configs": [
+    [
+      15,
+      25,
+      10
+    ],
+    [
+      7,
+      25,
+      10
+    ],
+    [
+      23,
+      25,
+      10
+    ],
+    [
+      31,
+      25,
+      10
+    ],
+    [
+      15,
+      10,
+      10
+    ],
+    [
+      15,
+      15,
+      10
+    ],
+    [
+      15,
+      40,
+      10
+    ],
+    [
+      15,
+      25,
+      3
+    ],
+    [
+      15,
+      25,
+      5
+    ],
+    [
+      15,
+      25,
+      20
+    ],
+    [
+      23,
+      15,
+      5
+    ],
+    [
+      23,
+      25,
+      5
+    ]
+  ],
+  "prior_evidence": {
+    "main": "Ancien HGB test\u00e9 sur ancien pipeline (P2/P3), pas de recherche imbriqu\u00e9e des capacit\u00e9s dans S8.",
+    "ridge": "alpha 1.5 fixe depuis P2/P3. P9 changeait la cible lambda, pas alpha.",
+    "residual": "Ablation et graines \u00e9valu\u00e9es P20-B, param\u00e8tres de capacit\u00e9 non optimis\u00e9s dans S8.",
+    "market": "R\u00e9f\u00e9rences de prix compar\u00e9es ant\u00e9rieurement, param\u00e8tres LightGBM fixes dans S8.",
+    "encoding": "Fr\u00e9quence OHE 10 fixe dans S8. P24 a compar\u00e9 un autre encodage."
+  },
+  "sha256": {
+    "research/submission8/prepare.py": "9fcc715167f3e770f795bd7cff244be3f5c34b63b252a460aaea1616212ea9f6",
+    "research/campagne_p20/run_p20a.py": "d2de11e3c7bcc8e62da68b709394dbc9c868452efd3667363aa3d2d0af5b32a2",
+    "research/campagne_p20/run_p20d.py": "b162c834d253daeed23dfc4642fbf7f9f0f66517916eca7e9e1f72c816a74015",
+    "kit/research_missingness_local_20261213.py": "a19a6197b2b270c788cd80ac7560c3c46ef355b2519d0c70b0abcf1d0193a488",
+    "kit/research_features.py": "9e270aa7f3497aa40745a1d45326831fc0c658fc97b3752d3daf85893f1cd6e3",
+    "research/campagne_p20/AUDIT.md": "83b4dcf511785505c8d6a97512d9b326ba09a371cc9103f9227b8e3dabf545cc",
+    "research/submission8/manifest.json": "967a265ca453322e0537bddcc5ddfdb179a69e51f157c1ee3baf840ddc86ac00",
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0"
+  }
+}

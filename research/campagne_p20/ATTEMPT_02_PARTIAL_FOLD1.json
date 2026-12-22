@@ -1,0 +1,16 @@
+{
+  "status": "stopped_after_outer_fold_1_per_user_steering",
+  "valid_full_oof": false,
+  "seed": 170319,
+  "fold": 1,
+  "n_validation": 1000,
+  "scores_mae_partial_fold_only": {
+    "S5_Gnet_canonical": 3.146553,
+    "S5_Gnet_plus_B": 3.146284,
+    "S5_A_plus_B": 3.11573,
+    "S6_rank2": 3.119388,
+    "P12_50_50": 3.110256
+  },
+  "use_for_selection": false,
+  "reason": "The user requested stage-by-stage witness validation before any candidate campaign; these values are retained only as a partial run record."
+}

@@ -1,0 +1,11 @@
+# P62 · frontières économiques locales
+
+Diagnostic descriptif sur le train officiel et les OOF S11 de P45, plis 220319. Aucune utilisation du test, de 8173 ou 9029. Budget maximal 10 min. P61 est close sans candidat.
+
+Définir une grille géographique fixe de 0,01° par ville. Dans chaque train externe, calculer le log-prix affiché normalisé moins une référence médiane hiérarchique marque → modèle → année, rétrécie vers le niveau précédent (30, 20, 10 observations fictives). Par cellule, moyenner ces écarts, puis rétrécir vers zéro avec 10 observations fictives. Exiger au moins 5 annonces par cellule. Une frontière candidate est une paire de cellules adjacentes de la même ville dont les effets diffèrent d’au moins 0,15 en log-prix.
+
+Comparer, dans chaque pli externe, les paires de négociables de vendeurs différents, dans des cellules adjacentes de la même ville, distantes de 3 km au plus. Les deux annonces doivent être dans le pli de validation. Comparer les différences absolues de résidus S11 entre frontières et autres limites de cellules. Standardiser par strates de distance géographique (≤1 / ≤2 / ≤3 km), écart de prix relatif (≤10 / ≤30 / >30 %), type de vendeur et ancienneté (année ≤2011), en pondérant chaque strate par le minimum des deux effectifs. Rapporter support, différences par pli et par ville, et sensibilité à l’exclusion de chaque ville.
+
+Les cibles externes servent uniquement à décrire les résidus après construction des frontières. Le diagnostic est exploratoire, les paires partagent des annonces et des vendeurs. Un signal prometteur exige au moins 30 paires de frontière sur support commun, au moins trois villes et une différence positive dans quatre plis sur cinq. Ce filtre ne valide pas un modèle prédictif. En son absence, abandonner cette piste sans entraînement additionnel.
+
+Précisions fixées avant calcul. Les strates incluent la ville et le pli. La différence positive signifie écart absolu de résidus plus élevé aux frontières candidates. Les cellules sont indexées par la partie entière inférieure de latitude/0,01 et longitude/0,01. Deux cellules distinctes sont adjacentes si leurs indices diffèrent d’au plus un sur chaque axe. Les types de vendeurs et classes d’âge sont appariés sans ordre. Les prix sont normalisés selon la convention historique.

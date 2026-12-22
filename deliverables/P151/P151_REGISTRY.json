@@ -1,0 +1,42 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "n_train": 6397,
+      "n_valid": 1603,
+      "n_source_test": 602,
+      "group_overlap": 0
+    },
+    {
+      "fold": 2,
+      "n_train": 6403,
+      "n_valid": 1597,
+      "n_source_test": 599,
+      "group_overlap": 0
+    },
+    {
+      "fold": 3,
+      "n_train": 6405,
+      "n_valid": 1595,
+      "n_source_test": 597,
+      "group_overlap": 0
+    },
+    {
+      "fold": 4,
+      "n_train": 6399,
+      "n_valid": 1601,
+      "n_source_test": 600,
+      "group_overlap": 0
+    },
+    {
+      "fold": 5,
+      "n_train": 6396,
+      "n_valid": 1604,
+      "n_source_test": 602,
+      "group_overlap": 0
+    }
+  ],
+  "shared_sellers": 129,
+  "train_sellers": 3086,
+  "test_sellers": 1954
+}

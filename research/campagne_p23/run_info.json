@@ -1,0 +1,27 @@
+{
+  "outer_seed": 220319,
+  "internal_s8_seed": 170319,
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "p22_sha256": {
+    "research/campagne_p22/fold_1.npz": "d11ceed1dbf6c624f2ee52c1f4330e42a5ba62d22c7b2e698da24b690adadb91",
+    "research/campagne_p22/fold_2.npz": "c29c1ee20e6f027bb036cf5f3e6cba6825771ae1a639548c7812507e31ac78fb",
+    "research/campagne_p22/fold_3.npz": "fc0e4e969eca517e2bf4f75f21b0a036400148d348c390c0f9cede5548caea8b",
+    "research/campagne_p22/fold_4.npz": "9197a943dbe76643efeb01abeef1435dd86f5e339084d5ddfb18d70682991d9b",
+    "research/campagne_p22/fold_5.npz": "36064c82281271a39eea6fd89f5d9c14ce0e1f150abf2352d9b7e5dd8b56e1fa"
+  },
+  "script_sha256": "83ddeecb38e3271d242ab6f5169479da80ba77bf8e3f830cc3c67bca00ba5245",
+  "hierarchy_sha256": "6f71516e5ff95dbbc0380c8efead73b687ccfa0d1daf1e2534010d62c006975e",
+  "protocol_sha256": "11534694c9477048890376fa3e089bc13f492b4a55792a1d77dc6f9272179eda",
+  "canonical_a_max_abs_diff_fold1": 0.0,
+  "fold_seconds": [
+    242.94912440000917,
+    178.3206405999954,
+    182.32843540000613,
+    194.51647659999435,
+    185.97867879999103
+  ],
+  "seconds": 984.1768022000033,
+  "reserved_seeds_used": [],
+  "external_data": false,
+  "pretrained_models": false
+}

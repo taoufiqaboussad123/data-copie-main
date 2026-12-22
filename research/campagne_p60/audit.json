@@ -1,0 +1,52 @@
+{
+  "rows": 5000,
+  "zero": 1787,
+  "atom_03": 542,
+  "strictly_between": 0,
+  "random_folds": [
+    {
+      "fold": 1,
+      "n": 1000,
+      "p29_probability_max_diff": 0.0,
+      "s9_max_diff": 0.0
+    },
+    {
+      "fold": 2,
+      "n": 1000,
+      "p29_probability_max_diff": 0.0,
+      "s9_max_diff": 0.0
+    },
+    {
+      "fold": 3,
+      "n": 1000,
+      "p29_probability_max_diff": 0.0,
+      "s9_max_diff": 0.0
+    },
+    {
+      "fold": 4,
+      "n": 1000,
+      "p29_probability_max_diff": 0.0,
+      "s9_max_diff": 0.0
+    },
+    {
+      "fold": 5,
+      "n": 1000,
+      "p29_probability_max_diff": 0.0,
+      "s9_max_diff": 0.0
+    }
+  ],
+  "p54_s11_parity": true,
+  "p57_group_keys": [
+    "base",
+    "gbm",
+    "idx",
+    "logistic",
+    "sign"
+  ],
+  "p57_group_probability_meaning": "sign of residual, not target atom",
+  "p54_probability_meaning": "local empirical P(Y=0), P(Y<=0.3), P(Y>=15); random folds only, flexible rows",
+  "nested_snapping_selection_available": false,
+  "training_runs": 0,
+  "grid_evaluated": false,
+  "reason": "No archived nested atom probabilities paired with S11 predictions for inner selection under both protocols."
+}

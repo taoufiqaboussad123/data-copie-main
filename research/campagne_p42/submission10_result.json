@@ -1,0 +1,14 @@
+{
+  "submission_ref": 59982716,
+  "submission": "submissions/submission10_blend_s9_p42.csv",
+  "description": "S10 - Blend 50/50 S9 and P42 threshold model",
+  "date_reported": "2026-12-16 21:39:58.250000",
+  "status": "COMPLETE",
+  "public_mae": 3.08722,
+  "s9_public_mae": 3.01505,
+  "public_mae_delta_vs_s9": 0.07217,
+  "local_oof_mae": 3.167287333409593,
+  "quota_before_upload": 5,
+  "submission_count_this_operation": 1,
+  "manifest": "research/campagne_p42/submission10_manifest.json"
+}

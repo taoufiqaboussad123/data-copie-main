@@ -1,0 +1,25 @@
+{
+  "ce": {
+    "success": false,
+    "nit": 160,
+    "loss": 1.9416433914614168,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  "crps": {
+    "success": false,
+    "nit": 160,
+    "loss": 2.411424406636307,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  "seconds": 41.102818727493286,
+  "feature_shape": [
+    [
+      3658,
+      353
+    ],
+    [
+      3658,
+      490
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "train": 5000,
+  "negotiable": 3794,
+  "mae": 2.990841562384679,
+  "positives": 3213,
+  "zero": 1787,
+  "atom": 542,
+  "months": {
+    "1": 122,
+    "2": 183,
+    "3": 416,
+    "4": 777,
+    "5": 1264,
+    "6": 469,
+    "7": 722,
+    "8": 1043,
+    "9": 4
+  },
+  "refs_info": {
+    "local": 1804,
+    "global": 3245
+  },
+  "signatures": {
+    "data\\train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research\\campagne_p36\\oof_aligned.npz": "cf6dde683d9561c0ba7f92aba732430d8508ee4d2f41025f8f7def57cafedb2e",
+    "research\\campagne_p45\\oof_aligned.npz": "22fcde6244e6816b4c668fc636c65220674396d5a37ba2a3ea1cc6fd1f2e78bc"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "inner": [
+    {
+      "price": {
+        "iterations": 864,
+        "gradient_norm": 0.12733349573422534,
+        "gradient_check": 8.213001478907245e-08,
+        "objective": -2076.1401381212177
+      },
+      "ordinal": {
+        "iterations": 234,
+        "gradient_norm": 0.019674400434496746,
+        "gradient_check": 3.2283526962828546e-08,
+        "objective": 3966.1586539140753
+      }
+    },
+    {
+      "price": {
+        "iterations": 760,
+        "gradient_norm": 1.028060950082393,
+        "gradient_check": 4.359678484888718e-08,
+        "objective": -2113.308061721221
+      },
+      "ordinal": {
+        "iterations": 274,
+        "gradient_norm": 0.01303221962450574,
+        "gradient_check": 2.3866739695677097e-08,
+        "objective": 3986.137582360042
+      }
+    },
+    {
+      "price": {
+        "iterations": 861,
+        "gradient_norm": 0.4833806381617098,
+        "gradient_check": 5.061082219981472e-09,
+        "objective": -2093.0156294662575
+      },
+      "ordinal": {
+        "iterations": 233,
+        "gradient_norm": 0.010251614368444562,
+        "gradient_check": 2.4364332773529895e-09,
+        "objective": 3984.6066910390527
+      }
+    }
+  ],
+  "outer": {
+    "price": {
+      "iterations": 1107,
+      "gradient_norm": 0.273420118500201,
+      "gradient_check": 3.856567332150007e-08,
+      "objective": -3307.729572747145
+    },
+    "ordinal": {
+      "iterations": 343,
+      "gradient_norm": 0.08698451155439973,
+      "gradient_check": 2.40980568833038e-10,
+      "objective": 5977.420789044007
+    }
+  },
+  "control": {
+    "iterations": 326,
+    "gradient_norm": 0.06991423605187025,
+    "gradient_check": 1.703778984563087e-08,
+    "objective": 5785.72811521858
+  },
+  "copula": {
+    "objective": -210.85214499700183,
+    "iterations": 22,
+    "max_margin_error": 1.1102230246251565e-16,
+    "min_weight": 0.005986019647245608,
+    "distance_independence": 0.17793673042087976
+  },
+  "weights": [
+    [
+      0.1482306466782541,
+      0.08556803174112673,
+      0.005986019647245608,
+      0.010215301933373538
+    ],
+    [
+      0.041226453013048676,
+      0.06393345146047721,
+      0.09617156271169405,
+      0.04866853281478006
+    ],
+    [
+      0.03922599645095971,
+      0.07846905034515562,
+      0.10037092993922514,
+      0.03193402326465953
+    ],
+    [
+      0.021316903857737487,
+      0.022029466453240387,
+      0.047471487701835194,
+      0.15918214198718694
+    ]
+  ],
+  "median_violation": 0.0,
+  "max_probability_sum_error": 2.220446049250313e-16
+}

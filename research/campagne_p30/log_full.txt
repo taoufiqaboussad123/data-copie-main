@@ -1,0 +1,6 @@
+pli 1 secondes 3.29
+pli 2 secondes 2.4
+pli 3 secondes 4.1
+pli 4 secondes 5.93
+pli 5 secondes 6.23
+

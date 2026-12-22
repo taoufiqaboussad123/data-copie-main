@@ -1,0 +1,45 @@
+{
+  "fold": 5,
+  "seconds": 6.231298099999549,
+  "models": {
+    "prior": {
+      "iterations": 154,
+      "objective": 1.6207867058527243,
+      "gradient_max": 3.4450462367761046e-06,
+      "gradient_check": 5.745858975246543e-12,
+      "success": true,
+      "zero_iterations": 94
+    },
+    "direct": {
+      "iterations": 131,
+      "objective": 1.5866711415896042,
+      "gradient_max": 2.622813403197041e-06,
+      "gradient_check": 1.2038067753999265e-11,
+      "success": true,
+      "zero_iterations": 85
+    },
+    "inv": {
+      "iterations": 70,
+      "objective": -1.4505409618118383,
+      "gradient_max": 9.809974299907924e-06,
+      "gradient_check": 1.483840481042442e-11,
+      "log_scales": [
+        -2.392900219966226,
+        -1.4033670605315451
+      ],
+      "success": true
+    },
+    "inv0": {
+      "iterations": 69,
+      "objective": -1.4458703656621952,
+      "gradient_max": 9.126393511513475e-06,
+      "gradient_check": 2.724984127233654e-11,
+      "log_scales": [
+        -2.393697616380448,
+        -1.3685987621776479
+      ],
+      "success": true
+    }
+  },
+  "normalization_max": 8.881784197001252e-16
+}

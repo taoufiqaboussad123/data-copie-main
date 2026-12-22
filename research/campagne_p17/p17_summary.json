@@ -1,0 +1,719 @@
+{
+  "experiment": "P17 service_history excluded only from S5/S6 auxiliary valuation designs",
+  "baseline_mae": 3.1590342974982013,
+  "seed": 947123,
+  "folds": 5,
+  "bootstrap_seed": 17017,
+  "bootstrap_reps": 5000,
+  "bootstrap_cluster": "seller_id",
+  "scores": {
+    "P12 reference 50/50": {
+      "mae": 3.1590342974982013,
+      "gain_vs_p12": 0.0
+    },
+    "P17 S5 auxiliary sans entretien": {
+      "mae": 3.1951893326224874,
+      "gain_vs_p12": -0.03615503512428608,
+      "gain_ci95_seller_bootstrap": [
+        -0.06035510545441771,
+        -0.011751315834226415
+      ]
+    },
+    "P17 S6 auxiliary sans entretien": {
+      "mae": 3.1966967484625726,
+      "gain_vs_p12": -0.037662450964371263,
+      "gain_ci95_seller_bootstrap": [
+        -0.06078822811380454,
+        -0.014427111092125472
+      ]
+    },
+    "P17 blend 50/50": {
+      "mae": 3.1744080495296054,
+      "gain_vs_p12": -0.01537375203140412,
+      "gain_ci95_seller_bootstrap": [
+        -0.03463208487245715,
+        0.003319538496650527
+      ]
+    }
+  },
+  "fold_scores": [
+    {
+      "fold": 1,
+      "model": "P12 reference 50/50",
+      "n": 1000,
+      "mae": 3.244668250622912,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "fold": 2,
+      "model": "P12 reference 50/50",
+      "n": 1000,
+      "mae": 3.1251425686624335,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "fold": 3,
+      "model": "P12 reference 50/50",
+      "n": 1000,
+      "mae": 3.095463860717964,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "fold": 4,
+      "model": "P12 reference 50/50",
+      "n": 1000,
+      "mae": 3.1819689293223243,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "fold": 5,
+      "model": "P12 reference 50/50",
+      "n": 1000,
+      "mae": 3.147927878165374,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "fold": 1,
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.28556026342771,
+      "gain_vs_p12": -0.04089201280479804
+    },
+    {
+      "fold": 2,
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.135299109682265,
+      "gain_vs_p12": -0.010156541019831433
+    },
+    {
+      "fold": 3,
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.126158427253863,
+      "gain_vs_p12": -0.03069456653589908
+    },
+    {
+      "fold": 4,
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.2570578810031665,
+      "gain_vs_p12": -0.07508895168084218
+    },
+    {
+      "fold": 5,
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.171870981745432,
+      "gain_vs_p12": -0.02394310358005791
+    },
+    {
+      "fold": 1,
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.2690525821360135,
+      "gain_vs_p12": -0.024384331513101376
+    },
+    {
+      "fold": 2,
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.1439096551894017,
+      "gain_vs_p12": -0.018767086526968235
+    },
+    {
+      "fold": 3,
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.137012859362638,
+      "gain_vs_p12": -0.04154899864467376
+    },
+    {
+      "fold": 4,
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.214573667727744,
+      "gain_vs_p12": -0.03260473840541955
+    },
+    {
+      "fold": 5,
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 1000,
+      "mae": 3.2189349778970673,
+      "gain_vs_p12": -0.07100709973169339
+    },
+    {
+      "fold": 1,
+      "model": "P17 blend 50/50",
+      "n": 1000,
+      "mae": 3.2493681876012714,
+      "gain_vs_p12": -0.004699936978359354
+    },
+    {
+      "fold": 2,
+      "model": "P17 blend 50/50",
+      "n": 1000,
+      "mae": 3.121773976002324,
+      "gain_vs_p12": 0.0033685926601094707
+    },
+    {
+      "fold": 3,
+      "model": "P17 blend 50/50",
+      "n": 1000,
+      "mae": 3.1109964345127126,
+      "gain_vs_p12": -0.015532573794748483
+    },
+    {
+      "fold": 4,
+      "model": "P17 blend 50/50",
+      "n": 1000,
+      "mae": 3.2103555006419144,
+      "gain_vs_p12": -0.028386571319590104
+    },
+    {
+      "fold": 5,
+      "model": "P17 blend 50/50",
+      "n": 1000,
+      "mae": 3.1795461488898016,
+      "gain_vs_p12": -0.03161827072442769
+    }
+  ],
+  "segments": [
+    {
+      "segment": "all",
+      "model": "P12 reference 50/50",
+      "n": 5000,
+      "sellers": 3086,
+      "mae": 3.1590342974982013,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "all",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 5000,
+      "sellers": 3086,
+      "mae": 3.1951893326224874,
+      "gain_vs_p12": -0.03615503512428608
+    },
+    {
+      "segment": "all",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 5000,
+      "sellers": 3086,
+      "mae": 3.1966967484625726,
+      "gain_vs_p12": -0.037662450964371263
+    },
+    {
+      "segment": "all",
+      "model": "P17 blend 50/50",
+      "n": 5000,
+      "sellers": 3086,
+      "mae": 3.1744080495296054,
+      "gain_vs_p12": -0.01537375203140412
+    },
+    {
+      "segment": "seller_dealer",
+      "model": "P12 reference 50/50",
+      "n": 2043,
+      "sellers": 129,
+      "mae": 2.5262505703439895,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "seller_dealer",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 2043,
+      "sellers": 129,
+      "mae": 2.557896585644371,
+      "gain_vs_p12": -0.03164601530038169
+    },
+    {
+      "segment": "seller_dealer",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 2043,
+      "sellers": 129,
+      "mae": 2.5549944953010164,
+      "gain_vs_p12": -0.028743924957026934
+    },
+    {
+      "segment": "seller_dealer",
+      "model": "P17 blend 50/50",
+      "n": 2043,
+      "sellers": 129,
+      "mae": 2.540280730360644,
+      "gain_vs_p12": -0.01403016001665458
+    },
+    {
+      "segment": "seller_private",
+      "model": "P12 reference 50/50",
+      "n": 2957,
+      "sellers": 2957,
+      "mae": 3.5962264363470537,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "seller_private",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 2957,
+      "sellers": 2957,
+      "mae": 3.6354967665339832,
+      "gain_vs_p12": -0.03927033018692949
+    },
+    {
+      "segment": "seller_private",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 2957,
+      "sellers": 2957,
+      "mae": 3.6400507231697286,
+      "gain_vs_p12": -0.04382428682267481
+    },
+    {
+      "segment": "seller_private",
+      "model": "P17 blend 50/50",
+      "n": 2957,
+      "sellers": 2957,
+      "mae": 3.6125284800545243,
+      "gain_vs_p12": -0.01630204370747057
+    },
+    {
+      "segment": "firm",
+      "model": "P12 reference 50/50",
+      "n": 1206,
+      "sellers": 712,
+      "mae": 2.0101990049751244,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "firm",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 1206,
+      "sellers": 712,
+      "mae": 2.0101990049751244,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "firm",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 1206,
+      "sellers": 712,
+      "mae": 2.0101990049751244,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "firm",
+      "model": "P17 blend 50/50",
+      "n": 1206,
+      "sellers": 712,
+      "mae": 2.0101990049751244,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "negotiable",
+      "model": "P12 reference 50/50",
+      "n": 3794,
+      "sellers": 2488,
+      "mae": 3.5242149413524007,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "negotiable",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 3794,
+      "sellers": 2488,
+      "mae": 3.5718625891176696,
+      "gain_vs_p12": -0.047647647765268974
+    },
+    {
+      "segment": "negotiable",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 3794,
+      "sellers": 2488,
+      "mae": 3.5738491677155677,
+      "gain_vs_p12": -0.049634226363167055
+    },
+    {
+      "segment": "negotiable",
+      "model": "P17 blend 50/50",
+      "n": 3794,
+      "sellers": 2488,
+      "mae": 3.5444755528856158,
+      "gain_vs_p12": -0.020260611533215123
+    },
+    {
+      "segment": "km_missing",
+      "model": "P12 reference 50/50",
+      "n": 816,
+      "sellers": 591,
+      "mae": 5.737476703107204,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "km_missing",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 816,
+      "sellers": 591,
+      "mae": 5.7652877965134826,
+      "gain_vs_p12": -0.027811093406278964
+    },
+    {
+      "segment": "km_missing",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 816,
+      "sellers": 591,
+      "mae": 5.7877555928869775,
+      "gain_vs_p12": -0.050278889779773905
+    },
+    {
+      "segment": "km_missing",
+      "model": "P17 blend 50/50",
+      "n": 816,
+      "sellers": 591,
+      "mae": 5.7576891648745825,
+      "gain_vs_p12": -0.020212461767378898
+    },
+    {
+      "segment": "km_observed",
+      "model": "P12 reference 50/50",
+      "n": 4184,
+      "sellers": 2582,
+      "mae": 2.6561640769014176,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "km_observed",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 4184,
+      "sellers": 2582,
+      "mae": 2.693946419970706,
+      "gain_vs_p12": -0.037782343069288515
+    },
+    {
+      "segment": "km_observed",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 4184,
+      "sellers": 2582,
+      "mae": 2.6913659604486355,
+      "gain_vs_p12": -0.03520188354721787
+    },
+    {
+      "segment": "km_observed",
+      "model": "P17 blend 50/50",
+      "n": 4184,
+      "sellers": 2582,
+      "mae": 2.67059414175678,
+      "gain_vs_p12": -0.014430064855362357
+    },
+    {
+      "segment": "old_le_2011",
+      "model": "P12 reference 50/50",
+      "n": 1906,
+      "sellers": 1250,
+      "mae": 4.508341710426428,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "old_le_2011",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 1906,
+      "sellers": 1250,
+      "mae": 4.547279663775253,
+      "gain_vs_p12": -0.03893795334882544
+    },
+    {
+      "segment": "old_le_2011",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 1906,
+      "sellers": 1250,
+      "mae": 4.560003120991705,
+      "gain_vs_p12": -0.051661410565277066
+    },
+    {
+      "segment": "old_le_2011",
+      "model": "P17 blend 50/50",
+      "n": 1906,
+      "sellers": 1250,
+      "mae": 4.528059095250612,
+      "gain_vs_p12": -0.01971738482418406
+    },
+    {
+      "segment": "recent_gt_2011",
+      "model": "P12 reference 50/50",
+      "n": 3094,
+      "sellers": 1955,
+      "mae": 2.327819065099624,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "recent_gt_2011",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 3094,
+      "sellers": 1955,
+      "mae": 2.3622597362497753,
+      "gain_vs_p12": -0.034440671150151037
+    },
+    {
+      "segment": "recent_gt_2011",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 3094,
+      "sellers": 1955,
+      "mae": 2.3568577225929785,
+      "gain_vs_p12": -0.029038657493354325
+    },
+    {
+      "segment": "recent_gt_2011",
+      "model": "P17 blend 50/50",
+      "n": 3094,
+      "sellers": 1955,
+      "mae": 2.340517004557323,
+      "gain_vs_p12": -0.012697939457698926
+    },
+    {
+      "segment": "neg_dealer",
+      "model": "P12 reference 50/50",
+      "n": 1435,
+      "sellers": 129,
+      "mae": 3.323574853806809,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "neg_dealer",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 1435,
+      "sellers": 129,
+      "mae": 3.368629076286724,
+      "gain_vs_p12": -0.04505422247991486
+    },
+    {
+      "segment": "neg_dealer",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 1435,
+      "sellers": 129,
+      "mae": 3.3644973894773353,
+      "gain_vs_p12": -0.04092253567052628
+    },
+    {
+      "segment": "neg_dealer",
+      "model": "P17 blend 50/50",
+      "n": 1435,
+      "sellers": 129,
+      "mae": 3.343549499739928,
+      "gain_vs_p12": -0.01997464593311893
+    },
+    {
+      "segment": "neg_private",
+      "model": "P12 reference 50/50",
+      "n": 2359,
+      "sellers": 2359,
+      "mae": 3.6462660331828056,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "neg_private",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 2359,
+      "sellers": 2359,
+      "mae": 3.6954912838664637,
+      "gain_vs_p12": -0.04922525068365813
+    },
+    {
+      "segment": "neg_private",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 2359,
+      "sellers": 2359,
+      "mae": 3.7011996559613767,
+      "gain_vs_p12": -0.054933622778571056
+    },
+    {
+      "segment": "neg_private",
+      "model": "P17 blend 50/50",
+      "n": 2359,
+      "sellers": 2359,
+      "mae": 3.66670060005139,
+      "gain_vs_p12": -0.02043456686858436
+    },
+    {
+      "segment": "neg_km_missing",
+      "model": "P12 reference 50/50",
+      "n": 634,
+      "sellers": 486,
+      "mae": 6.166058343431352,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "neg_km_missing",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 634,
+      "sellers": 486,
+      "mae": 6.201853063020508,
+      "gain_vs_p12": -0.03579471958915548
+    },
+    {
+      "segment": "neg_km_missing",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 634,
+      "sellers": 486,
+      "mae": 6.23077060535611,
+      "gain_vs_p12": -0.06471226192475754
+    },
+    {
+      "segment": "neg_km_missing",
+      "model": "P17 blend 50/50",
+      "n": 634,
+      "sellers": 486,
+      "mae": 6.19207312072186,
+      "gain_vs_p12": -0.026014777290507496
+    },
+    {
+      "segment": "neg_old_no_km",
+      "model": "P12 reference 50/50",
+      "n": 492,
+      "sellers": 393,
+      "mae": 6.635394135703919,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "neg_old_no_km",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 492,
+      "sellers": 393,
+      "mae": 6.610704104012878,
+      "gain_vs_p12": 0.024690031691041447
+    },
+    {
+      "segment": "neg_old_no_km",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 492,
+      "sellers": 393,
+      "mae": 6.700895955124452,
+      "gain_vs_p12": -0.06550181942053257
+    },
+    {
+      "segment": "neg_old_no_km",
+      "model": "P17 blend 50/50",
+      "n": 492,
+      "sellers": 393,
+      "mae": 6.626697013657994,
+      "gain_vs_p12": 0.008697122045925099
+    },
+    {
+      "segment": "history_absent",
+      "model": "P12 reference 50/50",
+      "n": 1718,
+      "sellers": 1141,
+      "mae": 3.449484064608748,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "history_absent",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 1718,
+      "sellers": 1141,
+      "mae": 3.4654228199651067,
+      "gain_vs_p12": -0.01593875535635858
+    },
+    {
+      "segment": "history_absent",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 1718,
+      "sellers": 1141,
+      "mae": 3.4540769393643074,
+      "gain_vs_p12": -0.004592874755559251
+    },
+    {
+      "segment": "history_absent",
+      "model": "P17 blend 50/50",
+      "n": 1718,
+      "sellers": 1141,
+      "mae": 3.441987169783111,
+      "gain_vs_p12": 0.0074968948256373125
+    },
+    {
+      "segment": "history_oui",
+      "model": "P12 reference 50/50",
+      "n": 2396,
+      "sellers": 1548,
+      "mae": 2.767694563437183,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "history_oui",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 2396,
+      "sellers": 1548,
+      "mae": 2.812814240497274,
+      "gain_vs_p12": -0.045119677060091234
+    },
+    {
+      "segment": "history_oui",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 2396,
+      "sellers": 1548,
+      "mae": 2.8381429378336906,
+      "gain_vs_p12": -0.07044837439650786
+    },
+    {
+      "segment": "history_oui",
+      "model": "P17 blend 50/50",
+      "n": 2396,
+      "sellers": 1548,
+      "mae": 2.801476133218781,
+      "gain_vs_p12": -0.033781569781598186
+    },
+    {
+      "segment": "history_non",
+      "model": "P12 reference 50/50",
+      "n": 886,
+      "sellers": 622,
+      "mae": 3.654132833518836,
+      "gain_vs_p12": 0.0
+    },
+    {
+      "segment": "history_non",
+      "model": "P17 S5 auxiliary sans entretien",
+      "n": 886,
+      "sellers": 622,
+      "mae": 3.7052453026872625,
+      "gain_vs_p12": -0.0511124691684266
+    },
+    {
+      "segment": "history_non",
+      "model": "P17 S6 auxiliary sans entretien",
+      "n": 886,
+      "sellers": 622,
+      "mae": 3.6672562995885567,
+      "gain_vs_p12": -0.013123466069720813
+    },
+    {
+      "segment": "history_non",
+      "model": "P17 blend 50/50",
+      "n": 886,
+      "sellers": 622,
+      "mae": 3.6640738992871795,
+      "gain_vs_p12": -0.009941065768343638
+    }
+  ],
+  "history_residual_contrast": {
+    "P12": {
+      "median_residual_by_history": {
+        "absent": 0.0,
+        "oui": 0.0,
+        "non": 0.0
+      },
+      "non_minus_oui": 0.0
+    },
+    "P17 blend": {
+      "median_residual_by_history": {
+        "absent": 0.0,
+        "oui": 0.0,
+        "non": 0.0
+      },
+      "non_minus_oui": 0.0
+    }
+  },
+  "reserved_splits_used": [],
+  "test_data_used": false,
+  "external_data": false,
+  "pretrained_models": false,
+  "submission_created": false,
+  "note": "CIs use paired MAE loss differences (reference absolute error minus candidate absolute error)."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "catboost",
+  "device": "cuda",
+  "n_estimators": 4,
+  "split": "seller_group_106",
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "allow_pretrained": false,
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10"
+  }
+}

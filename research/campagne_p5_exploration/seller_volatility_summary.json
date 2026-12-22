@@ -1,0 +1,6 @@
+{
+  "seller_count_n_ge_5": 114,
+  "ads_n_ge_5": 1991,
+  "corr_target_sd_residual_mae": 0.6229238312493489,
+  "corr_target_sd_residual_sd": 0.6531833025035773
+}

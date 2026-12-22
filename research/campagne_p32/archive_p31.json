@@ -1,0 +1,8 @@
+{
+  "status": "closed_secondary_candidates_retained",
+  "reference": "S9",
+  "secondary": ["0.75*S9 + 0.25*P29_mass", "0.75*S9 + 0.25*P29_truncated"],
+  "source": "research/campagne_p31/oof_aligned.npz",
+  "results": "research/campagne_p31/results.json",
+  "promotion": false
+}

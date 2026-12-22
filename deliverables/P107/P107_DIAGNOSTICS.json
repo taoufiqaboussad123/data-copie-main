@@ -1,0 +1,114 @@
+{
+  "completed_p107_folds": [
+    1
+  ],
+  "n_completed": 1342,
+  "grouped_folds": [
+    {
+      "fold": 1,
+      "n_train": 3658,
+      "n_valid": 1342,
+      "shared_sellers": 0
+    },
+    {
+      "fold": 2,
+      "n_train": 4074,
+      "n_valid": 926,
+      "shared_sellers": 0
+    },
+    {
+      "fold": 3,
+      "n_train": 4137,
+      "n_valid": 863,
+      "shared_sellers": 0
+    },
+    {
+      "fold": 4,
+      "n_train": 3896,
+      "n_valid": 1104,
+      "shared_sellers": 0
+    },
+    {
+      "fold": 5,
+      "n_train": 4235,
+      "n_valid": 765,
+      "shared_sellers": 0
+    }
+  ],
+  "historical_shared_sellers": [
+    {
+      "seed": 84471613,
+      "fold": 1,
+      "shared_sellers": 107
+    },
+    {
+      "seed": 84471613,
+      "fold": 2,
+      "shared_sellers": 112
+    },
+    {
+      "seed": 84471613,
+      "fold": 3,
+      "shared_sellers": 111
+    },
+    {
+      "seed": 84471613,
+      "fold": 4,
+      "shared_sellers": 110
+    },
+    {
+      "seed": 84471613,
+      "fold": 5,
+      "shared_sellers": 108
+    },
+    {
+      "seed": 84471614,
+      "fold": 1,
+      "shared_sellers": 112
+    },
+    {
+      "seed": 84471614,
+      "fold": 2,
+      "shared_sellers": 110
+    },
+    {
+      "seed": 84471614,
+      "fold": 3,
+      "shared_sellers": 108
+    },
+    {
+      "seed": 84471614,
+      "fold": 4,
+      "shared_sellers": 103
+    },
+    {
+      "seed": 84471614,
+      "fold": 5,
+      "shared_sellers": 100
+    }
+  ],
+  "p104_seed_mae": {
+    "84471613": 2.6103333107431057,
+    "84471614": 2.645714586785598
+  },
+  "p104_pooled_mae": 2.628023948764352,
+  "catboost_vs_pool": {
+    "mae": 3.564642030325959,
+    "reference_mae": 3.214378287694082,
+    "gain": -0.3502637426318773,
+    "ci95": [
+      -0.46616778866323294,
+      -0.2453070568346775
+    ],
+    "residual_corr": 0.9169164964266601,
+    "signed_median_residual": -0.12542174739641587,
+    "base_median_residual": 0.0,
+    "fraction_lower_abs_error": 0.30625931445603577,
+    "fraction_higher_abs_error": 0.5640834575260805,
+    "observationwise_oracle_mae": 2.6761758883588143
+  },
+  "price_quartile_cut_mad": [
+    58500.0,
+    197000.0
+  ]
+}

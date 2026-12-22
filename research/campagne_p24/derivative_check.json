@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "residuals": [
+    -20.0,
+    -3.0,
+    -0.3,
+    0.0,
+    0.3,
+    3.0,
+    20.0
+  ],
+  "checks": [
+    {
+      "delta": 0.5,
+      "max_gradient_error": 5.563796201535354e-09,
+      "max_curvature_error": 2.0001202898356496e-06
+    },
+    {
+      "delta": 2.0,
+      "max_gradient_error": 1.777734071062298e-10,
+      "max_curvature_error": 3.146044491586508e-08
+    }
+  ],
+  "gradient": "r / sqrt(r^2 + delta^2)",
+  "curvature": "delta^2 / (r^2 + delta^2)^(3/2)"
+}

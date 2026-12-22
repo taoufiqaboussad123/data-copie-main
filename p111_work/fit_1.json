@@ -1,0 +1,31 @@
+{
+  "P110_replay_max_abs": 3.7470027081099033e-16,
+  "P110_replay": {
+    "success": true,
+    "nit": 17,
+    "loss": 0.5076636270930185,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+  },
+  "focus": {
+    "success": true,
+    "nit": 11,
+    "loss": 0.28744872106170993,
+    "init_loss": 0.2903595502055042,
+    "shift_abs_mean": 0.159381583131683
+  },
+  "risk": {
+    "success": true,
+    "nit": 19,
+    "loss": 3.262612785088087,
+    "init_loss": 3.328795928232707,
+    "shift_abs_mean": 0.3193841674825016
+  },
+  "risk_interact": {
+    "success": true,
+    "nit": 24,
+    "loss": 3.243068983689419,
+    "init_loss": 3.328795928232707,
+    "shift_abs_mean": 0.33921772660404875
+  },
+  "seconds": 3.8446948528289795
+}

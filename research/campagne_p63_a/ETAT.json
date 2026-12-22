@@ -1,0 +1,23 @@
+{
+  "status": "cpu_pilot_completed_not_promising",
+  "training_runs": 1,
+  "pilot_mae": 4.083663465023041,
+  "s11_same_fold_mae": 3.2097552893830614,
+  "torch_version": "2.9.1+cpu",
+  "torch_license": "BSD-3-Clause",
+  "cuda_download": "suspended_partials_preserved",
+  "cpu_affinity_limit": 11,
+  "full_validation_run": false,
+  "gpu_detected": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "driver": "610.74",
+  "vram_total_mib": 6141,
+  "vram_free_mib_at_check": 5768,
+  "compute_capability": "8.9",
+  "python": "3.12.13",
+  "torch_in_historical_environment": false,
+  "cuda_torch_verified": false,
+  "static_syntax_check": "passed",
+  "preprocessing_smoke_test": "passed",
+  "outer_split_alignment": "passed",
+  "full_competition_rules_accessible": false
+}

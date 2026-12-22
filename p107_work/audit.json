@@ -1,0 +1,183 @@
+{
+  "manifest_rows": 1391,
+  "manifest_ok": 1391,
+  "manifest_issues": [],
+  "official_and_caches": {
+    "data/train.csv": {
+      "exists": true,
+      "sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0"
+    },
+    "data/test.csv": {
+      "exists": true,
+      "sha256": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241"
+    },
+    "data/sample_submission.csv": {
+      "exists": true,
+      "sha256": "ff8f7951d7c974096689546c681e0b3654352368c758a03e23ddf967230370c0"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471613_1.npz": {
+      "exists": true,
+      "sha256": "18aa48dbf97a89271193d45a64406bfce52bad7eca135e41920e97758d9068b7",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471613_1.npz": {
+      "exists": true,
+      "sha256": "bcfb85de6ea7baf431a4462969ff06c8436bc16664c9acb60782cf6c1e41d2ee"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471613_2.npz": {
+      "exists": true,
+      "sha256": "84eaa3868059c0e38a6c57840ef7930444b629f32bf9e7b34be6f502881b7e2e",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471613_2.npz": {
+      "exists": true,
+      "sha256": "9e369981f368cda803ad87157543ed1affa94eed862633a427774f73ac96a20d"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471613_3.npz": {
+      "exists": true,
+      "sha256": "2c5273a3e68d7f80d7315ca2e77b1ffa78229e1a58ec274f26d150f3a47f80b0",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471613_3.npz": {
+      "exists": true,
+      "sha256": "9ed708ac20ca85c50e314b2d34847556bed2e87e93da9345c56a2448f3afbc17"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471613_4.npz": {
+      "exists": true,
+      "sha256": "ca1cb6efedfb17b0caa6ce80d335c756867e3e45186bd7accbc1ffc5f3d9af56",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471613_4.npz": {
+      "exists": true,
+      "sha256": "84e7279450e2da71e1b2e1dbd3f469785fffa315190a1b497196b5bda25e88e7"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471613_5.npz": {
+      "exists": true,
+      "sha256": "150268ffd88fe043f974b2b4d196a7424b13b82096b7af17c9ce96466ecb2d1f",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471613_5.npz": {
+      "exists": true,
+      "sha256": "5525715b1d21d3c1104187b84a2d478b349a2840e4825955bb92069891437dac"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471614_1.npz": {
+      "exists": true,
+      "sha256": "ebe6a393db47915eaa030c217ae99f7cca611181b367a29c65b338f9282b77b6",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471614_1.npz": {
+      "exists": true,
+      "sha256": "c57af96303bba6d85c24dd7524c97abdcd56c07047732b6d513fd068c1ec3cb5"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471614_2.npz": {
+      "exists": true,
+      "sha256": "c0a6c10e7e51469bf9281bf44f362f69c2451ec567bea560640a0005663ca61e",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471614_2.npz": {
+      "exists": true,
+      "sha256": "beb30de41b17b9448561ec169a0dfe8026955ee1b14716dc12f5577370139fe1"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471614_3.npz": {
+      "exists": true,
+      "sha256": "4c95bf3646e0eb667ae7034d32bbc1735134e26644fe730efa078645603b771f",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471614_3.npz": {
+      "exists": true,
+      "sha256": "7bb8471013b2183d0e42e478d9ec725aa9972189c7cde8f1e5aa7c86a088291b"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471614_4.npz": {
+      "exists": true,
+      "sha256": "431b8143c5f8338783544e7d3e7ab5f4115068ce3ff5c7352d00f41e42b19db5",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471614_4.npz": {
+      "exists": true,
+      "sha256": "a3337cb375fee7ab96d922c2f7246424bdff2cab453cd750b0dedda60d4e31ed"
+    },
+    "research/campagne_p83_quater_reprise/fold_84471614_5.npz": {
+      "exists": true,
+      "sha256": "6d762d704337413424b9cad4a3b595e3b2e723ee194d61b8adca66f93f7fa5a2",
+      "historical_hash_pass": true
+    },
+    "p103_work/graph_features_84471614_5.npz": {
+      "exists": true,
+      "sha256": "a2359ce761a422689514f3d032f8101f3fdf40933bf54127872378280bac3974"
+    }
+  },
+  "historical_sources": {
+    "research/campagne_p83_quater/fold_84471613_1.npz": {
+      "exists": false,
+      "expected": "18aa48dbf97a89271193d45a64406bfce52bad7eca135e41920e97758d9068b7",
+      "actual": null,
+      "pass": false
+    },
+    "research/campagne_p83_quater/fold_84471613_2.npz": {
+      "exists": false,
+      "expected": "84eaa3868059c0e38a6c57840ef7930444b629f32bf9e7b34be6f502881b7e2e",
+      "actual": null,
+      "pass": false
+    },
+    "research/campagne_p83_quater/fold_84471614_1.npz": {
+      "exists": false,
+      "expected": "ebe6a393db47915eaa030c217ae99f7cca611181b367a29c65b338f9282b77b6",
+      "actual": null,
+      "pass": false
+    },
+    "research/campagne_p83_quater/fold_84471614_2.npz": {
+      "exists": false,
+      "expected": "c0a6c10e7e51469bf9281bf44f362f69c2451ec567bea560640a0005663ca61e",
+      "actual": null,
+      "pass": false
+    },
+    "data/train.csv": {
+      "exists": true,
+      "expected": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+      "actual": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+      "pass": true
+    },
+    "research/campagne_p83_quater/run.py": {
+      "exists": true,
+      "expected": "4f3c3437f4545b42944cfb21d71d12ff80b1eac891a222efa9a446dadef38156",
+      "actual": "4f3c3437f4545b42944cfb21d71d12ff80b1eac891a222efa9a446dadef38156",
+      "pass": true
+    },
+    "research/campagne_p83_quater/MANIFESTE.md": {
+      "exists": true,
+      "expected": "bb5cdaa2722b1eaa91a1a54385b3b2fe55a74abc67165b4c6f0870d4d342019a",
+      "actual": "bb5cdaa2722b1eaa91a1a54385b3b2fe55a74abc67165b4c6f0870d4d342019a",
+      "pass": true
+    },
+    "research/campagne_p83_bis/pilote.py": {
+      "exists": true,
+      "expected": "7f578f66dfb3117844d50162d3c9710e4b901999fe0e2dd02b56e5a206cbce74",
+      "actual": "7f578f66dfb3117844d50162d3c9710e4b901999fe0e2dd02b56e5a206cbce74",
+      "pass": true
+    },
+    "research/campagne_p83_ter/run.py": {
+      "exists": true,
+      "expected": "eb1e98a6636e6a1832b747236f684aa3f3a752ccf236d6bd3488c7cb0fa45598",
+      "actual": "eb1e98a6636e6a1832b747236f684aa3f3a752ccf236d6bd3488c7cb0fa45598",
+      "pass": true
+    },
+    "research/campagne_p83_quater_reprise/resume.py": {
+      "exists": true,
+      "expected": "869fc8b3cee3d696a9d0b800a66a26b111ea56f319b3b5aeef3bc221cf07d866",
+      "actual": "869fc8b3cee3d696a9d0b800a66a26b111ea56f319b3b5aeef3bc221cf07d866",
+      "pass": true
+    },
+    "research/campagne_p22/run.py": {
+      "exists": true,
+      "expected": "6bc827aa450befd4b7fc47a1bb501ba6265f1bdeda80754dccef67ddffe6b2d9",
+      "actual": "6bc827aa450befd4b7fc47a1bb501ba6265f1bdeda80754dccef67ddffe6b2d9",
+      "pass": true
+    },
+    "research/campagne_p28/run_executed.py": {
+      "exists": true,
+      "expected": "332a18931a9017fe293d10dca17359629a78a2d717de48a9a333b3c56b0bbf17",
+      "actual": "332a18931a9017fe293d10dca17359629a78a2d717de48a9a333b3c56b0bbf17",
+      "pass": true
+    }
+  }
+}

@@ -1,0 +1,495 @@
+[
+  {
+    "campaign": "P0",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P1",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P2",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P3",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P4",
+    "documents": [
+      "research/campagne_p4/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P5",
+    "documents": [
+      "research/campagne_p5_exploration/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P6",
+    "documents": [
+      "research/campagne_p6/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P7",
+    "documents": [
+      "research/campagne_p7/BILAN.md",
+      "research/campagne_p7/PLAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P8",
+    "documents": [
+      "research/campagne_p8/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P9",
+    "documents": [
+      "research/campagne_p9/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P10",
+    "documents": [
+      "research/campagne_p10/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P11",
+    "documents": [
+      "research/campagne_p11/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P12",
+    "documents": [
+      "research/campagne_p12/BILAN.md",
+      "research/campagne_p12/PLAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P13",
+    "documents": [
+      "research/campagne_p13/CLOTURE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P14",
+    "documents": [
+      "research/campagne_p14/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P15",
+    "documents": [
+      "research/campagne_p15/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P16",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P17",
+    "documents": [
+      "research/campagne_p17/BILAN.md",
+      "research/campagne_p17/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P18",
+    "documents": [
+      "research/campagne_p18/BILAN.md",
+      "research/campagne_p18/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P19",
+    "documents": [
+      "research/campagne_p19/BILAN.md",
+      "research/campagne_p19/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P20",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P21",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P22",
+    "documents": [
+      "research/campagne_p22/BILAN.md",
+      "research/campagne_p22/CLOTURE.md",
+      "research/campagne_p22/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P23",
+    "documents": [
+      "research/campagne_p23/BILAN.md",
+      "research/campagne_p23/CLOTURE.md",
+      "research/campagne_p23/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P24",
+    "documents": [
+      "research/campagne_p24/BILAN.md",
+      "research/campagne_p24/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P25",
+    "documents": [
+      "research/campagne_p25/BILAN.md",
+      "research/campagne_p25/CLOTURE.md",
+      "research/campagne_p25/PROTOCOLE.md",
+      "research/campagne_p25bis/BILAN.md",
+      "research/campagne_p25bis/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P26",
+    "documents": [
+      "research/campagne_p26/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P27",
+    "documents": [
+      "research/campagne_p27_audit_astra/SYNTHESE.md",
+      "research/campagne_p27_audit_astra/PLAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P28",
+    "documents": [
+      "research/campagne_p28/BILAN.md",
+      "research/campagne_p28/SYNTHESE.md",
+      "research/campagne_p28/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P29",
+    "documents": [
+      "research/campagne_p29/BILAN.md",
+      "research/campagne_p29/SYNTHESE.md",
+      "research/campagne_p29/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P30",
+    "documents": [
+      "research/campagne_p30/BILAN.md",
+      "research/campagne_p30/SYNTHESE.md",
+      "research/campagne_p30/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P31",
+    "documents": [
+      "research/campagne_p31/BILAN.md",
+      "research/campagne_p31/SYNTHESE.md",
+      "research/campagne_p31/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P32",
+    "documents": [
+      "research/campagne_p32/BILAN.md",
+      "research/campagne_p32/SYNTHESE.md",
+      "research/campagne_p32/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P33",
+    "documents": [
+      "research/campagne_p33/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P34",
+    "documents": [
+      "research/campagne_p34/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P35",
+    "documents": [
+      "research/campagne_p35_audit_fondamental_astra/SYNTHESE.md",
+      "research/campagne_p35_audit_fondamental_astra/PLAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P36",
+    "documents": [
+      "research/campagne_p36/BILAN.md",
+      "research/campagne_p36/SYNTHESE.md",
+      "research/campagne_p36/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P37",
+    "documents": [
+      "research/campagne_p37_simplicite/BILAN.md",
+      "research/campagne_p37_simplicite/SYNTHESE.md",
+      "research/campagne_p37_simplicite/CLOTURE.md",
+      "research/campagne_p37_simplicite/PLAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P38",
+    "documents": [
+      "research/campagne_p38/BILAN.md",
+      "research/campagne_p38/SYNTHESE.md",
+      "research/campagne_p38/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P39",
+    "documents": [
+      "research/campagne_p39_validation/SYNTHESE.md",
+      "research/campagne_p39_validation/PLAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P40",
+    "documents": [
+      "research/campagne_p40/BILAN.md",
+      "research/campagne_p40/PLAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P41",
+    "documents": [
+      "research/campagne_p41_vendeurs/PLAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P42",
+    "documents": [
+      "research/campagne_p42/BILAN.md",
+      "research/campagne_p42/SYNTHESE.md",
+      "research/campagne_p42/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P43",
+    "documents": [
+      "research/campagne_p43_geographie/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P44",
+    "documents": [
+      "research/campagne_p44/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P45",
+    "documents": [
+      "research/campagne_p45/BILAN.md",
+      "research/campagne_p45/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P46",
+    "documents": [
+      "research/campagne_p46/BILAN.md",
+      "research/campagne_p46/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P47",
+    "documents": [
+      "research/campagne_p47/BILAN.md",
+      "research/campagne_p47/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P48",
+    "documents": [
+      "research/campagne_p48/BILAN.md",
+      "research/campagne_p48/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P49",
+    "documents": [
+      "research/campagne_p49/BILAN.md",
+      "research/campagne_p49/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P50",
+    "documents": [
+      "research/campagne_p50/BILAN.md",
+      "research/campagne_p50/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P51",
+    "documents": [
+      "research/campagne_p51/BILAN.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P52",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P53",
+    "documents": [
+      "research/campagne_p53/BILAN.md",
+      "research/campagne_p53/CLOTURE.md",
+      "research/campagne_p53/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P54",
+    "documents": [
+      "research/campagne_p54/BILAN.md",
+      "research/campagne_p54/CLOTURE.md",
+      "research/campagne_p54/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P55",
+    "documents": [
+      "research/campagne_p55/BILAN.md",
+      "research/campagne_p55/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P56",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P57",
+    "documents": [
+      "research/campagne_p57/BILAN.md",
+      "research/campagne_p57/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P58",
+    "documents": [
+      "research/campagne_p58/BILAN.md",
+      "research/campagne_p58/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P59",
+    "documents": [],
+    "note": "Aucun résumé autonome identifié dans un dossier portant ce numéro."
+  },
+  {
+    "campaign": "P60",
+    "documents": [
+      "research/campagne_p60/BILAN.md",
+      "research/campagne_p60/CLOTURE.md",
+      "research/campagne_p60/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P61",
+    "documents": [
+      "research/campagne_p61/BILAN.md",
+      "research/campagne_p61/CLOTURE.md",
+      "research/campagne_p61/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P62",
+    "documents": [
+      "research/campagne_p62/BILAN.md",
+      "research/campagne_p62/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P63",
+    "documents": [
+      "research/campagne_p63/PLAN.md",
+      "research/campagne_p63_a/BILAN.md",
+      "research/campagne_p63_a/PROTOCOLE.md"
+    ],
+    "note": ""
+  },
+  {
+    "campaign": "P64",
+    "documents": [
+      "research/campagne_p64/BILAN.md",
+      "research/campagne_p64/PROTOCOLE.md"
+    ],
+    "note": ""
+  }
+]

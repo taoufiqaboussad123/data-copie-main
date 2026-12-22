@@ -1,0 +1,578 @@
+{
+  "seed": 220319,
+  "confirmation_seeds_used": [],
+  "segments": {
+    "all": {
+      "n": 5000,
+      "mae": {
+        "s11": 2.990841562384679,
+        "p54_segment": 2.9800999079115926,
+        "economic": 2.990816888638468,
+        "joint": 2.9908153884362654
+      },
+      "comparisons": {
+        "p54_segment": {
+          "gain": 0.010741654473086244,
+          "ci95": [
+            -0.0037110348234316694,
+            0.026134406443148062
+          ],
+          "ci_bonferroni_3": [
+            -0.007692446833089055,
+            0.029803756242989424
+          ],
+          "fold_gain": [
+            0.009248075816279894,
+            0.020386155215483526,
+            0.015741740177336046,
+            -0.0035570180796286235,
+            0.01188931923596038
+          ]
+        },
+        "economic": {
+          "gain": 2.4673746210508727e-05,
+          "ci95": [
+            -0.00013375479256948303,
+            0.00018476801137180557
+          ],
+          "ci_bonferroni_3": [
+            -0.00016995794294850597,
+            0.0002175751912961496
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            0.00017231642076794107,
+            -4.894768971539742e-05,
+            0.0
+          ]
+        },
+        "joint": {
+          "gain": 2.6173948413179326e-05,
+          "ci95": [
+            -0.0001262755578745389,
+            0.0001822004965721925
+          ],
+          "ci_bonferroni_3": [
+            -0.00016333310180031329,
+            0.00021316711608004965
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            0.00017231642076794107,
+            -4.144667870204444e-05,
+            0.0
+          ]
+        }
+      }
+    },
+    "target": {
+      "n": 492,
+      "mae": {
+        "s11": 6.355956317818591,
+        "p54_segment": 6.2467931626043,
+        "economic": 6.355705568365232,
+        "joint": 6.355690322407887
+      },
+      "comparisons": {
+        "p54_segment": {
+          "gain": 0.10916315521429108,
+          "ci95": [
+            -0.03210536791363939,
+            0.2599050166364749
+          ],
+          "ci_bonferroni_3": [
+            -0.05602199683205113,
+            0.3048056920164334
+          ],
+          "fold_gain": [
+            0.09633412308624893,
+            0.21235578349462006,
+            0.1639764601805838,
+            -0.03866323999596331,
+            0.10615463603536054
+          ]
+        },
+        "economic": {
+          "gain": 0.00025074945335882854,
+          "ci95": [
+            -0.0013938185317264153,
+            0.0019008846443823312
+          ],
+          "ci_bonferroni_3": [
+            -0.0017421276128167908,
+            0.002324055271331592
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            0.0017949627163327193,
+            -0.000532040105602146,
+            0.0
+          ]
+        },
+        "joint": {
+          "gain": 0.00026599541070304193,
+          "ci95": [
+            -0.0012736479959170354,
+            0.0018356475559593377
+          ],
+          "ci_bonferroni_3": [
+            -0.0015960691881889077,
+            0.002147932000277239
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            0.0017949627163327193,
+            -0.00045050737719613517,
+            0.0
+          ]
+        }
+      }
+    },
+    "target_dealer": {
+      "n": 168,
+      "mae": {
+        "s11": 7.098938187408343,
+        "p54_segment": 7.0870242458839625,
+        "economic": 7.098058172075543,
+        "joint": 7.098035847638004
+      },
+      "comparisons": {
+        "p54_segment": {
+          "gain": 0.01191394152438122,
+          "ci95": [
+            -0.19768024840331958,
+            0.27251058861863087
+          ],
+          "ci_bonferroni_3": [
+            -0.23799907052451486,
+            0.327529404821741
+          ],
+          "fold_gain": [
+            0.1621331474366962,
+            0.4633333333333333,
+            -0.3333333333333332,
+            -0.41206896551724126,
+            0.10086700362774148
+          ]
+        },
+        "economic": {
+          "gain": 0.000880015332799036,
+          "ci95": [
+            -0.0018692344275355,
+            0.003504432951511595
+          ],
+          "ci_bonferroni_3": [
+            -0.0024527015598610775,
+            0.004128248847989876
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            0.005743880692264642,
+            -0.0008439256847483175,
+            0.0
+          ]
+        },
+        "joint": {
+          "gain": 0.0009023397703387919,
+          "ci95": [
+            -0.0017227478763850728,
+            0.003518374901689284
+          ],
+          "ci_bonferroni_3": [
+            -0.002290894156662319,
+            0.004160716526015165
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            0.005743880692264642,
+            -0.0007145979086559386,
+            0.0
+          ]
+        }
+      }
+    },
+    "target_private": {
+      "n": 324,
+      "mae": {
+        "s11": 5.970706459512794,
+        "p54_segment": 5.81111778608892,
+        "economic": 5.970781996070997,
+        "joint": 5.9707704204367165
+      },
+      "comparisons": {
+        "p54_segment": {
+          "gain": 0.15958867342387403,
+          "ci95": [
+            -0.03291448016276574,
+            0.3481868155247184
+          ],
+          "ci_bonferroni_3": [
+            -0.06419280276009713,
+            0.3904381573906327
+          ],
+          "fold_gain": [
+            0.060250787152132626,
+            0.09827507902247773,
+            0.39002636632327337,
+            0.13322193524399004,
+            0.10970603093600016
+          ]
+        },
+        "economic": {
+          "gain": -7.553655820276062e-05,
+          "ci95": [
+            -0.002104941610565671,
+            0.0020330930938924547
+          ],
+          "ci_bonferroni_3": [
+            -0.002578017023944751,
+            0.0025003345716837545
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            2.6914497566670462e-17,
+            -0.0003884737278999399,
+            0.0
+          ]
+        },
+        "joint": {
+          "gain": -6.39609239229026e-05,
+          "ci95": [
+            -0.0020172487855331708,
+            0.0019512229650691924
+          ],
+          "ci_bonferroni_3": [
+            -0.0024355570021070993,
+            0.00246932899199348
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            2.6914497566670462e-17,
+            -0.00032894189446067016,
+            0.0
+          ]
+        }
+      }
+    },
+    "other": {
+      "n": 4508,
+      "mae": {
+        "s11": 2.623575266982397,
+        "p54_segment": 2.623575266982397,
+        "economic": 2.623575266982397,
+        "joint": 2.623575266982397
+      },
+      "comparisons": {
+        "p54_segment": {
+          "gain": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_bonferroni_3": [
+            0.0,
+            0.0
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "economic": {
+          "gain": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_bonferroni_3": [
+            0.0,
+            0.0
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "gain": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_bonferroni_3": [
+            0.0,
+            0.0
+          ],
+          "fold_gain": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "availability": {
+    "fields": [
+      "version",
+      "color",
+      "service_history",
+      "fuel",
+      "body_type",
+      "seats",
+      "doors"
+    ],
+    "missing_counts": {
+      "version": 172,
+      "color": 99,
+      "service_history": 179,
+      "fuel": 1,
+      "body_type": 44,
+      "seats": 52,
+      "doors": 56
+    },
+    "patterns": 38,
+    "count_distribution": {
+      "0": 118,
+      "1": 197,
+      "2": 132,
+      "3": 39,
+      "4": 5,
+      "5": 1
+    }
+  },
+  "fits": [
+    {
+      "fold": 1,
+      "calibration_n": 745,
+      "target_calibration_n": 101,
+      "target_validation_n": 96,
+      "economic": {
+        "intercept": 0.0,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0
+        }
+      },
+      "joint": {
+        "intercept": 0.0,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0,
+          "version_missing": 0.0,
+          "color_missing": 0.0,
+          "service_missing": 0.0,
+          "technical_missing": 0.0,
+          "missing_count": 0.0,
+          "gap_version_missing": 0.0,
+          "gap_color_missing": 0.0,
+          "gap_service_missing": 0.0,
+          "gap_technical_missing": 0.0
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "calibration_n": 763,
+      "target_calibration_n": 98,
+      "target_validation_n": 96,
+      "economic": {
+        "intercept": 0.0,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0
+        }
+      },
+      "joint": {
+        "intercept": 0.0,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0,
+          "version_missing": 0.0,
+          "color_missing": 0.0,
+          "service_missing": 0.0,
+          "technical_missing": 0.0,
+          "missing_count": 0.0,
+          "gap_version_missing": 0.0,
+          "gap_color_missing": 0.0,
+          "gap_service_missing": 0.0,
+          "gap_technical_missing": 0.0
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "calibration_n": 774,
+      "target_calibration_n": 101,
+      "target_validation_n": 96,
+      "economic": {
+        "intercept": -0.06892656830717375,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0
+        }
+      },
+      "joint": {
+        "intercept": -0.06892656830717375,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0,
+          "version_missing": 0.0,
+          "color_missing": 0.0,
+          "service_missing": 0.0,
+          "technical_missing": 0.0,
+          "missing_count": 0.0,
+          "gap_version_missing": 0.0,
+          "gap_color_missing": 0.0,
+          "gap_service_missing": 0.0,
+          "gap_technical_missing": 0.0
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "calibration_n": 762,
+      "target_calibration_n": 91,
+      "target_validation_n": 92,
+      "economic": {
+        "intercept": 0.048947689715402976,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0
+        }
+      },
+      "joint": {
+        "intercept": 0.04144667870204444,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0,
+          "version_missing": 0.0,
+          "color_missing": 0.0,
+          "service_missing": 0.0,
+          "technical_missing": 0.0,
+          "missing_count": 0.0,
+          "gap_version_missing": 0.0,
+          "gap_color_missing": 0.0,
+          "gap_service_missing": 0.0,
+          "gap_technical_missing": 0.0
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "calibration_n": 763,
+      "target_calibration_n": 91,
+      "target_validation_n": 112,
+      "economic": {
+        "intercept": 0.0,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0
+        }
+      },
+      "joint": {
+        "intercept": 0.0,
+        "coefficients": {
+          "gap": 0.0,
+          "age": 0.0,
+          "engine": 0.0,
+          "power": 0.0,
+          "photos": 0.0,
+          "dealer": 0.0,
+          "km_missing": 0.0,
+          "old": 0.0,
+          "gap_old": 0.0,
+          "version_missing": 0.0,
+          "color_missing": 0.0,
+          "service_missing": 0.0,
+          "technical_missing": 0.0,
+          "missing_count": 0.0,
+          "gap_version_missing": 0.0,
+          "gap_color_missing": 0.0,
+          "gap_service_missing": 0.0,
+          "gap_technical_missing": 0.0
+        }
+      }
+    }
+  ],
+  "seconds": 5.481043700012378
+}

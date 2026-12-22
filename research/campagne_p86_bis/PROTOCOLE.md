@@ -1,0 +1,11 @@
+# P86-bis — Protocole figé du pilote
+
+Un seul pli externe, pli 1 de KFold(5, shuffle=True, random_state=220319), comme P86. S11/S12 repris des OOF P45/P83-ter, indices et identifiants contrôlés. Train officiel uniquement. Aucun accès au test ou aux partitions réservées.
+
+T2 et T3 ont les mêmes variables et la même famille de localisation linéaire. Les numériques sont imputés et standardisés sur le train du pli, les catégories encodées sur ce train avec regroupement des modalités < 15. Référence de log-prix descriptive hiérarchique marque, modèle, année, calculée sans la ligne pour le train. Les têtes logistiques régularisées zéro et 0,3 conditionnellement à une remise positive sont communes. La queue > 0,3 utilise une ou deux lois de Laplace tronquées à 0,35 sur l'échelle en points, avec vraisemblance des intervalles de dixième. Cette convention suppose un arrondi au dixième.
+
+Deux experts ont des coefficients de localisation propres et une porte logistique sur âge, prix, écart de prix, photos, statut km et vendeur. Pénalité quadratique 0,03 sur les coefficients, 0,05 sur la porte, 0,01 sur les log-échelles. Échelles bornées de 0,5 à 50 points. Deux initialisations déterministes, choisies sur la seule vraisemblance pénalisée d'apprentissage. Optimisation L-BFGS-B, 350 itérations maximum. Une ablation sans âge dans la porte conserve l'âge dans les experts. Les autres variables peuvent indirectement informer sur l'âge.
+
+Trois sous-plis internes de graine 860861 évaluent la stabilité et l'ablation, sans choix de paramètres sur le pli externe. Les transformations et modèles sont reconstruits dans chaque sous-pli. Puis ajustement sur les 4 000 lignes externes d'apprentissage et évaluation unique des 1 000 lignes externes. T4 = 0,75 S12 + 0,25 T3. Aucun poids ajusté. Les contrôles de signe et de normalisation précèdent le calcul. Bootstrap apparié vendeur, 4 000 tirages, correction Bonferroni pour cinq contrastes prévus. Aucun lancement des autres plis. Le niveau de quantile est obtenu par inversion de la loi complète, atomes inclus. Aucun gain confirmé ne peut être déduit d'un pli seul.
+
+Budget total 15 minutes, affinité CPU limitée à 50 %, bibliothèques numériques à un fil. Arrêt si calcul incomplet ou contrôles invalides.

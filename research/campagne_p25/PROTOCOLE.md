@@ -1,0 +1,27 @@
+# P25 — capacité de S8
+
+Préenregistrement avant entraînement. Données officielles uniquement. Les cinq plis externes sont ceux de P22–P24 (KFold 220319). Les trois plis internes de sélection sont KFold mélangé, graine 250000 + numéro du pli externe. Les partitions réservées 8173 et 9029 sont exclues. S8 reste figé.
+
+Vérifier la parité du S8 reconstruit sur le premier pli externe contre P22, tolérance absolue 1e-9. Interrompre en cas d'échec. La représentation et la correction résiduelle sont celles de S8. L'encodage est ajusté dans chaque entraînement, y compris les sous-plis du correcteur. Les graines internes historiques sont conservées pour les plis externes. Chaque entraînement interne utilise son propre numéro de recette déterministe.
+
+La sélection porte sur la MAE du mélange S8 complet, avec les poids 50/25/25. Recherche parcimonieuse sur (feuilles, taille minimale, fréquence minimale OHE). Témoin (15,25,10), variations de capacité (7,25,10), (23,25,10), (31,25,10), de taille (15,10,10), (15,15,10), (15,40,10), de fréquence (15,25,3), (15,25,5), (15,25,20), et interactions (23,15,5), (23,25,5). Les autres paramètres restent fixes. Choisir la plus petite MAE interne agrégée, avec priorité au témoin puis à l'ordre préenregistré en cas d'égalité. Aucun résultat externe ne sert à sélectionner ou éliminer des configurations.
+
+Arrêt anticipé interne. Évaluer les 12 configurations sur les deux premiers sous-plis internes, puis les trois meilleures sur le troisième. Choisir parmi ces trois sur la moyenne des trois sous-plis. Le témoin reste toujours finaliste. Les deux premières évaluations servent uniquement à la sélection interne. Départager les égalités par l'ordre préenregistré.
+
+La phase Ridge (0,5, 1,5, 5, 15) est conditionnelle à un coût prévisionnel compatible avec 45 minutes, estimé sans consulter les scores externes. Si elle est lancée, sélectionner alpha sur les mêmes plis internes après la capacité. Les autres réglages restent fixes. La phase 4 est différée pour limiter le nombre de comparaisons et le coût. Les seuls résultats externes finaux sont S8, le candidat sélectionné dans chaque pli et leur mélange 50/50 fixé à l'avance.
+
+Critères de candidature sur OOF externes — gain >= 0,03, au moins quatre plis favorables et borne inférieure positive de l'intervalle bootstrap apparié par vendeur, simultané à 95 % pour les trois contrastes prévus. Bootstrap de 5 000 tirages, graine 250320, correction de Bonferroni. Ces mêmes plis ne constituent pas une confirmation indépendante après sélection de campagne.
+
+Budget mural maximal des calculs 2 700 secondes, arrêt avec sauvegarde des plis terminés. Courbes de la partie HGB sur le premier sous-pli interne uniquement, aux itérations 50, 100, 150, 200, 250 et 300. Aucun envoi, aucune opération Git.
+
+La porte budgétaire Ridge utilise 1,25 fois la durée de la phase capacité + 20 secondes comme estimation prudente. Si elle passe, réévaluer les quatre alpha dans les trois sous-plis internes pour la capacité choisie. Les écarts moyens absolus des variables auxiliaires par rapport à alpha 1,5 sont consignés. L'évaluation externe supplémentaire porte sur le modèle capacité + Ridge et son mélange 50/50 avec S8. Si elle est exécutée, la famille d'intervalles inclut les trois contrastes de capacité et les trois contrastes S8, capacité + Ridge, mélange Ridge, ainsi que le contraste capacité contre capacité + Ridge. Aucun choix de modèle ne repose sur les scores externes pour sélectionner les paramètres internes.
+
+## Amendement de coût avant résultats externes
+
+Deux tentatives complètes ont été interrompues sans pli terminé, la première après perte de session et la seconde car le coût projeté dépassait le budget. La parité S8 du premier pli était 3,55e-15. Le budget déjà consommé est majoré à 1 290 secondes. Il reste au maximum 1 410 secondes, dont 1 350 sont allouées au nouvel essai.
+
+Pour finir les cinq plis, sélectionner une capacité commune aux trois branches à partir de la branche A, qui représente 50 % du poids de S8. Sur les trois sous-plis internes, filtrer les 12 configurations par la MAE du HGB principal de A, puis réévaluer les trois finalistes, dont le témoin, avec le correcteur complet de A sur ces mêmes sous-plis. Ce proxy peut manquer des interactions entre branches. Les mesures finales externes portent sur S8 complet, sa version à capacité sélectionnée et leur mélange fixe. Les paramètres des auxiliaires et du correcteur restent inchangés. Les phases Ridge et suivantes sont différées si le budget restant ne couvre pas leur coût.
+
+## Dernier amendement avant résultats
+
+Le passage réduit avec correction interne a aussi été interrompu avant tout pli externe terminé. Il a consommé au plus 330 secondes supplémentaires. Pour conserver cinq plis externes, la sélection interne porte désormais sur le HGB principal de A uniquement. Deux plis internes sont générés indépendamment dans chaque train externe. Toutes les configurations sont évaluées à 100 itérations, puis les deux meilleures et le témoin à 300 itérations sur les deux plis. La configuration retenue minimise la MAE interne à 300 itérations. Les corrections restent intégralement imbriquées dans chaque ajustement externe. Le mélange final est évalué sur les cinq plis externes sans sélectionner sur leurs scores. Cette sélection sur un substitut à capacité réduite est une limite du protocole. Budget du dernier passage 1 050 secondes, après au plus 1 620 secondes consommées.

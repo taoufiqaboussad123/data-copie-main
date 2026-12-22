@@ -1,0 +1,17 @@
+{
+  "recipe": "S9 full fit + P45 adaptive correction",
+  "rows": 3000,
+  "radius_degrees": 0.04,
+  "max_neighbors": 20,
+  "shrinkage": 5,
+  "scale": 0.5,
+  "sha256": {
+    "submissions/submission11_adaptive_geo.csv": "36c684d4db9937651c0b9cd1b0596f7a13067eba3681bd0961a1948efe21e618",
+    "submissions/submission9_blend_p26.csv": "391decc7f006f5fdc766e65a2b95bd3c1cc3cd4f7e79eaab5b6f3fbca0f0f162",
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "data/test.csv": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "research/campagne_p46/run.py": "cb974440d0eb9727fcdd831626a1aea5af6f5c292404ce5a3e495788e2fef6aa",
+    "research/campagne_p46/prepare_s11.py": "dad70b1c99691caf8679742493f5cc39fece7f153a2611c97eff1615029f9634",
+    "research/campagne_p46/results.json": "9ce5981413d98f875b3d89771f5c3f82e0331ed8c2e6433b4e92205b8d37f87e"
+  }
+}

@@ -1,0 +1,14 @@
+
+Traceback (most recent call last):
+  File "C:\Users\Nohaila\Desktop\Data_Challenge\NHXDS\research\campagne_p30\worker.py", line 64, in <module>
+    if sys.argv[1:] == ['pilot']: pilot()
+                                  ^^^^^^^
+  File "C:\Users\Nohaila\Desktop\Data_Challenge\NHXDS\research\campagne_p30\worker.py", line 16, in pilot
+    model=Pipeline().fit(tr,deadline)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Nohaila\Desktop\Data_Challenge\NHXDS\research\campagne_p30\common.py", line 34, in fit
+    self.inv=PriceLikelihood(True).fit(T,k,m,u,deadline)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Nohaila\Desktop\Data_Challenge\NHXDS\research\campagne_p30\model.py", line 160, in fit
+    raise RuntimeError(f'Price likelihood convergence: {opt.message}; gradient={abs(grad).max()}')
+RuntimeError: Price likelihood convergence: STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT; gradient=0.002284377788488455

@@ -1,0 +1,18 @@
+{
+  "experiment": "seller \u00d7 price-value-gap \u00d7 completeness residual correction",
+  "development_seed": 424242,
+  "screen_folds": [
+    1,
+    2
+  ],
+  "reserved_confirmation_seeds": [
+    8173,
+    9029
+  ],
+  "same_decote_net_outer_base_and_folds": true,
+  "nested_residual_correction": true,
+  "external_data": false,
+  "pretrained_models": false,
+  "n_messages_used": false,
+  "fifth_submission_modified": false
+}

@@ -1,0 +1,170 @@
+{
+  "scope": "exploratory non-nested calibration only; no claim of validated model improvement",
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "archive_sha256": "44c736270d0267d7b8dd9efbdc3d30726477f27bde6a7aef561d365d4fadde03",
+  "seed_bootstrap": 241215,
+  "bootstrap_replicates": 3000,
+  "pseudo_count": 40,
+  "s8_mae": 3.153445666118987,
+  "calibrated_mae_neg_only_global_denominator": 2.6681110169139886,
+  "s8_neg_contribution": 2.6685856661189873,
+  "test_messages_missing": 1.0,
+  "results": [
+    {
+      "feature": "seller_ads",
+      "gain_vs_calibrated_S8": 6.330773117029742e-06,
+      "simultaneous_low": -6.793930924747938e-06,
+      "simultaneous_high": 1.9455477158807423e-05,
+      "fold_gains": [
+        2.8766619093247013e-05,
+        2.887246491901696e-06,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "price_roundness",
+      "gain_vs_calibrated_S8": 0.0,
+      "simultaneous_low": 0.0,
+      "simultaneous_high": 0.0,
+      "fold_gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "options_count",
+      "gain_vs_calibrated_S8": 0.0,
+      "simultaneous_low": 0.0,
+      "simultaneous_high": 0.0,
+      "fold_gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "option_pattern",
+      "gain_vs_calibrated_S8": 0.0,
+      "simultaneous_low": 0.0,
+      "simultaneous_high": 0.0,
+      "fold_gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "missing_count",
+      "gain_vs_calibrated_S8": 0.0,
+      "simultaneous_low": 0.0,
+      "simultaneous_high": 0.0,
+      "fold_gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "post_hour",
+      "gain_vs_calibrated_S8": 0.0,
+      "simultaneous_low": 0.0,
+      "simultaneous_high": 0.0,
+      "fold_gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "post_weekday",
+      "gain_vs_calibrated_S8": 0.0,
+      "simultaneous_low": 0.0,
+      "simultaneous_high": 0.0,
+      "fold_gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "post_month",
+      "gain_vs_calibrated_S8": 0.0,
+      "simultaneous_low": 0.0,
+      "simultaneous_high": 0.0,
+      "fold_gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "photos",
+      "gain_vs_calibrated_S8": 0.0,
+      "simultaneous_low": 0.0,
+      "simultaneous_high": 0.0,
+      "fold_gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "seller_age",
+      "gain_vs_calibrated_S8": 0.0,
+      "simultaneous_low": 0.0,
+      "simultaneous_high": 0.0,
+      "fold_gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "price_raw_unit",
+      "gain_vs_calibrated_S8": -7.884434862517988e-05,
+      "simultaneous_low": -0.0001768147130607176,
+      "simultaneous_high": 1.9126015810357844e-05,
+      "fold_gains": [
+        -0.0003942217431258994,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feature": "price_last_100",
+      "gain_vs_calibrated_S8": -7.916859411901444e-05,
+      "simultaneous_low": -0.00017834837003180565,
+      "simultaneous_high": 2.001118179377675e-05,
+      "fold_gains": [
+        -0.0003996948508101083,
+        1.8560870305084214e-06,
+        1.995793184527625e-06,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

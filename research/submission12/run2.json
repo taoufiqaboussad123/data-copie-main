@@ -1,0 +1,11 @@
+{
+  "seconds": 133.4100545999827,
+  "cpu_affinity_limit": 11,
+  "s8_parity_max": 0.0,
+  "s11_parity_max": 3.552713678800501e-15,
+  "train_rows": 5000,
+  "test_rows": 3000,
+  "internal_folds": 3,
+  "pit_seed": 830830,
+  "split_seed": 830219
+}

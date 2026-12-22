@@ -1,0 +1,176 @@
+{
+  "experiment": "Bayesian mileage posterior from vehicle covariates and asking price",
+  "fold_scores": [
+    {
+      "fold": 1,
+      "n": 1000,
+      "rank0_mae": 3.308140044156534,
+      "prior_mae": 3.322354867747821,
+      "posterior_mae": 3.3180415759886968,
+      "gain_prior": -0.014214823591287118,
+      "gain_posterior": -0.009901531832162913
+    },
+    {
+      "fold": 2,
+      "n": 1000,
+      "rank0_mae": 3.1545089013504457,
+      "prior_mae": 3.262087682192216,
+      "posterior_mae": 3.2781554217947475,
+      "gain_prior": -0.10757878084177008,
+      "gain_posterior": -0.1236465204443018
+    }
+  ],
+  "global_mae": {
+    "rank0": 3.2313244727534896,
+    "prior_only": 3.2922212749700184,
+    "conditioned_on_price": 3.298098498891722
+  },
+  "gain_over_rank0": {
+    "prior_only": -0.06089680221652882,
+    "conditioned_on_price": -0.06677402613823258
+  },
+  "mask_reconstruction": [
+    {
+      "fold": 1,
+      "variant": "prior",
+      "n": 690,
+      "mae_logkm": 0.7872530105190666,
+      "median_abs_km_error": 15500.000000000036,
+      "median_relative_abs_error": 0.34681023973994285,
+      "coverage_q10_q90": 0.691304347826087,
+      "mean_interval_width_km": 60275.56129620244,
+      "discrete_log_score": 1.845888750546321
+    },
+    {
+      "fold": 1,
+      "variant": "0.75",
+      "n": 690,
+      "mae_logkm": 0.7802241832463181,
+      "median_abs_km_error": 13999.999999999985,
+      "median_relative_abs_error": 0.331353256362825,
+      "coverage_q10_q90": 0.6376811594202898,
+      "mean_interval_width_km": 48042.23069453749,
+      "discrete_log_score": 2.026830259345723
+    },
+    {
+      "fold": 1,
+      "variant": "1.0",
+      "n": 690,
+      "mae_logkm": 0.7809377163325992,
+      "median_abs_km_error": 14500.000000000025,
+      "median_relative_abs_error": 0.331353256362825,
+      "coverage_q10_q90": 0.6695652173913044,
+      "mean_interval_width_km": 51086.19996001013,
+      "discrete_log_score": 1.9529775535079237
+    },
+    {
+      "fold": 1,
+      "variant": "1.5",
+      "n": 690,
+      "mae_logkm": 0.7899626305562487,
+      "median_abs_km_error": 14500.000000000024,
+      "median_relative_abs_error": 0.3333333333333334,
+      "coverage_q10_q90": 0.6855072463768116,
+      "mean_interval_width_km": 54793.76291531208,
+      "discrete_log_score": 1.8539787129027043
+    },
+    {
+      "fold": 2,
+      "variant": "prior",
+      "n": 646,
+      "mae_logkm": 0.8055729854243392,
+      "median_abs_km_error": 13999.999999999989,
+      "median_relative_abs_error": 0.32344322344322396,
+      "coverage_q10_q90": 0.7043343653250774,
+      "mean_interval_width_km": 59895.23926802153,
+      "discrete_log_score": 1.8147241300506702
+    },
+    {
+      "fold": 2,
+      "variant": "0.75",
+      "n": 646,
+      "mae_logkm": 0.8325146741398566,
+      "median_abs_km_error": 14587.410447682763,
+      "median_relative_abs_error": 0.3143007672297413,
+      "coverage_q10_q90": 0.6470588235294118,
+      "mean_interval_width_km": 49903.87234875059,
+      "discrete_log_score": 2.0673467807744856
+    },
+    {
+      "fold": 2,
+      "variant": "1.0",
+      "n": 646,
+      "mae_logkm": 0.8209177577494711,
+      "median_abs_km_error": 14499.99999999997,
+      "median_relative_abs_error": 0.31072796934865854,
+      "coverage_q10_q90": 0.673374613003096,
+      "mean_interval_width_km": 52912.770505025605,
+      "discrete_log_score": 2.0162176620302055
+    },
+    {
+      "fold": 2,
+      "variant": "1.5",
+      "n": 646,
+      "mae_logkm": 0.8144605684052131,
+      "median_abs_km_error": 14000.000000000015,
+      "median_relative_abs_error": 0.3094934014474239,
+      "coverage_q10_q90": 0.6934984520123839,
+      "mean_interval_width_km": 55688.77780598309,
+      "discrete_log_score": 1.9421377349209117
+    }
+  ],
+  "true_missing_summaries": [
+    {
+      "fold": 1,
+      "n_true_missing": 155,
+      "mean_prior_km": 110857.14395388785,
+      "mean_posterior_km": 120788.37586811458,
+      "mean_posterior_logkm_sd": 0.29168526041021825,
+      "mean_normalized_entropy": 0.542812356882768,
+      "mean_integrated_market_price": 73958.27420082717,
+      "mean_integrated_price_sd": 7241.909344765688
+    },
+    {
+      "fold": 2,
+      "n_true_missing": 176,
+      "mean_prior_km": 110369.12612174008,
+      "mean_posterior_km": 117967.8744080962,
+      "mean_posterior_logkm_sd": 0.29974346023163617,
+      "mean_normalized_entropy": 0.5290560739196924,
+      "mean_integrated_market_price": 83424.8747823413,
+      "mean_integrated_price_sd": 8523.778126477055
+    }
+  ],
+  "posterior": {
+    "quantiles": [
+      0.05,
+      0.14,
+      0.22999999999999998,
+      0.32,
+      0.41,
+      0.49999999999999994,
+      0.5900000000000001,
+      0.68,
+      0.77,
+      0.86,
+      0.95
+    ],
+    "margin_scale": 1.0,
+    "sensitivity_scales": [
+      0.75,
+      1.0,
+      1.5
+    ],
+    "seller_margin": "cross-fitted log-price residual center and robust dispersion by seller type"
+  },
+  "development_seed": 947123,
+  "folds": [
+    1,
+    2
+  ],
+  "reserved_splits_used": [],
+  "official_data_only": true,
+  "discount_used_in_mileage_inference": false,
+  "submission5_modified": false,
+  "elapsed_seconds": 602.9509659999967
+}

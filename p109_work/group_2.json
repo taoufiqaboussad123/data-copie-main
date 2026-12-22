@@ -1,0 +1,9 @@
+{
+  "crps": {
+    "success": false,
+    "nit": 160,
+    "loss": 2.380001714333293,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  "seconds": 25.551422119140625
+}

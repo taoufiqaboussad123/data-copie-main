@@ -1,0 +1,34 @@
+{
+  "reference": "P9 full OOF lambda=1",
+  "comparator": "frozen current decote_net",
+  "protocol_seed": 947123,
+  "folds": [
+    {
+      "fold": 1,
+      "max_abs_difference": 0.0,
+      "n": 1000
+    },
+    {
+      "fold": 2,
+      "max_abs_difference": 0.0,
+      "n": 1000
+    },
+    {
+      "fold": 3,
+      "max_abs_difference": 0.0,
+      "n": 1000
+    },
+    {
+      "fold": 4,
+      "max_abs_difference": 0.0,
+      "n": 1000
+    },
+    {
+      "fold": 5,
+      "max_abs_difference": 0.0,
+      "n": 1000
+    }
+  ],
+  "all_parity_checks_passed": true,
+  "reserved_seeds_used": []
+}

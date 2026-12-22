@@ -1,0 +1,232 @@
+{
+  "actions": [
+    "base",
+    "base+0.25*surrogate",
+    "base+0.5*surrogate",
+    "base+0.75*surrogate",
+    "base+1*surrogate",
+    "base+0.25*dist",
+    "base+0.5*dist",
+    "base+0.75*dist",
+    "base+1*dist",
+    "base+0.25*direct",
+    "base+0.5*direct",
+    "base+0.75*direct",
+    "base+1*direct",
+    "base+0.25*raw_ordinal",
+    "base+0.5*raw_ordinal",
+    "base+0.75*raw_ordinal",
+    "base+1*raw_ordinal",
+    "base+0.25*domain_ordinal",
+    "base+0.5*domain_ordinal",
+    "base+0.75*domain_ordinal",
+    "base+1*domain_ordinal",
+    "base+0.25*domain_lad",
+    "base+0.5*domain_lad",
+    "base+0.75*domain_lad",
+    "base+1*domain_lad",
+    "base+0.25*zero",
+    "base+0.5*zero",
+    "base+0.75*zero",
+    "base+1*zero",
+    "base+0.25*atom",
+    "base+0.5*atom",
+    "base+0.75*atom",
+    "base+1*atom",
+    "surrogate+dist",
+    "surrogate+direct",
+    "surrogate+raw_ordinal",
+    "surrogate+domain_ordinal",
+    "surrogate+domain_lad",
+    "dist+direct",
+    "dist+raw_ordinal",
+    "dist+domain_ordinal",
+    "dist+domain_lad",
+    "direct+raw_ordinal",
+    "direct+domain_ordinal",
+    "direct+domain_lad",
+    "raw_ordinal+domain_ordinal",
+    "raw_ordinal+domain_lad",
+    "domain_ordinal+domain_lad"
+  ],
+  "variants": {
+    "d0_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 33,
+        "leaf": true,
+        "mean_loss": 3.1791117877988944
+      },
+      "actions": {
+        "surrogate+dist": 1000
+      }
+    },
+    "d1_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 33,
+        "leaf": false,
+        "mean_loss": 3.1791117877988944,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.0845244027298911,
+        "left": {
+          "n": 3015,
+          "action": 33,
+          "leaf": true,
+          "mean_loss": 3.529038704741781
+        },
+        "right": {
+          "n": 985,
+          "action": 8,
+          "leaf": true,
+          "mean_loss": 2.0636439289681485
+        }
+      },
+      "actions": {
+        "base+1*dist": 221,
+        "surrogate+dist": 779
+      }
+    },
+    "d2_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 33,
+        "leaf": false,
+        "mean_loss": 3.1791117877988944,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.0845244027298911,
+        "left": {
+          "n": 3015,
+          "action": 33,
+          "leaf": true,
+          "mean_loss": 3.529038704741781
+        },
+        "right": {
+          "n": 985,
+          "action": 8,
+          "leaf": false,
+          "mean_loss": 2.0636439289681485,
+          "feature": "net_relative",
+          "threshold": 0.12823851291479504,
+          "gain": 0.013809770242758476,
+          "left": {
+            "n": 644,
+            "action": 28,
+            "leaf": true,
+            "mean_loss": 0.9551242236024845
+          },
+          "right": {
+            "n": 341,
+            "action": 8,
+            "leaf": true,
+            "mean_loss": 4.010409807475351
+          }
+        }
+      },
+      "actions": {
+        "base+1*dist": 80,
+        "base+1*zero": 141,
+        "surrogate+dist": 779
+      }
+    },
+    "d2_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 33,
+        "leaf": false,
+        "mean_loss": 3.1791117877988944,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.0845244027298911,
+        "left": {
+          "n": 3015,
+          "action": 33,
+          "leaf": true,
+          "mean_loss": 3.529038704741781
+        },
+        "right": {
+          "n": 985,
+          "action": 8,
+          "leaf": true,
+          "mean_loss": 2.0636439289681485
+        }
+      },
+      "actions": {
+        "base+1*dist": 221,
+        "surrogate+dist": 779
+      }
+    },
+    "d3_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 33,
+        "leaf": false,
+        "mean_loss": 3.1791117877988944,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.0845244027298911,
+        "left": {
+          "n": 3015,
+          "action": 33,
+          "leaf": true,
+          "mean_loss": 3.529038704741781
+        },
+        "right": {
+          "n": 985,
+          "action": 8,
+          "leaf": false,
+          "mean_loss": 2.0636439289681485,
+          "feature": "net_relative",
+          "threshold": 0.12823851291479504,
+          "gain": 0.013809770242758476,
+          "left": {
+            "n": 644,
+            "action": 28,
+            "leaf": true,
+            "mean_loss": 0.9551242236024845
+          },
+          "right": {
+            "n": 341,
+            "action": 8,
+            "leaf": true,
+            "mean_loss": 4.010409807475351
+          }
+        }
+      },
+      "actions": {
+        "base+1*dist": 80,
+        "base+1*zero": 141,
+        "surrogate+dist": 779
+      }
+    },
+    "d3_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 33,
+        "leaf": false,
+        "mean_loss": 3.1791117877988944,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.0845244027298911,
+        "left": {
+          "n": 3015,
+          "action": 33,
+          "leaf": true,
+          "mean_loss": 3.529038704741781
+        },
+        "right": {
+          "n": 985,
+          "action": 8,
+          "leaf": true,
+          "mean_loss": 2.0636439289681485
+        }
+      },
+      "actions": {
+        "base+1*dist": 221,
+        "surrogate+dist": 779
+      }
+    }
+  }
+}

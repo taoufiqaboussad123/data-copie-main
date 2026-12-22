@@ -1,0 +1,254 @@
+[
+  {
+    "seed": 42,
+    "model": "HGB relative-price baseline",
+    "fold_mae": [
+      3.288,
+      3.6004,
+      3.6869,
+      3.7224,
+      3.5838
+    ],
+    "mae_mean": 3.5763040374716235,
+    "mae_std": 0.17128028963605935,
+    "seconds": 30.08
+  },
+  {
+    "seed": 42,
+    "model": "HGB + age and usage",
+    "fold_mae": [
+      3.2869,
+      3.6062,
+      3.6301,
+      3.7404,
+      3.5291
+    ],
+    "mae_mean": 3.5585577026699284,
+    "mae_std": 0.16966645169509265,
+    "seconds": 28.67
+  },
+  {
+    "seed": 42,
+    "model": "HGB + seller and deal interactions",
+    "fold_mae": [
+      3.3504,
+      3.59,
+      3.6699,
+      3.7139,
+      3.5876
+    ],
+    "mae_mean": 3.5823666645201064,
+    "mae_std": 0.14043121185017693,
+    "seconds": 30.78
+  },
+  {
+    "seed": 42,
+    "model": "HGB + text and equipment summaries",
+    "fold_mae": [
+      3.3084,
+      3.612,
+      3.7244,
+      3.6997,
+      3.6587
+    ],
+    "mae_mean": 3.6006565463701086,
+    "mae_std": 0.16883066433886762,
+    "seconds": 29.5
+  },
+  {
+    "seed": 42,
+    "model": "HGB + cyclic time and geo",
+    "fold_mae": [
+      3.3115,
+      3.6806,
+      3.6694,
+      3.7005,
+      3.5786
+    ],
+    "mae_mean": 3.5881179664742113,
+    "mae_std": 0.16155826689077196,
+    "seconds": 29.44
+  },
+  {
+    "seed": 42,
+    "model": "HGB + all structured features",
+    "fold_mae": [
+      3.223,
+      3.553,
+      3.6726,
+      3.7019,
+      3.5164
+    ],
+    "mae_mean": 3.5333984768865596,
+    "mae_std": 0.19027462788263108,
+    "seconds": 33.56
+  },
+  {
+    "seed": 42,
+    "model": "HGB + crossfit target means",
+    "fold_mae": [
+      5.2377,
+      5.5449,
+      5.4554,
+      5.651,
+      5.3546
+    ],
+    "mae_mean": 5.448708416639601,
+    "mae_std": 0.16093594914858247,
+    "seconds": 33.78
+  },
+  {
+    "seed": 42,
+    "model": "HGB + all structured + crossfit target means",
+    "fold_mae": [
+      5.2337,
+      5.5453,
+      5.4489,
+      5.6572,
+      5.3594
+    ],
+    "mae_mean": 5.448899086951805,
+    "mae_std": 0.16358564338069725,
+    "seconds": 37.39
+  },
+  {
+    "seed": 42,
+    "model": "LightGBM + all structured + crossfit target means",
+    "fold_mae": [
+      5.3418,
+      5.5713,
+      5.6115,
+      5.7983,
+      5.4853
+    ],
+    "mae_mean": 5.561622313840767,
+    "mae_std": 0.16788330137222066,
+    "seconds": 12.49
+  },
+  {
+    "seed": 2025,
+    "model": "HGB relative-price baseline",
+    "fold_mae": [
+      3.7444,
+      3.4116,
+      3.4817,
+      3.6811,
+      3.5411
+    ],
+    "mae_mean": 3.5719720686216947,
+    "mae_std": 0.138281709376485,
+    "seconds": 28.12
+  },
+  {
+    "seed": 2025,
+    "model": "HGB + age and usage",
+    "fold_mae": [
+      3.7578,
+      3.3881,
+      3.48,
+      3.6266,
+      3.4332
+    ],
+    "mae_mean": 3.5371510367362013,
+    "mae_std": 0.15245553450516863,
+    "seconds": 29.06
+  },
+  {
+    "seed": 2025,
+    "model": "HGB + seller and deal interactions",
+    "fold_mae": [
+      3.7914,
+      3.3901,
+      3.4819,
+      3.6663,
+      3.5438
+    ],
+    "mae_mean": 3.574669793898436,
+    "mae_std": 0.1573036101423428,
+    "seconds": 29.94
+  },
+  {
+    "seed": 2025,
+    "model": "HGB + text and equipment summaries",
+    "fold_mae": [
+      3.7887,
+      3.3831,
+      3.4827,
+      3.6598,
+      3.6426
+    ],
+    "mae_mean": 3.5913592860566643,
+    "mae_std": 0.15925827394564018,
+    "seconds": 29.33
+  },
+  {
+    "seed": 2025,
+    "model": "HGB + cyclic time and geo",
+    "fold_mae": [
+      3.7597,
+      3.4359,
+      3.473,
+      3.6793,
+      3.5179
+    ],
+    "mae_mean": 3.573169420984784,
+    "mae_std": 0.13961034295328,
+    "seconds": 29.29
+  },
+  {
+    "seed": 2025,
+    "model": "HGB + all structured features",
+    "fold_mae": [
+      3.7809,
+      3.4193,
+      3.4427,
+      3.6804,
+      3.6044
+    ],
+    "mae_mean": 3.5855404597162988,
+    "mae_std": 0.15457419233995603,
+    "seconds": 33.33
+  },
+  {
+    "seed": 2025,
+    "model": "HGB + crossfit target means",
+    "fold_mae": [
+      5.5627,
+      5.3293,
+      5.3904,
+      5.5585,
+      5.4991
+    ],
+    "mae_mean": 5.467989419597624,
+    "mae_std": 0.10412086154298514,
+    "seconds": 32.18
+  },
+  {
+    "seed": 2025,
+    "model": "HGB + all structured + crossfit target means",
+    "fold_mae": [
+      5.5552,
+      5.3296,
+      5.3895,
+      5.5499,
+      5.4958
+    ],
+    "mae_mean": 5.4639805756897,
+    "mae_std": 0.10041854314334842,
+    "seconds": 35.98
+  },
+  {
+    "seed": 2025,
+    "model": "LightGBM + all structured + crossfit target means",
+    "fold_mae": [
+      5.5985,
+      5.3143,
+      5.4988,
+      5.5578,
+      5.6168
+    ],
+    "mae_mean": 5.517261413246288,
+    "mae_std": 0.12218328399496753,
+    "seconds": 12.39
+  }
+]

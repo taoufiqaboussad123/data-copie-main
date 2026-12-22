@@ -1,0 +1,17 @@
+{
+  "source": "repo/data-copie-main/research/campagne_p83_bis/pilote.py",
+  "sha256": "7f578f66dfb3117844d50162d3c9710e4b901999fe0e2dd02b56e5a206cbce74",
+  "test_p0": 0.2,
+  "test_p03_conditional": 0.25,
+  "quantile_at_u_03": 0.3,
+  "legacy_interval": [
+    0.4,
+    0.4
+  ],
+  "correct_interval": [
+    0.2,
+    0.4
+  ],
+  "legacy_p83_parity_status": "still failed; this source inconsistency does not establish reason for numerical T3 divergence",
+  "n_y_03": 542
+}

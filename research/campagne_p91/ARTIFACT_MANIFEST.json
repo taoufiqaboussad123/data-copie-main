@@ -1,0 +1,15 @@
+{
+  "cdf_retry_historical_import.npz": "cd039456d5a9aaefef7651755ef6cbd2d4fc5450f02dbd0c30c67c4f92d294a3",
+  "exact_run/cdf_84471613_1.npz": "dc74f20a5199ddd3ac19d131fd1f3ddc26d014029119c6f607566795b60fe2bd",
+  "EXPERIMENT_RESULTS.csv": "87011312fb366f152318be522384a28f2aebb9275acf896f876828bec1e58e46",
+  "FINAL_REPORT.md": "b32de27e514f3b177924fee2cb064ba3bb7035db56f104c7067d49ea177b2e50",
+  "p91_spatial_pit_calibration.py": "7270980f4711633a5c91325069780bcf84c43ae1a1fcd1c801982a852f4fc729",
+  "parity_by_seller.csv": "fa86d9984472ad515493381ad0acf57518970b313f4f068638812b6de0b41797",
+  "parity_diagnostics.json": "752944459fb955836d4e3bc482b6cc6cfe213036ae871865e070200a5ce1f2f7",
+  "parity_rows.csv": "e39d63c9da120b0434d43c0756f377465d78da301100956c2804945d8361e4e8",
+  "PARITY_SEGMENTS.csv": "a374131316f0e2183a49e0cb78deac678c8421b010e3daa685f0108230d651d3",
+  "report_parity.py": "366a1d1bed9f99f6b0b288e5531c9a3a57215d490c31e930d03c5614ce92a0bc",
+  "retry_historical_import.json": "485ba4a16eedd7b23f2c9bca3aecea8dd5c717da8c23a98b37bc55068a4e840a",
+  "retry_historical_import.py": "a8b01d32bfd3414040f0ac3518849af80a860e8884167dd2d1aa32516b28a4b8",
+  "source_integrity.csv": "7531454804b732f53a8ba2551678c4c758404a8aa72b6bf3c2efe27d7ab34302"
+}

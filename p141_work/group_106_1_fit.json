@@ -1,0 +1,96 @@
+{
+  "anchor": {
+    "converged": true,
+    "slopes": [
+      0.9317141517193482,
+      0.0
+    ],
+    "objective": 0.4072269003893782
+  },
+  "masked": {
+    "converged": true,
+    "slopes": [
+      0.8481691772642143,
+      0.10893341898165258,
+      0.0
+    ],
+    "objective": 0.4061756930511842
+  },
+  "point": {
+    "converged": true,
+    "slopes": [
+      0.8361311122573862,
+      0.12249875455341871,
+      0.0
+    ],
+    "objective": 0.4058338175010455
+  },
+  "marginal": {
+    "converged": true,
+    "slopes": [
+      0.8448607735179086,
+      0.11283953318606925,
+      0.0
+    ],
+    "objective": 0.40609460734673847
+  },
+  "low": {
+    "converged": true,
+    "slopes": [
+      0.8454220056900885,
+      0.11243623321449916,
+      0.0
+    ],
+    "objective": 0.40608783730333464
+  },
+  "high": {
+    "converged": true,
+    "slopes": [
+      0.8459868767353359,
+      0.11104581665503799,
+      0.0
+    ],
+    "objective": 0.4061359838810251
+  },
+  "native": {
+    "converged": true,
+    "slopes": [
+      0.8706983342743845,
+      0.08692650099403719,
+      0.0
+    ],
+    "objective": 0.40664138445839143
+  },
+  "standalone_masked": {
+    "converged": true,
+    "slopes": [
+      0.901075741620097,
+      0.0
+    ],
+    "objective": 0.4031363949600429
+  },
+  "standalone_point": {
+    "converged": true,
+    "slopes": [
+      0.8895407846879161,
+      0.0
+    ],
+    "objective": 0.40390143228779424
+  },
+  "standalone_marginal": {
+    "converged": true,
+    "slopes": [
+      0.900575637203907,
+      0.0
+    ],
+    "objective": 0.4038242662221928
+  },
+  "standalone_native": {
+    "converged": true,
+    "slopes": [
+      0.9503291913603754,
+      0.03532947600382344
+    ],
+    "objective": 0.4206840460030346
+  }
+}

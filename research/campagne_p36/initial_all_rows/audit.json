@@ -1,0 +1,22 @@
+{
+  "n": 5000,
+  "priority_n": 492,
+  "priority_mae": 6.538539645498621,
+  "priority_loss_share": 0.2075512816854562,
+  "s9_mae": 3.0999196723445186,
+  "price_sources": {
+    "A": "Ridge log prix affiché, P20-A, alpha 1.5",
+    "B": "Ridge log(1−remise/100), même design et alpha",
+    "D": "LightGBM L1 log1p prix affiché, gap de validation.py"
+  },
+  "sha256": {
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research/campagne_p31/oof_aligned.npz": "8e6eceb972d6f15ab01858295da125e616ccbc62cf80b7cda1b88e2dc125b724",
+    "research/campagne_p20/run_p20a.py": "d2de11e3c7bcc8e62da68b709394dbc9c868452efd3667363aa3d2d0af5b32a2",
+    "research/campagne_01/validation.py": "f9ef1155ea51ccf74aa63f44eabc26232a5482e14d45628f9e247f7c9f187ab4",
+    "kit/research_advanced_candidates.py": "0ff22499b93e13c497148add2dc3c7219eb14246263921693d028066e6459c57",
+    "kit/research_four_hypotheses.py": "3c8a00b13a17cf536d86c2f1b0f874056dfc511e6a39e60c0cbb3501ff156355",
+    "research/campagne_p35_audit_fondamental_astra/PLAN.md": "afb9bb8829acd6d787d533bade1dfffd937f334746757da83126e6b23bbc9ce3"
+  },
+  "reserved_seeds_used": []
+}

@@ -1,0 +1,20 @@
+{
+  "s8_mae": 3.1225931172046826,
+  "p22_mae": 3.181801446096936,
+  "fixed_s9_mae": 3.0999196723445186,
+  "adaptive_p26_mae": 3.094028685266496,
+  "full_alpha": 1.5,
+  "full_bis_s8_max_difference": 3.552713678800501e-15,
+  "full_fixed_max_difference": 3.552713678800501e-15,
+  "submitted_exact_rows": 3000,
+  "fold_mae": [
+    3.2871792524702124,
+    3.0979920141009836,
+    3.0084261757017186,
+    2.940897962680361,
+    3.165102956769319
+  ],
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "submission_sha256": "391decc7f006f5fdc766e65a2b95bd3c1cc3cd4f7e79eaab5b6f3fbca0f0f162",
+  "reserved_seeds_used": []
+}

@@ -1,0 +1,21 @@
+{
+  "predictions_verified": true,
+  "outer_rows": 1000,
+  "best_epoch": 32,
+  "best_inner": {
+    "epoch": 32,
+    "train_batch_mae": 3.6956995677948,
+    "inner_mae": 3.9544811248779297
+  },
+  "last_inner": {
+    "epoch": 42,
+    "train_batch_mae": 3.592009449005127,
+    "inner_mae": 4.108914852142334
+  },
+  "cpu_seconds": 1954.25,
+  "wall_seconds": 507.7970000000205,
+  "average_cores": 3.848486698424609,
+  "peak_ram_mib": 393.75,
+  "cpu_affinity_limit": 11,
+  "torch_version": "2.9.1+cpu"
+}

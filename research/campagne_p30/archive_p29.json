@@ -1,0 +1,15 @@
+{
+  "status": "censored_formulation_rejected_secondary_candidates_retained",
+  "source_manifest_sha256": "c5ba949562395a4b1d6ab0022c54d7ed4ff24f89436f73443213f9927c97a482",
+  "aligned_sha256": "f35bce287a2be781d0153209e9df8993e22ddceed89aab29353a7e60f1abbb23",
+  "source_files_verified": 34,
+  "rows": 5000,
+  "seed": 220319,
+  "candidates": [
+    "censored_split",
+    "truncated",
+    "mix_cs",
+    "mix_t"
+  ],
+  "reserved_seeds_used": []
+}

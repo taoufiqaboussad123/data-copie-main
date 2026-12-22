@@ -1,0 +1,17 @@
+{
+ "reference": "P99",
+ "rules": [
+  ["dealer_flex","pressure::compact_lad_relative",0.20],
+  ["private_flex_known","pressure::compact_lad_relative",0.30],
+  ["private_flex_known","converge2500::field_four_2500",0.25],
+  ["private_flex_missing","hard::rich_lad_0.0_tail",0.15]
+ ],
+ "aggressive_rules": [
+  ["firm","inverse::asinh_stable_1.0",0.30],
+  ["dealer_flex","pressure::compact_lad_relative",0.20],
+  ["private_flex_known","pressure::compact_lad_relative",0.30],
+  ["private_flex_known","converge2500::field_four_2500",0.25],
+  ["private_flex_missing","hard::rich_lad_0.0_tail",0.15]
+ ],
+ "decision": "Selected: 10/10 historical folds, positive on both seeds; aggressive not recommended (8/10). This is exploratory selection on reused OOF, no independent confirmation."
+}

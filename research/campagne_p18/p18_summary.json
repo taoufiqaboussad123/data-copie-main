@@ -1,0 +1,179 @@
+{
+  "baseline_mae": 3.1590342974982013,
+  "seed": 947123,
+  "folds": 5,
+  "elapsed_seconds": 6.224472099987906,
+  "fold_results": [
+    {
+      "fold": 1,
+      "n_pairs": 606,
+      "unique_pair_ads": 774,
+      "coverage_n1": 0.2920469361147327,
+      "coverage_n3_sellers": 0.03911342894393742,
+      "mae_p12": 3.244668250622912,
+      "mae_p18_fallback": 3.2872523855496016,
+      "mae_blend_fallback": 3.2606948084024645,
+      "gain_p18": -0.04258413492668923,
+      "gain_blend": -0.01602655777955244,
+      "reliable_rows": 30,
+      "n_valid_fold": 1000,
+      "symmetry_max_abs_sum_pp": 0.0,
+      "coefficients_original_feature_scale": {
+        "delta_log_price": 15.98886750134949,
+        "delta_km_per_100k": 12.890492953916972,
+        "delta_dealer": -2.176056308522849,
+        "delta_service_history_oui": -1.577669626588834,
+        "delta_service_history_non": 1.1677131571483632,
+        "delta_log_price_x_abs_delta_km": 20.979682524247725,
+        "delta_km_x_abs_delta_log_price": -25.36349721959148
+      },
+      "seconds_elapsed": 1.3058923999924446
+    },
+    {
+      "fold": 2,
+      "n_pairs": 699,
+      "unique_pair_ads": 868,
+      "coverage_n1": 0.225130890052356,
+      "coverage_n3_sellers": 0.03664921465968586,
+      "mae_p12": 3.1251425686624335,
+      "mae_p18_fallback": 3.1268747713000167,
+      "mae_blend_fallback": 3.1206029532511455,
+      "gain_p18": -0.001732202637582668,
+      "gain_blend": 0.004539615411288207,
+      "reliable_rows": 28,
+      "n_valid_fold": 1000,
+      "symmetry_max_abs_sum_pp": 0.0,
+      "coefficients_original_feature_scale": {
+        "delta_log_price": 17.291458837118693,
+        "delta_km_per_100k": 6.242916922741085,
+        "delta_dealer": -2.4474360613388795,
+        "delta_service_history_oui": -1.6177333440348327,
+        "delta_service_history_non": 0.7293881611484215,
+        "delta_log_price_x_abs_delta_km": 19.173463972120505,
+        "delta_km_x_abs_delta_log_price": -0.12051802946494532
+      },
+      "seconds_elapsed": 2.4430757999944035
+    },
+    {
+      "fold": 3,
+      "n_pairs": 630,
+      "unique_pair_ads": 794,
+      "coverage_n1": 0.28383705650459923,
+      "coverage_n3_sellers": 0.03416557161629435,
+      "mae_p12": 3.095463860717964,
+      "mae_p18_fallback": 3.0824186075696995,
+      "mae_blend_fallback": 3.0843445196307138,
+      "gain_p18": 0.013045253148264924,
+      "gain_blend": 0.011119341087250113,
+      "reliable_rows": 26,
+      "n_valid_fold": 1000,
+      "symmetry_max_abs_sum_pp": 0.0,
+      "coefficients_original_feature_scale": {
+        "delta_log_price": 18.569923516846202,
+        "delta_km_per_100k": 7.660506049136226,
+        "delta_dealer": -2.8944580774385984,
+        "delta_service_history_oui": -2.2299355394254055,
+        "delta_service_history_non": 0.23021767044988473,
+        "delta_log_price_x_abs_delta_km": 13.2380798987057,
+        "delta_km_x_abs_delta_log_price": -3.725247327302266
+      },
+      "seconds_elapsed": 3.612501699986751
+    },
+    {
+      "fold": 4,
+      "n_pairs": 585,
+      "unique_pair_ads": 788,
+      "coverage_n1": 0.3001293661060802,
+      "coverage_n3_sellers": 0.040103492884864166,
+      "mae_p12": 3.1819689293223243,
+      "mae_p18_fallback": 3.204424349828886,
+      "mae_blend_fallback": 3.187524287563907,
+      "gain_p18": -0.022455420506561224,
+      "gain_blend": -0.005555358241583105,
+      "reliable_rows": 31,
+      "n_valid_fold": 1000,
+      "symmetry_max_abs_sum_pp": 0.0,
+      "coefficients_original_feature_scale": {
+        "delta_log_price": 14.747491038756372,
+        "delta_km_per_100k": 9.375505921229639,
+        "delta_dealer": -2.507098993174252,
+        "delta_service_history_oui": -1.5159352234702306,
+        "delta_service_history_non": 1.5163191012522999,
+        "delta_log_price_x_abs_delta_km": 32.23567237139905,
+        "delta_km_x_abs_delta_log_price": -18.318686303413887
+      },
+      "seconds_elapsed": 4.755873399990378
+    },
+    {
+      "fold": 5,
+      "n_pairs": 668,
+      "unique_pair_ads": 838,
+      "coverage_n1": 0.2674897119341564,
+      "coverage_n3_sellers": 0.02880658436213992,
+      "mae_p12": 3.147927878165374,
+      "mae_p18_fallback": 3.167277418646052,
+      "mae_blend_fallback": 3.1531322730471736,
+      "gain_p18": -0.01934954048067853,
+      "gain_blend": -0.0052043948817997645,
+      "reliable_rows": 21,
+      "n_valid_fold": 1000,
+      "symmetry_max_abs_sum_pp": 0.0,
+      "coefficients_original_feature_scale": {
+        "delta_log_price": 18.59544324463244,
+        "delta_km_per_100k": 7.880589186550027,
+        "delta_dealer": -2.3021189910615845,
+        "delta_service_history_oui": -1.6427335604917976,
+        "delta_service_history_non": 0.570034472189382,
+        "delta_log_price_x_abs_delta_km": 9.162702296530446,
+        "delta_km_x_abs_delta_log_price": -15.688636960950221
+      },
+      "seconds_elapsed": 6.04160569999658
+    }
+  ],
+  "scores": {
+    "P12": {
+      "mae": 3.1590342974982013,
+      "gain_vs_p12": 0.0
+    },
+    "P18 seul + repli P12": {
+      "mae": 3.1736495065788515,
+      "gain_vs_p12": -0.014615209080650171,
+      "gain_ci95_seller_bootstrap": [
+        -0.025998122267236353,
+        -0.0036898789391985993
+      ]
+    },
+    "P12/P18 50/50 + repli": {
+      "mae": 3.161259768379081,
+      "gain_vs_p12": -0.002225470880879765,
+      "gain_ci95_seller_bootstrap": [
+        -0.007972136936373457,
+        0.003389007116789015
+      ]
+    }
+  },
+  "coverage": {
+    "negotiable_ads": 3794,
+    "reliable_at_least_3_distinct_sellers": 136,
+    "coverage_fraction_negotiable": 0.03584607274644175,
+    "at_least_one_comparable": 1039,
+    "at_least_one_fraction_negotiable": 0.2738534528202425
+  },
+  "bootstrap_seed": 18018,
+  "bootstrap_reps": 5000,
+  "bootstrap_cluster": "seller_id",
+  "reserved_splits_used": [],
+  "test_data_used": false,
+  "external_data": false,
+  "pretrained_models": false,
+  "submission_created": false,
+  "alpha": 10.0,
+  "blend_weight_p18": 0.5,
+  "seconds_by_fold": [
+    1.3058923999924446,
+    2.4430757999944035,
+    3.612501699986751,
+    4.755873399990378,
+    6.04160569999658
+  ]
+}

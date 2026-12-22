@@ -1,0 +1,65 @@
+{
+  "n_train": 5000,
+  "n_test": 3000,
+  "mae": 3.1590342974982013,
+  "n_paires": 1396,
+  "n_distinct": 1490,
+  "test_paires": 940,
+  "test_proche": 696,
+  "grille_remise": [
+    894,
+    891,
+    886
+  ],
+  "nzero": 1787,
+  "n03": 542,
+  "correlations": {
+    "train": {
+      "vol": 0.9325038399684744,
+      "fiscal": 0.9303143482277003,
+      "title": -0.005814532184647989,
+      "miss_max": 0.02788174025416952
+    },
+    "test": {
+      "vol": 0.8532716280225294,
+      "fiscal": 0.9338338340073825,
+      "title": -0.017769009700083375,
+      "miss_max": 0.047908826232157496
+    },
+    "tous": {
+      "desc_length": -0.22002326121471705,
+      "n_photos": -0.29267175282210267,
+      "seller_n_ads": -0.3169310507609215
+    },
+    "dealer": {
+      "desc_length": -0.0054337983473804604,
+      "n_photos": -0.1926715407231937,
+      "seller_n_ads": -0.029075940792136087
+    },
+    "private": {
+      "desc_length": -0.016092601213329782,
+      "n_photos": -0.13228294659064221,
+      "seller_n_ads": -0.007370221691797625
+    }
+  },
+  "options": {
+    "train": [
+      27,
+      2410,
+      2312,
+      2688
+    ],
+    "test": [
+      23,
+      1469,
+      1356,
+      1644
+    ]
+  },
+  "inputs": {
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research/campagne_p9/lambda12_oof_predictions.npz": "402af186c15c2b9ba83ff1a5d1b5904bd15a5e155d19eb6724513180b8c7f34c",
+    "research/campagne_p10/rank2_full_oof_predictions.npz": "7061b629abc63ac03aab5fad30675ad576bea708de4d491e290ab586a5db33d3",
+    "data/test.csv": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241"
+  }
+}

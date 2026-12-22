@@ -1,0 +1,22 @@
+{
+  "campaign": "P89",
+  "date": "2026-12-18",
+  "primary_reference": "P83-quater T4 OOF seed 84471613",
+  "external_seed": 84471613,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "metric": "MAE",
+  "max_symbolic_degree": 2,
+  "random_seed": 89001,
+  "forbidden_predictors": [
+    "id",
+    "discount",
+    "n_messages"
+  ],
+  "pretrained_models": "not authorized under repository historical policy",
+  "leaderboard_tuning": false,
+  "confirmation_partition": null,
+  "primary_symbolic_run": "corrected exploratory v2 (post-discovery, price_firm feature, fit all rows)",
+  "symbolic_v1_status": "invalid comparison: price_firm prediction forced to zero",
+  "inner_imputation": "SimpleImputer(median), fit separately within each inner-training split"
+}

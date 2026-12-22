@@ -1,0 +1,44 @@
+[
+  {
+    "family": "latent",
+    "completed": 10,
+    "total": 10,
+    "missing": []
+  },
+  {
+    "family": "mnar",
+    "completed": 10,
+    "total": 10,
+    "missing": []
+  },
+  {
+    "family": "jointfield",
+    "completed": 10,
+    "total": 10,
+    "missing": []
+  },
+  {
+    "family": "anchorcal",
+    "completed": 10,
+    "total": 10,
+    "missing": []
+  },
+  {
+    "family": "quantfield",
+    "completed": 10,
+    "total": 10,
+    "missing": []
+  },
+  {
+    "family": "pitfield",
+    "completed": 10,
+    "total": 10,
+    "missing": []
+  },
+  {
+    "family": "targetfield",
+    "completed": 10,
+    "total": 10,
+    "missing": []
+  }
+]

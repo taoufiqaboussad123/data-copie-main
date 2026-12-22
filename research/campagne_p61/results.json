@@ -1,0 +1,570 @@
+{
+  "rows": 5000,
+  "base_pairs": 7230,
+  "funnel": {
+    "base": 7230,
+    "version": 136,
+    "fuel_gear": 4371,
+    "version_fuel_gear": 113,
+    "technical": 15,
+    "technical_price": 1,
+    "technical_price_geo": 0,
+    "technical_price_geo_options": 0,
+    "strict": 0
+  },
+  "strict_pairs": 0,
+  "possible_pairs": 0,
+  "strict_same_fold": 0,
+  "tiers": {
+    "strict": {
+      "all": {
+        "pairs": 0
+      },
+      "same_fold": {
+        "pairs": 0
+      },
+      "flexible_same_fold": {
+        "pairs": 0
+      }
+    },
+    "relaxed_posthoc": {
+      "all": {
+        "pairs": 0
+      },
+      "same_fold": {
+        "pairs": 0
+      },
+      "flexible_same_fold": {
+        "pairs": 0
+      }
+    },
+    "no_version_posthoc": {
+      "all": {
+        "pairs": 0
+      },
+      "same_fold": {
+        "pairs": 0
+      },
+      "flexible_same_fold": {
+        "pairs": 0
+      }
+    },
+    "near_no_text_posthoc": {
+      "all": {
+        "pairs": 11,
+        "ads": 22,
+        "sellers": 22,
+        "same_seller": 0
+      },
+      "same_fold": {
+        "pairs": 1,
+        "ads": 2,
+        "sellers": 2,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 0.3,
+          "median_abs": 0.3,
+          "p90_abs": 0.3,
+          "correlation": null,
+          "exact_equal": 0.0,
+          "sign_agreement": 0.0
+        },
+        "residual": {
+          "mean_abs": 0.003031775972428874,
+          "median_abs": 0.003031775972428874,
+          "p90_abs": 0.003031775972428874,
+          "correlation": null,
+          "exact_equal": 0.0,
+          "sign_agreement": 1.0
+        }
+      },
+      "flexible_same_fold": {
+        "pairs": 1,
+        "ads": 2,
+        "sellers": 2,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 0.3,
+          "median_abs": 0.3,
+          "p90_abs": 0.3,
+          "correlation": null,
+          "exact_equal": 0.0,
+          "sign_agreement": 0.0
+        },
+        "residual": {
+          "mean_abs": 0.003031775972428874,
+          "median_abs": 0.003031775972428874,
+          "p90_abs": 0.003031775972428874,
+          "correlation": null,
+          "exact_equal": 0.0,
+          "sign_agreement": 1.0
+        }
+      }
+    }
+  },
+  "matched": {
+    "strict": {
+      "all": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "flexible": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "same_seller": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "different_seller": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      }
+    },
+    "relaxed_posthoc": {
+      "all": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "flexible": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "same_seller": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "different_seller": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      }
+    },
+    "no_version_posthoc": {
+      "all": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "flexible": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "same_seller": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "different_seller": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      }
+    },
+    "near_no_text_posthoc": {
+      "all": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "flexible": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "same_seller": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      },
+      "different_seller": {
+        "n": 0,
+        "link": {
+          "pairs": 0
+        },
+        "control": {
+          "pairs": 0
+        },
+        "unique_control_pairs": 0,
+        "discount_contrast": null,
+        "residual_contrast": null
+      }
+    }
+  },
+  "secondary_exploratory": {
+    "warning": "Includes cross-fold pairs; S11 may have trained on the counterpart target. Descriptive only.",
+    "near_all": {
+      "pairs": 11,
+      "ads": 22,
+      "sellers": 22,
+      "same_seller": 0,
+      "discount": {
+        "mean_abs": 2.2454545454545456,
+        "median_abs": 0.8,
+        "p90_abs": 6.1,
+        "correlation": 0.5784999898248145,
+        "exact_equal": 0.09090909090909091,
+        "sign_agreement": 0.18181818181818182
+      },
+      "residual": {
+        "mean_abs": 0.9724256693456858,
+        "median_abs": 0.812297700632246,
+        "p90_abs": 2.377286120658791,
+        "correlation": 0.7676384253118103,
+        "exact_equal": 0.0,
+        "sign_agreement": 0.2727272727272727
+      }
+    },
+    "matched": 0,
+    "unique_control_pairs": 0,
+    "shared_anchor": 0
+  },
+  "descriptive_cohorts": {
+    "all": {
+      "near": {
+        "pairs": 11,
+        "ads": 22,
+        "sellers": 22,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 2.2454545454545456,
+          "median_abs": 0.8,
+          "p90_abs": 6.1,
+          "correlation": 0.5784999898248145,
+          "exact_equal": 0.09090909090909091,
+          "sign_agreement": 0.18181818181818182
+        },
+        "residual": {
+          "mean_abs": 0.9724256693456858,
+          "median_abs": 0.812297700632246,
+          "p90_abs": 2.377286120658791,
+          "correlation": 0.7676384253118103,
+          "exact_equal": 0.0,
+          "sign_agreement": 0.2727272727272727
+        }
+      },
+      "comparable": {
+        "pairs": 1613,
+        "ads": 1618,
+        "sellers": 1079,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 4.22957222566646,
+          "median_abs": 3.0,
+          "p90_abs": 10.179999999999994,
+          "correlation": 0.11270121653435476,
+          "exact_equal": 0.15065096094234345,
+          "sign_agreement": 0.5375077495350279
+        },
+        "residual": {
+          "mean_abs": 2.856627623759202,
+          "median_abs": 1.888982194921999,
+          "p90_abs": 6.99879568967274,
+          "correlation": 0.041524642544555575,
+          "exact_equal": 0.06261624302541847,
+          "sign_agreement": 0.3707377557346559
+        }
+      }
+    },
+    "same_fold": {
+      "near": {
+        "pairs": 1,
+        "ads": 2,
+        "sellers": 2,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 0.3,
+          "median_abs": 0.3,
+          "p90_abs": 0.3,
+          "correlation": null,
+          "exact_equal": 0.0,
+          "sign_agreement": 0.0
+        },
+        "residual": {
+          "mean_abs": 0.003031775972428874,
+          "median_abs": 0.003031775972428874,
+          "p90_abs": 0.003031775972428874,
+          "correlation": null,
+          "exact_equal": 0.0,
+          "sign_agreement": 1.0
+        }
+      },
+      "comparable": {
+        "pairs": 337,
+        "ads": 553,
+        "sellers": 424,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 4.308308605341247,
+          "median_abs": 3.3000000000000003,
+          "p90_abs": 9.840000000000003,
+          "correlation": 0.029521249889120717,
+          "exact_equal": 0.13353115727002968,
+          "sign_agreement": 0.5252225519287834
+        },
+        "residual": {
+          "mean_abs": 2.828094587583534,
+          "median_abs": 2.1279104271617717,
+          "p90_abs": 6.710954444976311,
+          "correlation": 0.10256466875771542,
+          "exact_equal": 0.04451038575667656,
+          "sign_agreement": 0.3827893175074184
+        }
+      }
+    },
+    "different_folds": {
+      "near": {
+        "pairs": 10,
+        "ads": 20,
+        "sellers": 20,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 2.4400000000000004,
+          "median_abs": 1.4999999999999996,
+          "p90_abs": 6.159999999999999,
+          "correlation": 0.5666624147852091,
+          "exact_equal": 0.1,
+          "sign_agreement": 0.2
+        },
+        "residual": {
+          "mean_abs": 1.0693650586830115,
+          "median_abs": 0.8244853209736805,
+          "p90_abs": 2.458639294070897,
+          "correlation": 0.764580064160234,
+          "exact_equal": 0.0,
+          "sign_agreement": 0.2
+        }
+      },
+      "comparable": {
+        "pairs": 1276,
+        "ads": 1430,
+        "sellers": 953,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 4.2087774294670846,
+          "median_abs": 2.9000000000000004,
+          "p90_abs": 10.35,
+          "correlation": 0.13129011465425466,
+          "exact_equal": 0.15517241379310345,
+          "sign_agreement": 0.5407523510971787
+        },
+        "residual": {
+          "mean_abs": 2.86416338644823,
+          "median_abs": 1.8010540142181233,
+          "p90_abs": 7.06158512652753,
+          "correlation": 0.027278638733585298,
+          "exact_equal": 0.06739811912225706,
+          "sign_agreement": 0.3675548589341693
+        }
+      }
+    },
+    "flexible_same_fold": {
+      "near": {
+        "pairs": 1,
+        "ads": 2,
+        "sellers": 2,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 0.3,
+          "median_abs": 0.3,
+          "p90_abs": 0.3,
+          "correlation": null,
+          "exact_equal": 0.0,
+          "sign_agreement": 0.0
+        },
+        "residual": {
+          "mean_abs": 0.003031775972428874,
+          "median_abs": 0.003031775972428874,
+          "p90_abs": 0.003031775972428874,
+          "correlation": null,
+          "exact_equal": 0.0,
+          "sign_agreement": 1.0
+        }
+      },
+      "comparable": {
+        "pairs": 189,
+        "ads": 329,
+        "sellers": 270,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 4.278306878306879,
+          "median_abs": 3.4000000000000004,
+          "p90_abs": 9.520000000000001,
+          "correlation": 0.12484054968234741,
+          "exact_equal": 0.0582010582010582,
+          "sign_agreement": 0.6666666666666666
+        },
+        "residual": {
+          "mean_abs": 2.852019047889247,
+          "median_abs": 2.517595337022917,
+          "p90_abs": 5.885062317382212,
+          "correlation": 0.17351863651287405,
+          "exact_equal": 0.0,
+          "sign_agreement": 0.49206349206349204
+        }
+      }
+    },
+    "flexible_different_folds": {
+      "near": {
+        "pairs": 3,
+        "ads": 6,
+        "sellers": 6,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 2.8000000000000003,
+          "median_abs": 2.1999999999999993,
+          "p90_abs": 4.76,
+          "correlation": 0.7759572266298723,
+          "exact_equal": 0.0,
+          "sign_agreement": 0.3333333333333333
+        },
+        "residual": {
+          "mean_abs": 0.7101772063172621,
+          "median_abs": 0.836672941315115,
+          "p90_abs": 1.089331618866705,
+          "correlation": 0.9682529334445062,
+          "exact_equal": 0.0,
+          "sign_agreement": 0.6666666666666666
+        }
+      },
+      "comparable": {
+        "pairs": 728,
+        "ads": 933,
+        "sellers": 672,
+        "same_seller": 0,
+        "discount": {
+          "mean_abs": 4.265521978021979,
+          "median_abs": 3.1,
+          "p90_abs": 10.130000000000006,
+          "correlation": 0.20216753958138134,
+          "exact_equal": 0.08653846153846154,
+          "sign_agreement": 0.7005494505494505
+        },
+        "residual": {
+          "mean_abs": 2.9898382605344116,
+          "median_abs": 2.172565696042077,
+          "p90_abs": 6.655232247733219,
+          "correlation": 0.04836363167515588,
+          "exact_equal": 0.006868131868131868,
+          "sign_agreement": 0.49175824175824173
+        }
+      }
+    }
+  },
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "seconds": 0.3654272999847308,
+  "training_runs": 0
+}

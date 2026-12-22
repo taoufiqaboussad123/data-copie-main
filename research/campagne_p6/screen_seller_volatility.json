@@ -1,0 +1,24 @@
+{
+  "experiment": "leave-one-out, type-shrunk seller discount dispersion in nested residual correction",
+  "development_seed": 424242,
+  "screen_folds": [
+    1,
+    2
+  ],
+  "reserved_confirmation_seeds": [
+    8173,
+    9029
+  ],
+  "alpha_prior_degrees_of_freedom": 10.0,
+  "excluded_predictors": [
+    "id",
+    "discount as predictor",
+    "n_messages"
+  ],
+  "external_data": false,
+  "pretrained_models": false,
+  "training_runs": 2,
+  "candidate_parameters": "frozen decote_net; same residual HGB parameters and seeds; adds log seller SD and log seller count",
+  "p3_artifacts_modified": false,
+  "submission5_artifacts_modified": false
+}

@@ -1,0 +1,16 @@
+{
+  "submission": "S7",
+  "submission_number": 7,
+  "submission_ref": 59893402,
+  "description": "S7 - Blend 50/50 S5 and S6",
+  "file": "submissions/submission7_blend_s5_s6.csv",
+  "sha256": "0573ecdc723b90fa8bb49b563c176bbe9eaefac81a1d5338e562adbc36590cc4",
+  "public_score": 3.05734,
+  "rank_at_check": 8,
+  "previous_public_score": 3.07324,
+  "public_gain": 0.01590,
+  "local_reference": "P12",
+  "local_mae": 3.1590342974982013,
+  "source": "Kaggle submission status COMPLETE and public leaderboard, checked 2026-12-15",
+  "private_score": null
+}

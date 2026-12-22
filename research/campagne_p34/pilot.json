@@ -1,0 +1,14 @@
+{
+  "seconds": 101.84604340000078,
+  "bundle_seconds": 44.0484940999886,
+  "fit_seconds": 9.078352920000906,
+  "parity_max": 0.0,
+  "projected_full_seconds": 830.182481309917,
+  "go": true,
+  "price": {
+    "use_enriched": true,
+    "train_logprice_mae_base": 0.2028074514383946,
+    "train_logprice_mae_enriched": 0.20136525538767125
+  },
+  "seed": 340001
+}

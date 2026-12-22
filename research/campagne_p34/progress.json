@@ -1,0 +1,137 @@
+[
+  {
+    "fold": 1,
+    "seconds": 221.60812230000738,
+    "parity_max": 0.0,
+    "price": {
+      "use_enriched": true,
+      "train_logprice_mae_base": 0.19443741542858237,
+      "train_logprice_mae_enriched": 0.19407940027665604
+    },
+    "subfold_price_gates": [
+      {
+        "use_enriched": true,
+        "train_logprice_mae_base": 0.2261513584187824,
+        "train_logprice_mae_enriched": 0.226020861174304
+      },
+      {
+        "use_enriched": true,
+        "train_logprice_mae_base": 0.22540114467762207,
+        "train_logprice_mae_enriched": 0.22460963198782588
+      },
+      {
+        "use_enriched": false,
+        "train_logprice_mae_base": 0.22369239029277171,
+        "train_logprice_mae_enriched": 0.224686571581471
+      }
+    ]
+  },
+  {
+    "fold": 2,
+    "seconds": 128.07098950000363,
+    "parity_max": null,
+    "price": {
+      "use_enriched": true,
+      "train_logprice_mae_base": 0.19465216286939707,
+      "train_logprice_mae_enriched": 0.19363073186005572
+    },
+    "subfold_price_gates": [
+      {
+        "use_enriched": true,
+        "train_logprice_mae_base": 0.20817500164435232,
+        "train_logprice_mae_enriched": 0.2071883167665972
+      },
+      {
+        "use_enriched": false,
+        "train_logprice_mae_base": 0.2250214831353895,
+        "train_logprice_mae_enriched": 0.22574091317027423
+      },
+      {
+        "use_enriched": false,
+        "train_logprice_mae_base": 0.21677930748272398,
+        "train_logprice_mae_enriched": 0.21707035913240116
+      }
+    ]
+  },
+  {
+    "fold": 3,
+    "seconds": 105.45843450000393,
+    "parity_max": null,
+    "price": {
+      "use_enriched": true,
+      "train_logprice_mae_base": 0.1935021141556509,
+      "train_logprice_mae_enriched": 0.1931356967172071
+    },
+    "subfold_price_gates": [
+      {
+        "use_enriched": true,
+        "train_logprice_mae_base": 0.2195031734321021,
+        "train_logprice_mae_enriched": 0.21735309979539197
+      },
+      {
+        "use_enriched": false,
+        "train_logprice_mae_base": 0.22892635394277386,
+        "train_logprice_mae_enriched": 0.2303982362611382
+      },
+      {
+        "use_enriched": false,
+        "train_logprice_mae_base": 0.21922836962156028,
+        "train_logprice_mae_enriched": 0.22142004871223078
+      }
+    ]
+  },
+  {
+    "fold": 4,
+    "seconds": 109.32508219999727,
+    "parity_max": null,
+    "price": {
+      "use_enriched": true,
+      "train_logprice_mae_base": 0.19367972166171185,
+      "train_logprice_mae_enriched": 0.19267339682668586
+    },
+    "subfold_price_gates": [
+      {
+        "use_enriched": true,
+        "train_logprice_mae_base": 0.2231086534815382,
+        "train_logprice_mae_enriched": 0.22226996275429797
+      },
+      {
+        "use_enriched": false,
+        "train_logprice_mae_base": 0.22848039909265333,
+        "train_logprice_mae_enriched": 0.22864689336529564
+      },
+      {
+        "use_enriched": true,
+        "train_logprice_mae_base": 0.2179749073950034,
+        "train_logprice_mae_enriched": 0.21736399788432198
+      }
+    ]
+  },
+  {
+    "fold": 5,
+    "seconds": 161.12232289998792,
+    "parity_max": null,
+    "price": {
+      "use_enriched": false,
+      "train_logprice_mae_base": 0.19608715315860364,
+      "train_logprice_mae_enriched": 0.19619204718642258
+    },
+    "subfold_price_gates": [
+      {
+        "use_enriched": false,
+        "train_logprice_mae_base": 0.21569073556340024,
+        "train_logprice_mae_enriched": 0.2158953197776271
+      },
+      {
+        "use_enriched": false,
+        "train_logprice_mae_base": 0.22900240861379662,
+        "train_logprice_mae_enriched": 0.2291069291312387
+      },
+      {
+        "use_enriched": true,
+        "train_logprice_mae_base": 0.22162468988414358,
+        "train_logprice_mae_enriched": 0.22127824465092955
+      }
+    ]
+  }
+]

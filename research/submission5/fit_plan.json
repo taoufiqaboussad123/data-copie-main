@@ -1,0 +1,60 @@
+{
+  "candidate": "decote_net",
+  "status": "frozen_before_full_train_fit",
+  "planned_on": "2026-12-13",
+  "final_seed": 20261213,
+  "final_fold_seed_convention": 1,
+  "grouped": false,
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "test_sha256": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+  "outer_auxiliary_folds": 5,
+  "residual_folds": 3,
+  "market_gap_price_model": {
+    "objective": "regression_l1",
+    "n_estimators": 350,
+    "num_leaves": 20,
+    "learning_rate": 0.03,
+    "min_child_samples": 35,
+    "reg_lambda": 5,
+    "n_jobs": 4
+  },
+  "net_price_model": {
+    "estimator": "Ridge",
+    "alpha": 1.5,
+    "solver": "lsqr",
+    "tol": 1e-6,
+    "target": "log(price_mad * (1 - discount / 100))",
+    "crossfit_log_prediction_average": true
+  },
+  "discount_model": {
+    "estimator": "HistGradientBoostingRegressor",
+    "loss": "quantile",
+    "quantile": 0.5,
+    "max_iter": 300,
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.08,
+    "l2_regularization": 3,
+    "min_samples_leaf": 25,
+    "early_stopping": false
+  },
+  "residual_model": {
+    "estimator": "HistGradientBoostingRegressor",
+    "loss": "quantile",
+    "quantile": 0.5,
+    "max_iter": 120,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 45,
+    "learning_rate": 0.04,
+    "l2_regularization": 8,
+    "early_stopping": false
+  },
+  "excluded_predictors": ["id", "discount", "n_messages"],
+  "external_data": false,
+  "pretrained_models": false,
+  "kaggle_upload": false,
+  "outputs": {
+    "submission": "submissions/submission5_decote_net_20261213.csv",
+    "model_bundle": "models/decote_net_submission5_20261213.joblib",
+    "metadata": "models/decote_net_submission5_20261213.json"
+  }
+}

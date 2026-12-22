@@ -1,0 +1,33 @@
+{
+  "seconds": 8.172010999987833,
+  "fold_seconds": 8.071609399979934,
+  "projection_seconds": 75.67133812481188,
+  "go": true,
+  "constant_mae": 5.1274542429284535,
+  "metrics": {
+    "base": {
+      "mae": 3.703879366005834,
+      "integrated_brier_3_15": 1.6735791778033955
+    },
+    "full": {
+      "mae": 3.664948168332258,
+      "integrated_brier_3_15": 1.6404587929418406
+    }
+  },
+  "diagnostics": {
+    "base": {
+      "iterations": 290,
+      "gradient_inf": 8.453301083144319e-08,
+      "gradient_check_error": 1.455675857631178e-12,
+      "objective": 0.2184979350487987,
+      "crossing_fraction": 1.0
+    },
+    "full": {
+      "iterations": 299,
+      "gradient_inf": 9.523459122565484e-08,
+      "gradient_check_error": 5.189095680924183e-12,
+      "objective": 0.21430314336490433,
+      "crossing_fraction": 1.0
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "seconds": 4.411893800017424,
+  "projected_total_seconds": 37.834155829226944,
+  "cpu_affinity": 11,
+  "train_n": 2280,
+  "query_n": 761,
+  "seed": 690001,
+  "models": {
+    "A0": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 231,
+      "objective": 9357.435136208502,
+      "gradient_norm": 0.04368803815909796,
+      "gradient_check": 6.283056305028437e-08,
+      "lambda_shared": 0.0,
+      "features": 377,
+      "field_rank": 0,
+      "seconds": 0.5544910000171512
+    },
+    "A1": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 394,
+      "objective": 9241.646719538121,
+      "gradient_norm": 0.20767519326259362,
+      "gradient_check": 1.0500983153807693e-07,
+      "lambda_shared": 0.0,
+      "features": 377,
+      "field_rank": 400,
+      "seconds": 1.063780999975279
+    },
+    "Asep": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 505,
+      "objective": 8962.2040375339,
+      "gradient_norm": 0.2945883859081283,
+      "gradient_check": 6.207206919249977e-08,
+      "lambda_shared": 1.0,
+      "features": 377,
+      "field_rank": 400,
+      "seconds": 1.2841139000374824
+    },
+    "A2": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 557,
+      "objective": 8967.57646833383,
+      "gradient_norm": 0.1613454573459724,
+      "gradient_check": 6.918612834627097e-08,
+      "lambda_shared": 3.3520755400832636,
+      "features": 377,
+      "field_rank": 400,
+      "seconds": 1.4371518999687396
+    }
+  }
+}

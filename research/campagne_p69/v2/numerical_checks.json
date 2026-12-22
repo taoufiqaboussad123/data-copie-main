@@ -1,0 +1,27 @@
+{
+  "A0": {
+    "max_prediction_difference": 0.0,
+    "max_monotonic_violation": 0.0,
+    "max_normalization_error": 2.220446049250313e-16,
+    "max_median_inequality_violation": 0.0
+  },
+  "A1": {
+    "max_prediction_difference": 0.0,
+    "max_monotonic_violation": 0.0,
+    "max_normalization_error": 2.220446049250313e-16,
+    "max_median_inequality_violation": 0.0
+  },
+  "Asep": {
+    "max_prediction_difference": 0.0,
+    "max_monotonic_violation": 0.0,
+    "max_normalization_error": 2.220446049250313e-16,
+    "max_median_inequality_violation": 0.0
+  },
+  "A2": {
+    "max_prediction_difference": 0.0,
+    "max_monotonic_violation": 0.0,
+    "max_normalization_error": 2.220446049250313e-16,
+    "max_median_inequality_violation": 0.0
+  },
+  "seconds": 10.583524700021371
+}

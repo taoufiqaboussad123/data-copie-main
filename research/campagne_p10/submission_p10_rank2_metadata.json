@@ -1,0 +1,90 @@
+{
+  "candidate": "P10 rank-2 covariate-adjusted model-year factorization + decote_net",
+  "validation_status": "non-conclusive; not a new best candidate",
+  "twofold_mae": {
+    "rank0": 3.2313244727534896,
+    "rank2": 3.185667078650906,
+    "gain": 0.04565739410258374
+  },
+  "fivefold_mae": {
+    "rank0": 3.1893656567376376,
+    "rank2": 3.1786906747003782,
+    "gain": 0.010674982037259362,
+    "seller_bootstrap_95pct_ci": [
+      -0.01783454514101911,
+      0.04006698198305989
+    ]
+  },
+  "factorization": {
+    "rank": 2,
+    "als_iterations": 24,
+    "lambda_model": 1.5,
+    "lambda_year": 1.5,
+    "lambda_temporal": 3.0,
+    "target": "log(price)+log(1-discount/100)"
+  },
+  "final_fit": {
+    "seed": 947123,
+    "fold_convention": 1,
+    "grouped": false,
+    "ridge_aux_outer_folds": 5,
+    "residual_folds": 3,
+    "hgb_params": {
+      "loss": "quantile",
+      "quantile": 0.5,
+      "max_iter": 300,
+      "max_leaf_nodes": 15,
+      "learning_rate": 0.08,
+      "l2_regularization": 3,
+      "min_samples_leaf": 25,
+      "early_stopping": false,
+      "random_state": 947124
+    },
+    "residual_params": {
+      "loss": "quantile",
+      "quantile": 0.5,
+      "max_iter": 120,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 45,
+      "learning_rate": 0.04,
+      "l2_regularization": 8,
+      "early_stopping": false,
+      "random_state": 947124
+    }
+  },
+  "data": {
+    "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "test_sha256": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "train_rows": 5000,
+    "test_rows": 3000
+  },
+  "submission": {
+    "path": "submissions/submission_p10_rank2_decote_net_20261214.csv",
+    "sha256": "32e1ee2614d0f2c62dc5aede367390effe5f7ce921f644812cce64a837d5d462",
+    "rows": 3000,
+    "columns": [
+      "id",
+      "discount"
+    ],
+    "aligned_to_sample_submission_order": true,
+    "min": 0.0,
+    "max": 24.754543505567977,
+    "mean": 4.0191542078958795,
+    "missing": 0,
+    "fixed_ads_zero": 736
+  },
+  "aux_log_net_test_estimates": 3000,
+  "elapsed_seconds": 42.068826000002446,
+  "official_data_only": true,
+  "external_data": false,
+  "pretrained_models": false,
+  "kaggle_upload_performed": true,
+  "kaggle_submission": {
+    "reference": "59881848",
+    "date": "2026-12-14",
+    "lifetime_submission_number": 6,
+    "remaining_today_after_upload": 4,
+    "score": null,
+    "score_status": "not returned by the upload command"
+  }
+}

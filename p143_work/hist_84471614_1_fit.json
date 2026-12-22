@@ -1,0 +1,23 @@
+{
+  "context": {
+    "success": true,
+    "n_parameters": 40,
+    "objective": 0.6182821320784604,
+    "mean_delta": 0.38593664558388596,
+    "mean_abs_delta": 1.1744313202425758
+  },
+  "p110": {
+    "success": true,
+    "n_parameters": 56,
+    "objective": 0.6124097923198607,
+    "mean_delta": 0.39827378359196347,
+    "mean_abs_delta": 1.3307901466417213
+  },
+  "latent": {
+    "success": true,
+    "n_parameters": 120,
+    "objective": 0.5934944629695916,
+    "mean_delta": 0.453405449933882,
+    "mean_abs_delta": 1.5985157206335865
+  }
+}

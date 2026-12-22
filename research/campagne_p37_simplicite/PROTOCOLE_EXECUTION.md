@@ -1,0 +1,15 @@
+# P37 · Exécution préenregistrée
+
+Plan source [PLAN.md](PLAN.md). La demande actuelle autorise une petite sélection interne de C et gamma, alors que le plan écrit proposait des valeurs fixes. Pour respecter cette demande, la grille est C ∈ {0,3 ; 1 ; 3}, gamma RBF ∈ {0,5 × scale ; 1 × scale}. Epsilon = 0, tol = 0,001, max_iter = 100 000, shrinking et cache 256 Mo. Aucun autre réglage.
+
+Plis externes historiques 220319. Trois plis internes mélangés, graine 370037 + numéro du pli externe, communs aux trois configurations. Sélection par MAE négociable regroupée sur les validations internes, départage par C puis gamma croissants. Chaque préparation est ajustée dans le train interne. Une configuration non convergée sur un pli interne est exclue et signalée. Si aucune ne converge pour une famille ou si le modèle externe échoue, arrêt et résultat incomplet.
+
+Les huit champs sont année, log du prix corrigé, km, cylindrée corrigée, photos, type de vendeur, ville et entretien. Année et km décrivent l'usage, prix et cylindrée la gamme, photos l'annonce, les trois catégories le contexte. Ajouter l'indicateur km absent. Prix < 1 000 multiplié par 1 000, cylindrée > 10 divisée par 1 000. Les espaces des catégories sont nettoyés. Km nul conservé. Imputation médiane du train négociable et standardisation numérique sur ce train. Catégories manquantes explicites, one-hot avec inconnus à zéro.
+
+Z = log prix − médiane log prix de l'année (années ≤ 2002 regroupées), puis moins la médiane des écarts du couple marque–modèle si au moins cinq références. Sinon garder le premier écart. Année inconnue en repli sur la médiane globale. Toutes les annonces du train de référence, fermes incluses, contribuent aux médianes. Pour les lignes d'apprentissage, utiliser les quatre blocs historiques externes à tour de rôle, en excluant le bloc de la ligne, et uniquement à l'intérieur du train courant. La validation reçoit les médianes du train courant complet. Cette règle est répétée dans chaque pli interne. Aucun Z descriptif global réutilisé.
+
+SVR A linéaire sur la base, B linéaire avec Z, C RBF exact avec Z. Prédictions bornées à [0,100], zéro sur les fermes. Aucun mélange, correcteur ou auxiliaire de prix. S9 uniquement comme comparaison après gel des sorties.
+
+Pilote sur le premier pli interne du premier train externe, toutes les configurations. Réutiliser ses résultats pour la sélection interne correspondante. Estimer le coût total avec marge de 20 % avant de poursuivre. Arrêter si le coût projeté dépasse le plafond de 900 s ou si une famille n'a aucune solution convergée. Plafond du processus 850 s, réserve pour les contrôles.
+
+Bootstrap apparié par vendeur, 5 000 tirages, graine 370001, ratio pondéré par annonce. Comparaisons A/B, B/C et chacun contre S9, bornes basses unilatérales Bonferroni sur cinq contrastes au quantile 0,05/5. B justifié si gain ≥ 0,01 et au moins 4/5 plis favorables. C justifié si ≥ 0,03 et 4/5 face au meilleur linéaire retenu. Remplacer S9 exige ≥ 0,03, 4/5 et borne corrigée positive. Résultats exploratoires sur plis déjà utilisés. Aucun accès aux partitions 8173 et 9029.

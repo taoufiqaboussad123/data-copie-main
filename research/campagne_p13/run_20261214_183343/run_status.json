@@ -1,0 +1,62 @@
+{
+  "experiment": "P13 Luna High A versus B",
+  "status": "stopped_on_first_outer_fold_nonconvergence",
+  "date": "2026-12-14",
+  "protocol": {
+    "outer_cv": "KFold(shuffle=true, random_state=947123)",
+    "attempted_fold": 1,
+    "attempted_fold_rows": 1000,
+    "ridge_seed": 947260,
+    "ridge_fit": "decote.ridge(affiche=false, grp=false, n=5)",
+    "reserved_splits_used": [],
+    "test_csv_opened": false
+  },
+  "reference": {
+    "model": "P12 S5/S6 OOF arithmetic 50/50",
+    "local_mae": 3.159032477651312,
+    "expected_local_mae": 3.1590342975,
+    "difference_to_plan_value": -0.000001819848688,
+    "p9_p10_fold_index_checks": "passed"
+  },
+  "technical_checks": {
+    "gradient_finite_difference": "passed on internal training rows before optimizer fits",
+    "variant_A_optimizer": "converged on fold 1",
+    "variant_B_optimizer": "not converged",
+    "A_B_delta_zero_prediction_parity": "not reached",
+    "monotonicity_checks": "not reached",
+    "external_fold_predictions_or_scores": "not computed"
+  },
+  "failure": {
+    "variant": "B",
+    "optimizer": "scipy.optimize.minimize, L-BFGS-B",
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+    "iterations": 150,
+    "maxiter": 150,
+    "ftol": 1e-9,
+    "gtol": 1e-6,
+    "action": "stopped as required by PLAN_LUNA_HIGH.md; no settings changed"
+  },
+  "scoring": {
+    "global_A_B_OOF_MAE": null,
+    "fold_scores": null,
+    "segment_scores": null,
+    "reason": "P13 stops on non-convergence; no validation predictions were scored"
+  },
+  "reserved_reference_S7": {
+    "path": "submissions/submission7_blend_s5_s6.csv",
+    "local_mae": 3.15903,
+    "sha256_at_post-run_integrity_check": "0573ecdc723b90fa8bb49b563c176bbe9eaefac81a1d5338e562adbc36590cc4",
+    "modified_by_P13": false
+  },
+  "input_hashes": {
+    "train_csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "p9_oof": "402af186c15c2b9ba83ff1a5d1b5904bd15a5e155d19eb6724513180b8c7f34c",
+    "p10_oof": "7061b629abc63ac03aab5fad30675ad576bea708de4d491e290ab586a5db33d3",
+    "p12_audit": "698e519d4a6d2b5542d0a911bb3759b1b1b7599ae72bf73a5e9c081369dee38d",
+    "plan_sha256": "c15266fe3a32dc0c71170cae5b646b8a0c5244969e58556ca788692ec9ac4d10",
+    "runner_sha256": "8ce1f6645d001fc36ca7dfb41f72565e816d59734ea89b2906d17aa1e3d2a6b0"
+  },
+  "artifacts_written": ["indices.npz", "run_status.json"],
+  "submission_created_or_uploaded": false,
+  "git_commit_or_push": false
+}

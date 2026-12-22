@@ -1,0 +1,95 @@
+{
+  "go": true,
+  "folds": [
+    {
+      "fold": 1,
+      "trigrams": {
+        "vocabulary": 64,
+        "present": 524,
+        "covered": 523
+      },
+      "terms": {
+        "vocabulary": 40,
+        "present": 524,
+        "covered": 523
+      },
+      "technical": {
+        "txt_engine": 1777,
+        "txt_doors": 2116,
+        "txt_power": 569
+      }
+    },
+    {
+      "fold": 2,
+      "trigrams": {
+        "vocabulary": 64,
+        "present": 528,
+        "covered": 528
+      },
+      "terms": {
+        "vocabulary": 40,
+        "present": 528,
+        "covered": 528
+      },
+      "technical": {
+        "txt_engine": 1764,
+        "txt_doors": 2115,
+        "txt_power": 567
+      }
+    },
+    {
+      "fold": 3,
+      "trigrams": {
+        "vocabulary": 64,
+        "present": 549,
+        "covered": 549
+      },
+      "terms": {
+        "vocabulary": 40,
+        "present": 549,
+        "covered": 549
+      },
+      "technical": {
+        "txt_engine": 1739,
+        "txt_doors": 2100,
+        "txt_power": 534
+      }
+    },
+    {
+      "fold": 4,
+      "trigrams": {
+        "vocabulary": 64,
+        "present": 525,
+        "covered": 525
+      },
+      "terms": {
+        "vocabulary": 40,
+        "present": 525,
+        "covered": 525
+      },
+      "technical": {
+        "txt_engine": 1780,
+        "txt_doors": 2111,
+        "txt_power": 539
+      }
+    },
+    {
+      "fold": 5,
+      "trigrams": {
+        "vocabulary": 64,
+        "present": 551,
+        "covered": 551
+      },
+      "terms": {
+        "vocabulary": 40,
+        "present": 551,
+        "covered": 551
+      },
+      "technical": {
+        "txt_engine": 1767,
+        "txt_doors": 2111,
+        "txt_power": 549
+      }
+    }
+  ]
+}

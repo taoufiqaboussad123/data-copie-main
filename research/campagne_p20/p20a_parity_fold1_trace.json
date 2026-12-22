@@ -1,0 +1,39 @@
+{
+  "fold": 1,
+  "seed": 170319,
+  "n": 1000,
+  "diagnostic_only": true,
+  "candidate_selection": false,
+  "reserved_splits_used": [],
+  "elapsed_seconds": 92.8993432999996,
+  "stages": {
+    "exact_product_vs_canonical": {
+      "aux_train_max_abs_vs_exact": 0.0,
+      "aux_valid_max_abs_vs_exact": 0.0,
+      "outer_matrix_max_abs_vs_exact": 0.0,
+      "inner_base_max_abs_vs_exact": 0.0,
+      "inner_residual_max_abs_vs_exact": 0.0,
+      "corrector_delta_max_abs_vs_exact": 0.0,
+      "final_max_abs_vs_canonical": 0.0,
+      "final_mae": 3.1465525693404053,
+      "outer_base_max_abs_vs_product_target": 0.0
+    },
+    "old_sum_vs_canonical": {
+      "aux_train_max_abs_vs_exact": 3.700223535219038e-05,
+      "aux_valid_max_abs_vs_exact": 8.04009733101907e-06,
+      "outer_matrix_max_abs_vs_exact": 8.04009733101907e-06,
+      "inner_base_max_abs_vs_exact": 4.3540895567865725,
+      "inner_residual_max_abs_vs_exact": 4.3540895567865725,
+      "corrector_delta_max_abs_vs_exact": 1.3462699623016556,
+      "final_max_abs_vs_canonical": 1.852413335291038,
+      "final_mae": 3.1634897699538476,
+      "outer_base_max_abs_vs_product_target": 1.3826677869213917
+    },
+    "canonical_vs_truth": {
+      "mae": 3.1465525693404053,
+      "prediction_max_abs_vs_exact_product": 0.0,
+      "outer_base_max_abs_vs_product_target": null
+    }
+  },
+  "historical_hyperparameters_unchanged": true
+}

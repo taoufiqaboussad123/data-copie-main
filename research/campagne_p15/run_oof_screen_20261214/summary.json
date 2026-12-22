@@ -1,0 +1,40 @@
+{
+  "status": "screen_only_not_strictly_nested",
+  "baseline": "P12 OOF 50/50 = mean(P9 lambda1, P10 rank2)",
+  "seed": 947123,
+  "folds": 5,
+  "actions": [
+    0.0,
+    -3.0,
+    3.0,
+    -7.0,
+    7.0
+  ],
+  "tree_depth": 2,
+  "min_samples_leaf": 150,
+  "group_split": "GroupShuffleSplit by seller, 50/50 inside each outer training fold",
+  "bootstrap_seller_draws": 5000,
+  "P12_MAE": 3.1590342974982013,
+  "tree_policy_MAE": 3.1590342974982013,
+  "constant_policy_MAE": 3.1590342974982013,
+  "tree_gain_vs_P12": 0.0,
+  "tree_gain_bootstrap_95": [
+    0.0,
+    0.0
+  ],
+  "tree_bootstrap_fraction_gain_positive": 0.0,
+  "tree_gain_without_top5_sellers": 0.0,
+  "constant_gain_vs_P12": 0.0,
+  "coverage": 0.0,
+  "false_correction_share": 0.0,
+  "runtime_seconds": 1.9189962999953423,
+  "reserved_splits_used": [],
+  "external_data": false,
+  "n_messages_used": false,
+  "pretrained_model_used": false,
+  "submission_created": false,
+  "limitations": [
+    "P12 OOF base predictions are not nested inside the policy outer folds; this is a screening result only.",
+    "Do not interpret this screen as confirmation; rebuild the base predictions within outer folds if promising."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "seed": 170319,
+  "fold": 1,
+  "max_abs_diff": {
+    "A": 0.0,
+    "historical": 0.0,
+    "diversified": 0.0
+  },
+  "status": "PASS"
+}

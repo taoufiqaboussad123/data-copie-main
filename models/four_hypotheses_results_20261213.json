@@ -1,0 +1,242 @@
+[
+  {
+    "protocol": "KFold_42",
+    "baseline_price_firm_segmented": {
+      "protocol": "KFold_42",
+      "mae": 3.438909499543613,
+      "fold_mae": [
+        3.1922,
+        3.4818,
+        3.5978,
+        3.5597,
+        3.3631
+      ],
+      "fold_std": 0.16454176573069584
+    },
+    "experiments": [
+      {
+        "protocol": "KFold_42",
+        "mae": 3.466840149946671,
+        "fold_mae": [
+          3.2012,
+          3.4915,
+          3.6084,
+          3.6095,
+          3.4236
+        ],
+        "fold_std": 0.16840689363098588,
+        "hypothesis": "seller_professionalism",
+        "gain_vs_baseline": -0.027930650403058088,
+        "seconds": 27.2
+      },
+      {
+        "protocol": "KFold_42",
+        "mae": 3.5507323350397937,
+        "fold_mae": [
+          3.2482,
+          3.5759,
+          3.6392,
+          3.7563,
+          3.5341
+        ],
+        "fold_std": 0.18876402502005304,
+        "brier_mean": 0.12967447818964,
+        "predicted_zero_probability_mean": 0.20499447596202933,
+        "hypothesis": "hurdle_conditional_median",
+        "gain_vs_baseline": -0.11182283549618077,
+        "seconds": 21.71
+      },
+      {
+        "protocol": "KFold_42",
+        "mae": 3.33046832315613,
+        "fold_mae": [
+          3.0563,
+          3.3097,
+          3.4208,
+          3.5109,
+          3.3546
+        ],
+        "fold_std": 0.1709329455999626,
+        "aux_log_price_mae_mean": 0.27970419124677426,
+        "hypothesis": "crossfit_expected_price_gap",
+        "gain_vs_baseline": 0.10844117638748285,
+        "seconds": 38.73
+      },
+      {
+        "protocol": "KFold_42",
+        "mae": 3.6982999318477114,
+        "fold_mae": [
+          3.3654,
+          3.7314,
+          3.8048,
+          3.9006,
+          3.6892
+        ],
+        "fold_std": 0.20265316134113928,
+        "hypothesis": "quantile_splines",
+        "gain_vs_baseline": -0.25939043230409853,
+        "seconds": 10.72
+      }
+    ]
+  },
+  {
+    "protocol": "KFold_2025",
+    "baseline_price_firm_segmented": {
+      "protocol": "KFold_2025",
+      "mae": 3.4494883316217138,
+      "fold_mae": [
+        3.6697,
+        3.2768,
+        3.3654,
+        3.5578,
+        3.3778
+      ],
+      "fold_std": 0.1599085151484951
+    },
+    "experiments": [
+      {
+        "protocol": "KFold_2025",
+        "mae": 3.4817464522585295,
+        "fold_mae": [
+          3.7058,
+          3.3572,
+          3.3794,
+          3.5785,
+          3.3878
+        ],
+        "fold_std": 0.15360188273092873,
+        "hypothesis": "seller_professionalism",
+        "gain_vs_baseline": -0.03225812063681577,
+        "seconds": 19.29
+      },
+      {
+        "protocol": "KFold_2025",
+        "mae": 3.5769066925068755,
+        "fold_mae": [
+          3.7935,
+          3.3397,
+          3.4669,
+          3.7847,
+          3.4997
+        ],
+        "fold_std": 0.20275341819001885,
+        "brier_mean": 0.13191760809800113,
+        "predicted_zero_probability_mean": 0.204675011905565,
+        "hypothesis": "hurdle_conditional_median",
+        "gain_vs_baseline": -0.12741836088516179,
+        "seconds": 13.87
+      },
+      {
+        "protocol": "KFold_2025",
+        "mae": 3.328631120224854,
+        "fold_mae": [
+          3.5,
+          3.1615,
+          3.2009,
+          3.5409,
+          3.2398
+        ],
+        "fold_std": 0.17788377030461983,
+        "aux_log_price_mae_mean": 0.27949718850644767,
+        "hypothesis": "crossfit_expected_price_gap",
+        "gain_vs_baseline": 0.12085721139685957,
+        "seconds": 27.34
+      },
+      {
+        "protocol": "KFold_2025",
+        "mae": 3.712205366413499,
+        "fold_mae": [
+          3.8775,
+          3.5173,
+          3.6058,
+          3.8542,
+          3.7061
+        ],
+        "fold_std": 0.15557691819755917,
+        "hypothesis": "quantile_splines",
+        "gain_vs_baseline": -0.2627170347917853,
+        "seconds": 10.41
+      }
+    ]
+  },
+  {
+    "protocol": "GroupKFold_seller",
+    "baseline_price_firm_segmented": {
+      "protocol": "GroupKFold_seller",
+      "mae": 3.445717671053116,
+      "fold_mae": [
+        3.591,
+        3.2681,
+        3.4496,
+        3.3184,
+        3.6015
+      ],
+      "fold_std": 0.1525808242422222
+    },
+    "experiments": [
+      {
+        "protocol": "GroupKFold_seller",
+        "mae": 3.475645749047643,
+        "fold_mae": [
+          3.6419,
+          3.3096,
+          3.4779,
+          3.331,
+          3.6179
+        ],
+        "fold_std": 0.1552213749637957,
+        "hypothesis": "seller_professionalism",
+        "gain_vs_baseline": -0.029928077994527236,
+        "seconds": 21.77
+      },
+      {
+        "protocol": "GroupKFold_seller",
+        "mae": 3.5806322657641307,
+        "fold_mae": [
+          3.6928,
+          3.4455,
+          3.6271,
+          3.4255,
+          3.7122
+        ],
+        "fold_std": 0.1363566130475667,
+        "brier_mean": 0.12936759438761783,
+        "predicted_zero_probability_mean": 0.20803227802607588,
+        "hypothesis": "hurdle_conditional_median",
+        "gain_vs_baseline": -0.13491459471101486,
+        "seconds": 14.53
+      },
+      {
+        "protocol": "GroupKFold_seller",
+        "mae": 3.3227891940508525,
+        "fold_mae": [
+          3.4596,
+          3.1491,
+          3.3644,
+          3.2033,
+          3.4376
+        ],
+        "fold_std": 0.13971766661613974,
+        "aux_log_price_mae_mean": 0.2798574459544599,
+        "hypothesis": "crossfit_expected_price_gap",
+        "gain_vs_baseline": 0.12292847700226339,
+        "seconds": 32.18
+      },
+      {
+        "protocol": "GroupKFold_seller",
+        "mae": 3.7028388579796787,
+        "fold_mae": [
+          3.8857,
+          3.4989,
+          3.833,
+          3.5297,
+          3.7669
+        ],
+        "fold_std": 0.17753484300935718,
+        "hypothesis": "quantile_splines",
+        "gain_vs_baseline": -0.25712118692656283,
+        "seconds": 11.52
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "n": 5000,
+  "mae_p3_oof_mean_two_partitions": 3.2060748925223086,
+  "mae_partition_731": 3.1928900337784585,
+  "mae_partition_1907": 3.2192597512661596,
+  "target_std": 6.9506501153349065,
+  "residual_mean": 1.0124004522013348,
+  "residual_median": 0.0,
+  "p90_abs_error": 8.757259125575251,
+  "p95_abs_error": 12.018907756962994,
+  "p99_abs_error": 20.51186994993686,
+  "top_1pct_error_share": 0.08015280193063494,
+  "top_5pct_error_share": 0.26731016816053316,
+  "mean_asking_price_normalized": 159525.5,
+  "median_asking_price_normalized": 109750.0,
+  "mean_realized_saving_mad": 7042.5375,
+  "median_realized_saving_mad": 1455.25,
+  "mean_abs_money_error_mad": 4481.050228613408,
+  "median_abs_money_error_mad": 1464.2521784822934,
+  "net_price_oof_42_mae_mad": 20852.487600425527,
+  "net_price_oof_42_mae_pct_asking": 15.005257605108458,
+  "net_price_oof_42_median_abs_pct_asking": 10.46973421682177
+}

@@ -1,0 +1,33 @@
+{
+  "sha256": {
+    "ADAPTIVE_MEDIAN.md": "f46c3297018d0f3299c4c52bdb80728ae06c54e8a92d3fc2c09a5ec4d8b96bb4",
+    "adaptive_median_calibration.csv": "05bf66ce4fee7665535781992f95fa9578b487c9f0ca11548ab4b9de1876f9b9",
+    "adaptive_median_cluster_summary.csv": "b57d0a7959fe233f43886660ee904b1f18dacebb1de04610c2630be91243fc66",
+    "adaptive_median_density_summary.csv": "53305b86f513927fac5ac93e56fca6b74534f93f5a3162b2a724845d0af2d7af",
+    "adaptive_median_diagnostic.py": "02d5638fbc6dd2e19b802e8fda902f20c4741798b8ef79228ed3a38c15989cc7",
+    "adaptive_median_diagnostics.json": "7de0a58b12da0e250f3c5686e97680ba2e18303d39861d921ac6e4ff2d4daad4",
+    "adaptive_median_fold_results.csv": "88cd5f7210e77e8aefd353a681dfdc3ed9c06b1cd272805c48085729f5ac2417",
+    "adaptive_median_oof.csv": "bffa25c76d40b4b131e6b9ddb2b2242c3336a93b7f60f6f56887150878c48352",
+    "adaptive_median_segment_summary.csv": "202b55b3fa023e33daf9c4802b4f5690b8f410d9700c10eb2124159d89e1db9d",
+    "adaptive_median_summary.csv": "8cbd5c180faf0e9e6bf7127934c323b7e5088ab6c544708c80dd10d912eab9a2",
+    "config.json": "02ee18092f88e5f55cc968fc06a6c569f2ffb17fa6960f0857449b4382463dd8",
+    "data_integrity_diagnostics.json": "8f4f914ea49d5e1ddeb0e37dc741953257d695e034f58f692a187d9f8facb7ec",
+    "EXPERIMENT_RESULTS.csv": "d6d24fc4e44af438bc4496f5a2a007623b6521b44c949837b7d442ab0a57d409",
+    "FINAL_REPORT.md": "45cb9d0b31fa46234931d9f51a40fbdc6b0aca853d8d98433256f325ca27cace",
+    "finalize_p90.py": "73dc4646c2a47775d8da1c2bbc5d73473ac854878c28b36108bad90b36b3ddc3",
+    "HISTORICAL_AUDIT.md": "a06534ed9b3207905c83d9d7466d3603167d2801707e991322b16d721a222a75",
+    "INPUT_MANIFEST.json": "0321d10d4b42a71cdc1ba89fdfb245b3bef53cd9427f77f261ebdb2c67300f65",
+    "METRIC_LEARNING_DIAGNOSTICS.md": "7d047640498b6ac0c7d16b0d434d0eda2e5be3ba4b7f6fa4df5b1f63218c46d2",
+    "SEGMENT_RESULTS.csv": "b113e6522027bfae3e0057ce0b95f788d37b31f03d4e478f2b0e2b72601ecc5e",
+    "software_versions.json": "a1459c77d03ef22667d3ef1e5bdd9388870f9dcd2a24ced6b81ac8e5cbcedd20",
+    "summarize_diagnostics.py": "679bd76a0539429a2015e0e384ddefbbff5c098115a433ccde12bf59144b2321",
+    "SUPERVISED_METRIC_AMENDMENT.md": "b75b5adb20798ae62f6fbd3a643ab2f9f34b6aa91d2ae0203114faf52233ebea",
+    "supervised_metric_fold_results.csv": "046f2f296db2910b73b852ac3cd4713cbbcfd52ba8470ff99b8acf65a4da9de4",
+    "supervised_metric_oof.csv": "dc2345efb555e1764e6e61ea6f515bc0919731f925a237dece2597b471d65d2a",
+    "supervised_metric_pilot.py": "b0650cab474bfe75cbf3952175c0f8b21e785607ef26b939b712deaad3a77eb0",
+    "supervised_metric_summary.csv": "606094a7603da656f7d8f05d27b9854ba9d89026ad3a1173548714d20120b734",
+    "supervised_metric_weights.json": "04d2f3b85ebc8540593f009ffb414903569c944c027602a8afac228a3e7da20a",
+    "TREE_PROXIMITY.md": "c39082b6d92a0bbb47ca36aa9c1a1851236bc7119d0ab459c2081489e6527a08",
+    "validate_artifacts.py": "d16d8efc5235f48b4e8a905f199f9981a019edbf9859f9d00ed798d76962da3f"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "actions": [
+    "base",
+    "base+0.25*surrogate",
+    "base+0.5*surrogate",
+    "base+0.75*surrogate",
+    "base+1*surrogate",
+    "base+0.25*dist",
+    "base+0.5*dist",
+    "base+0.75*dist",
+    "base+1*dist",
+    "base+0.25*direct",
+    "base+0.5*direct",
+    "base+0.75*direct",
+    "base+1*direct",
+    "base+0.25*ordinal",
+    "base+0.5*ordinal",
+    "base+0.75*ordinal",
+    "base+1*ordinal",
+    "base+0.25*ordinal_focus",
+    "base+0.5*ordinal_focus",
+    "base+0.75*ordinal_focus",
+    "base+1*ordinal_focus",
+    "base+0.25*param",
+    "base+0.5*param",
+    "base+0.75*param",
+    "base+1*param",
+    "base+0.25*param_missing",
+    "base+0.5*param_missing",
+    "base+0.75*param_missing",
+    "base+1*param_missing",
+    "base+0.25*hurdle",
+    "base+0.5*hurdle",
+    "base+0.75*hurdle",
+    "base+1*hurdle",
+    "base+0.25*domain_lad",
+    "base+0.5*domain_lad",
+    "base+0.75*domain_lad",
+    "base+1*domain_lad",
+    "base+0.25*geo_kernel",
+    "base+0.5*geo_kernel",
+    "base+0.75*geo_kernel",
+    "base+1*geo_kernel",
+    "base+0.25*zero",
+    "base+0.5*zero",
+    "base+0.75*zero",
+    "base+1*zero",
+    "base+0.25*atom",
+    "base+0.5*atom",
+    "base+0.75*atom",
+    "base+1*atom",
+    "surrogate+dist",
+    "surrogate+direct",
+    "surrogate+ordinal",
+    "surrogate+ordinal_focus",
+    "surrogate+param",
+    "surrogate+param_missing",
+    "surrogate+hurdle",
+    "surrogate+domain_lad",
+    "surrogate+geo_kernel",
+    "dist+direct",
+    "dist+ordinal",
+    "dist+ordinal_focus",
+    "dist+param",
+    "dist+param_missing",
+    "dist+hurdle",
+    "dist+domain_lad",
+    "dist+geo_kernel",
+    "direct+ordinal",
+    "direct+ordinal_focus",
+    "direct+param",
+    "direct+param_missing",
+    "direct+hurdle",
+    "direct+domain_lad",
+    "direct+geo_kernel",
+    "ordinal+ordinal_focus",
+    "ordinal+param",
+    "ordinal+param_missing",
+    "ordinal+hurdle",
+    "ordinal+domain_lad",
+    "ordinal+geo_kernel",
+    "ordinal_focus+param",
+    "ordinal_focus+param_missing",
+    "ordinal_focus+hurdle",
+    "ordinal_focus+domain_lad",
+    "ordinal_focus+geo_kernel",
+    "param+param_missing",
+    "param+hurdle",
+    "param+domain_lad",
+    "param+geo_kernel",
+    "param_missing+hurdle",
+    "param_missing+domain_lad",
+    "param_missing+geo_kernel",
+    "hurdle+domain_lad",
+    "hurdle+geo_kernel",
+    "domain_lad+geo_kernel"
+  ],
+  "variants": {
+    "d0_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 85,
+        "leaf": true,
+        "mean_loss": 3.007569032325627
+      },
+      "actions": {
+        "param+hurdle": 1000
+      }
+    },
+    "d1_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 85,
+        "leaf": false,
+        "mean_loss": 3.007569032325627,
+        "feature": "surrogate",
+        "threshold": 0.4066236539795907,
+        "gain": 0.06171302234615814,
+        "left": {
+          "n": 1400,
+          "action": 24,
+          "leaf": true,
+          "mean_loss": 1.2520298928555653
+        },
+        "right": {
+          "n": 2600,
+          "action": 85,
+          "leaf": true,
+          "mean_loss": 3.938472195744051
+        }
+      },
+      "actions": {
+        "base+1*param": 356,
+        "param+hurdle": 644
+      }
+    },
+    "d2_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 85,
+        "leaf": false,
+        "mean_loss": 3.007569032325627,
+        "feature": "surrogate",
+        "threshold": 0.4066236539795907,
+        "gain": 0.06171302234615814,
+        "left": {
+          "n": 1400,
+          "action": 24,
+          "leaf": false,
+          "mean_loss": 1.2520298928555653,
+          "feature": "logprice",
+          "threshold": 11.603679828238693,
+          "gain": 0.00910932981097028,
+          "left": {
+            "n": 704,
+            "action": 24,
+            "leaf": true,
+            "mean_loss": 1.303559756656005
+          },
+          "right": {
+            "n": 696,
+            "action": 32,
+            "leaf": true,
+            "mean_loss": 1.150340963590352
+          }
+        },
+        "right": {
+          "n": 2600,
+          "action": 85,
+          "leaf": false,
+          "mean_loss": 3.938472195744051,
+          "feature": "propensity_missing",
+          "threshold": 0.014780029954952586,
+          "gain": 0.007941738865162733,
+          "left": {
+            "n": 362,
+            "action": 92,
+            "leaf": true,
+            "mean_loss": 2.74752396154972
+          },
+          "right": {
+            "n": 2238,
+            "action": 85,
+            "leaf": true,
+            "mean_loss": 4.110387657896061
+          }
+        }
+      },
+      "actions": {
+        "base+1*param": 168,
+        "base+1*hurdle": 188,
+        "param+hurdle": 543,
+        "hurdle+geo_kernel": 101
+      }
+    },
+    "d2_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 85,
+        "leaf": false,
+        "mean_loss": 3.007569032325627,
+        "feature": "surrogate",
+        "threshold": 0.4066236539795907,
+        "gain": 0.06171302234615814,
+        "left": {
+          "n": 1400,
+          "action": 24,
+          "leaf": false,
+          "mean_loss": 1.2520298928555653,
+          "feature": "logprice",
+          "threshold": 11.603679828238693,
+          "gain": 0.00910932981097028,
+          "left": {
+            "n": 704,
+            "action": 24,
+            "leaf": true,
+            "mean_loss": 1.303559756656005
+          },
+          "right": {
+            "n": 696,
+            "action": 32,
+            "leaf": true,
+            "mean_loss": 1.150340963590352
+          }
+        },
+        "right": {
+          "n": 2600,
+          "action": 85,
+          "leaf": false,
+          "mean_loss": 3.938472195744051,
+          "feature": "age",
+          "threshold": 6.0,
+          "gain": 0.007113661400162982,
+          "left": {
+            "n": 1346,
+            "action": 87,
+            "leaf": true,
+            "mean_loss": 2.7798274346340177
+          },
+          "right": {
+            "n": 1254,
+            "action": 85,
+            "leaf": true,
+            "mean_loss": 5.1151245763931685
+          }
+        }
+      },
+      "actions": {
+        "base+1*param": 168,
+        "base+1*hurdle": 188,
+        "param+hurdle": 334,
+        "param+geo_kernel": 310
+      }
+    },
+    "d3_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 85,
+        "leaf": false,
+        "mean_loss": 3.007569032325627,
+        "feature": "surrogate",
+        "threshold": 0.4066236539795907,
+        "gain": 0.06171302234615814,
+        "left": {
+          "n": 1400,
+          "action": 24,
+          "leaf": false,
+          "mean_loss": 1.2520298928555653,
+          "feature": "logprice",
+          "threshold": 11.603679828238693,
+          "gain": 0.00910932981097028,
+          "left": {
+            "n": 704,
+            "action": 24,
+            "leaf": true,
+            "mean_loss": 1.303559756656005
+          },
+          "right": {
+            "n": 696,
+            "action": 32,
+            "leaf": false,
+            "mean_loss": 1.150340963590352,
+            "feature": "surrogate",
+            "threshold": 2.196224643592786e-05,
+            "gain": 0.008307111078948395,
+            "left": {
+              "n": 318,
+              "action": 40,
+              "leaf": true,
+              "mean_loss": 0.9893494066473633
+            },
+            "right": {
+              "n": 378,
+              "action": 32,
+              "leaf": true,
+              "mean_loss": 1.2147521199553726
+            }
+          }
+        },
+        "right": {
+          "n": 2600,
+          "action": 85,
+          "leaf": false,
+          "mean_loss": 3.938472195744051,
+          "feature": "propensity_missing",
+          "threshold": 0.014780029954952586,
+          "gain": 0.007941738865162733,
+          "left": {
+            "n": 362,
+            "action": 92,
+            "leaf": true,
+            "mean_loss": 2.74752396154972
+          },
+          "right": {
+            "n": 2238,
+            "action": 85,
+            "leaf": true,
+            "mean_loss": 4.110387657896061
+          }
+        }
+      },
+      "actions": {
+        "base+1*param": 168,
+        "base+1*hurdle": 102,
+        "base+1*geo_kernel": 86,
+        "param+hurdle": 543,
+        "hurdle+geo_kernel": 101
+      }
+    },
+    "d3_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 85,
+        "leaf": false,
+        "mean_loss": 3.007569032325627,
+        "feature": "surrogate",
+        "threshold": 0.4066236539795907,
+        "gain": 0.06171302234615814,
+        "left": {
+          "n": 1400,
+          "action": 24,
+          "leaf": false,
+          "mean_loss": 1.2520298928555653,
+          "feature": "logprice",
+          "threshold": 11.603679828238693,
+          "gain": 0.00910932981097028,
+          "left": {
+            "n": 704,
+            "action": 24,
+            "leaf": true,
+            "mean_loss": 1.303559756656005
+          },
+          "right": {
+            "n": 696,
+            "action": 32,
+            "leaf": true,
+            "mean_loss": 1.150340963590352
+          }
+        },
+        "right": {
+          "n": 2600,
+          "action": 85,
+          "leaf": false,
+          "mean_loss": 3.938472195744051,
+          "feature": "age",
+          "threshold": 6.0,
+          "gain": 0.007113661400162982,
+          "left": {
+            "n": 1346,
+            "action": 87,
+            "leaf": false,
+            "mean_loss": 2.7798274346340177,
+            "feature": "engine",
+            "threshold": 1.6,
+            "gain": 0.014058681367118651,
+            "left": {
+              "n": 688,
+              "action": 92,
+              "leaf": true,
+              "mean_loss": 2.680573835183952
+            },
+            "right": {
+              "n": 658,
+              "action": 87,
+              "leaf": true,
+              "mean_loss": 2.8415820513405494
+            }
+          },
+          "right": {
+            "n": 1254,
+            "action": 85,
+            "leaf": true,
+            "mean_loss": 5.1151245763931685
+          }
+        }
+      },
+      "actions": {
+        "base+1*param": 168,
+        "base+1*hurdle": 188,
+        "param+hurdle": 334,
+        "param+geo_kernel": 170,
+        "hurdle+geo_kernel": 140
+      }
+    }
+  }
+}

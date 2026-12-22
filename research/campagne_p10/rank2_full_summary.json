@@ -1,0 +1,257 @@
+{
+  "experiment": "P10 rank 2 versus frozen P9 lambda=1 / decote_net",
+  "development_seed": 947123,
+  "folds": [
+    {
+      "fold": 1,
+      "n": 1000,
+      "mae_rank0": 3.308140044156534,
+      "mae_rank2": 3.2337841865730197,
+      "gain_rank2": 0.07435585758351415
+    },
+    {
+      "fold": 2,
+      "n": 1000,
+      "mae_rank0": 3.1545089013504457,
+      "mae_rank2": 3.137549970728792,
+      "gain_rank2": 0.016958930621653767
+    },
+    {
+      "fold": 3,
+      "n": 1000,
+      "mae_rank0": 3.126321375229724,
+      "mae_rank2": 3.115982286461057,
+      "gain_rank2": 0.010339088768667182
+    },
+    {
+      "fold": 4,
+      "n": 1000,
+      "mae_rank0": 3.1956138202212987,
+      "mae_rank2": 3.210032580183931,
+      "gain_rank2": -0.014418759962632421
+    },
+    {
+      "fold": 5,
+      "n": 1000,
+      "mae_rank0": 3.162244142730185,
+      "mae_rank2": 3.1961043495550907,
+      "gain_rank2": -0.03386020682490587
+    }
+  ],
+  "mae_rank0": 3.1893656567376376,
+  "mae_rank2": 3.1786906747003782,
+  "gain_rank2": 0.010674982037259409,
+  "paired_seller_bootstrap_95pct_ci": [
+    -0.01783454514101911,
+    0.04006698198305989
+  ],
+  "fraction_rows_improved": 0.364,
+  "auxiliary_log_net": {
+    "rank0_mae": 0.15646683711454534,
+    "rank2_mae": 0.1557637379269967,
+    "rank0_rmse": 0.22547016869881753,
+    "rank2_rmse": 0.22576443103059846,
+    "rank0_correlation": 0.9736384690979254,
+    "rank2_correlation": 0.9735653923174757,
+    "mean_absolute_improvement": 0.0007030991875486559,
+    "caveat": "Quality of observed log net price prediction only; not evidence of intrinsic value recovery"
+  },
+  "segments": [
+    {
+      "segment": "all",
+      "n_fold_rows": 5000,
+      "mae_rank0": 3.189365656,
+      "mae_rank2": 3.178690676,
+      "gain": 0.010674980000000025,
+      "folds_positive": 3,
+      "folds": 5
+    },
+    {
+      "segment": "negotiable",
+      "n_fold_rows": 3794,
+      "mae_rank0": 3.564187738257776,
+      "mae_rank2": 3.550119496787032,
+      "gain": 0.01406824147074322,
+      "folds_positive": 3,
+      "folds": 5
+    },
+    {
+      "segment": "firm",
+      "n_fold_rows": 1206,
+      "mae_rank0": 2.0101990070729685,
+      "mae_rank2": 2.0101990070729685,
+      "gain": 0.0,
+      "folds_positive": 0,
+      "folds": 5
+    },
+    {
+      "segment": "negotiable_dealer",
+      "n_fold_rows": 1435,
+      "mae_rank0": 3.373891443804878,
+      "mae_rank2": 3.333764002062718,
+      "gain": 0.04012744174216032,
+      "folds_positive": 4,
+      "folds": 5
+    },
+    {
+      "segment": "negotiable_private",
+      "n_fold_rows": 2359,
+      "mae_rank0": 3.6799466150741837,
+      "mae_rank2": 3.681730406562102,
+      "gain": -0.0017837914879186517,
+      "folds_positive": 1,
+      "folds": 5
+    },
+    {
+      "segment": "km_missing",
+      "n_fold_rows": 816,
+      "mae_rank0": 5.756191524522058,
+      "mae_rank2": 5.768594046666666,
+      "gain": -0.012402522144608028,
+      "folds_positive": 2,
+      "folds": 5
+    },
+    {
+      "segment": "km_observed",
+      "n_fold_rows": 4184,
+      "mae_rank0": 2.6887609928441685,
+      "mae_rank2": 2.673585236491396,
+      "gain": 0.015175756352772466,
+      "folds_positive": 3,
+      "folds": 5
+    },
+    {
+      "segment": "cell_absent",
+      "n_fold_rows": 1162,
+      "mae_rank0": 3.6279327577194493,
+      "mae_rank2": 3.5713050241910493,
+      "gain": 0.05662773352839928,
+      "folds_positive": 4,
+      "folds": 5
+    },
+    {
+      "segment": "cell_rare_1_4",
+      "n_fold_rows": 3114,
+      "mae_rank0": 3.108484873815029,
+      "mae_rank2": 3.119880246412974,
+      "gain": -0.011395372597944755,
+      "folds_positive": 3,
+      "folds": 5
+    },
+    {
+      "segment": "cell_frequent_5plus",
+      "n_fold_rows": 724,
+      "mae_rank0": 2.833354308729281,
+      "mae_rank2": 2.80150530820442,
+      "gain": 0.03184900052486182,
+      "folds_positive": 3,
+      "folds": 5
+    }
+  ],
+  "seller_clusters": 3086,
+  "subgroup_seller_bootstrap": [
+    {
+      "segment": "negotiable_dealer",
+      "n": 1435,
+      "gain": 0.04012743644362314,
+      "seller_bootstrap_95pct_ci": [
+        -0.026488660073911707,
+        0.1033641453906901
+      ]
+    },
+    {
+      "segment": "negotiable_private",
+      "n": 2359,
+      "gain": -0.001783790212082302,
+      "seller_bootstrap_95pct_ci": [
+        -0.048964811052052123,
+        0.04609016894704826
+      ]
+    },
+    {
+      "segment": "km_missing",
+      "n": 816,
+      "gain": -0.01240252234425034,
+      "seller_bootstrap_95pct_ci": [
+        -0.09846764143253801,
+        0.08064230094005703
+      ]
+    },
+    {
+      "segment": "km_observed",
+      "n": 4184,
+      "gain": 0.015175757270364559,
+      "seller_bootstrap_95pct_ci": [
+        -0.01506219591915172,
+        0.04455660181681146
+      ]
+    },
+    {
+      "segment": "cell_absent",
+      "n": 1162,
+      "gain": 0.05662773294285306,
+      "seller_bootstrap_95pct_ci": [
+        -0.01540098425526522,
+        0.12353838366169277
+      ]
+    },
+    {
+      "segment": "cell_rare_1_4",
+      "n": 3114,
+      "gain": -0.01139537402952228,
+      "seller_bootstrap_95pct_ci": [
+        -0.04632645211492367,
+        0.02588851883635878
+      ]
+    },
+    {
+      "segment": "cell_frequent_5plus",
+      "n": 724,
+      "gain": 0.031849004467726726,
+      "seller_bootstrap_95pct_ci": [
+        -0.0486949056963539,
+        0.10503312113168765
+      ]
+    }
+  ],
+  "fallback_usage": [
+    {
+      "fold": 1,
+      "n": 1000,
+      "unknown_model_key": 26,
+      "unknown_year": 0,
+      "model_known_year_known_but_cell_absent": 191
+    },
+    {
+      "fold": 2,
+      "n": 1000,
+      "unknown_model_key": 21,
+      "unknown_year": 0,
+      "model_known_year_known_but_cell_absent": 220
+    },
+    {
+      "fold": 3,
+      "n": 1000,
+      "unknown_model_key": 26,
+      "unknown_year": 0,
+      "model_known_year_known_but_cell_absent": 220
+    },
+    {
+      "fold": 4,
+      "n": 1000,
+      "unknown_model_key": 27,
+      "unknown_year": 0,
+      "model_known_year_known_but_cell_absent": 195
+    },
+    {
+      "fold": 5,
+      "n": 1000,
+      "unknown_model_key": 30,
+      "unknown_year": 0,
+      "model_known_year_known_but_cell_absent": 206
+    }
+  ],
+  "reserved_splits_used": [],
+  "official_data_only": true,
+  "fifth_submission_untouched": true
+}

@@ -1,0 +1,19 @@
+{
+  "official_train_rows": 5000,
+  "target_mean": 5.233959999999999,
+  "target_median": 1.5,
+  "target_zero_share": 0.3574,
+  "missing_n_messages_train": 514,
+  "n_messages_column_in_test": true,
+  "missing_n_messages_test": 3000,
+  "raw_description_available": false,
+  "raw_images_available": false,
+  "local_archive_protocols_used": [
+    42,
+    2025
+  ],
+  "reserved_splits_read": [],
+  "training_runs": 0,
+  "external_data": false,
+  "pretrained_models": false
+}

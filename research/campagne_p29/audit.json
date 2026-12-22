@@ -1,0 +1,43 @@
+{
+  "p22_verified": {
+    "research/campagne_p22/fold_1.npz": "d11ceed1dbf6c624f2ee52c1f4330e42a5ba62d22c7b2e698da24b690adadb91",
+    "research/campagne_p22/fold_2.npz": "c29c1ee20e6f027bb036cf5f3e6cba6825771ae1a639548c7812507e31ac78fb",
+    "research/campagne_p22/fold_3.npz": "fc0e4e969eca517e2bf4f75f21b0a036400148d348c390c0f9cede5548caea8b",
+    "research/campagne_p22/fold_4.npz": "9197a943dbe76643efeb01abeef1435dd86f5e339084d5ddfb18d70682991d9b",
+    "research/campagne_p22/fold_5.npz": "36064c82281271a39eea6fd89f5d9c14ce0e1f150abf2352d9b7e5dd8b56e1fa"
+  },
+  "p28_manifest_sha256": "7d4c39ddd508c0e9105b81d0287a96f6e05dc31ae9b6d2b1ffd4f658b6653b0b",
+  "p28_files_verified": 20,
+  "p28_status": "suspendue, H1 non rejet\u00e9e",
+  "s9_files_verified": 12,
+  "numerical": {
+    "censored": {
+      "all_success": true,
+      "iterations": [
+        113,
+        117,
+        94,
+        158,
+        171
+      ],
+      "max_final_gradient": 0.00037403225516109825,
+      "max_gradient_check_error": 7.16930718350911e-11,
+      "shape_parameters_at_bound": 0
+    },
+    "truncated": {
+      "all_success": true,
+      "iterations": [
+        179,
+        133,
+        182,
+        183,
+        179
+      ],
+      "max_final_gradient": 0.00011959676818150422,
+      "max_gradient_check_error": 7.168304838600648e-11,
+      "shape_parameters_at_bound": 0
+    }
+  },
+  "max_ridge_identity_error": 4.971574806506007e-05,
+  "reserved_seeds_used": []
+}

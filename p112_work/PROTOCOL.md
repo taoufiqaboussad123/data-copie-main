@@ -1,0 +1,8 @@
+# P112 historical transfer pilot, frozen before new candidate score calculation
+The two historical P110 direct point blend scores were read first and both lost to P104T (pilot stop). Do not extend this blend. New narrow hypothesis: preserve strong P104T and transfer ONLY the change in one component's decision caused by a better PIT map, rather than importing a weaker absolute prediction.
+Reconstruct fresh P28 local PIT control using the actual P110 inner seller-disjoint predictions and P83 neighborhood scheme (same city, price negotiable, <=0.04 degrees, nearest 20, different seller, 5 global pseudocounts). Deterministic expected PIT rank CDF from uniform intervals; median by binary search. The wrong atom PIT convention from P83 is matched on the SAME fresh raw forecast. This is a fresh-model differential, not P83 numerical parity.
+Three fixed actions, only price-negotiable, 0.5 step (original T4 weight, approximate not exact derivative of P104), clip final prediction to [0,100]:
+1. atom_delta: half of fresh local corrected median minus fresh local wrong median.
+2. context_delta: half of fresh contextual median minus fresh local wrong median.
+3. context_minus_local: half of fresh contextual median minus fresh local corrected median (increment beyond atom correction).
+No action learned using validation labels, no weight sweep or segment selection. Report fresh control models, P104T comparison, paired seller-cluster bootstrap aggregating repeated rows in pilot union, and descriptive oracle diagnostic. Because pilots reused, promotion only means extending one branch at fixed recipe if gain >=.03 on combined pilot rows and positive both seeds with conditional lower CI > 0. No test candidate. 

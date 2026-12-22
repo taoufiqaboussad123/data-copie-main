@@ -1,0 +1,5 @@
+# P60 · protocole préalable
+
+Hypothèse à tester uniquement si les artefacts permettent une validation imbriquée. Comparer le remplacement d’une prédiction S11 par 0 ou 0,3 lorsque la distance à l’atome est au plus d et sa probabilité au moins t. Grille fixée à t = 0,50 / 0,65 / 0,80 et d = 0,10 / 0,20 / 0,30 point. Si les deux atomes sont admissibles, retenir la probabilité la plus élevée, puis le plus proche en cas d’égalité. Ne rien changer aux autres prédictions.
+
+Choisir la paire (t,d) sur la MAE de prédictions internes strictement hors pli, avec S11 et les probabilités reconstruits sans les cibles du pli externe. En cas d’égalité, préférer le seuil le plus élevé puis la distance la plus faible. Évaluer sur les mêmes plis externes aléatoires et groupés par vendeur. Comparer les pertes appariées avec bootstrap par vendeur et correction des comparaisons. Aucune sélection sur les plis externes. Budget maximal 5 minutes. Si les artefacts ne permettent pas ce protocole, documenter et arrêter. Aucun entraînement de remplacement n’est engagé.

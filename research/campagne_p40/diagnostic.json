@@ -1,0 +1,399 @@
+{
+  "train_n": 5000,
+  "test_n": 3000,
+  "train_present": 3332,
+  "train_unique": 2971,
+  "train_singletons": 2666,
+  "test_present": 1952,
+  "test_exact_seen": 421,
+  "oof_exact_seen": 577,
+  "oof_exact_seen_5plus": 0,
+  "s9_mae": 3.0999196723445186,
+  "groups": {
+    "absent": {
+      "n": 1668,
+      "mae": 3.2638835522455674,
+      "share_total_loss": 0.3512450863623897
+    },
+    "present_unseen": {
+      "n": 2755,
+      "mae": 3.074765004565666,
+      "share_total_loss": 0.5465288448053025
+    },
+    "present_seen_1_to_4": {
+      "n": 577,
+      "mae": 2.7460364107427697,
+      "share_total_loss": 0.10222606883230774
+    },
+    "present_seen_5plus": {
+      "n": 0,
+      "mae": null,
+      "share_total_loss": 0.0
+    }
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "coverage": {
+        "exact": {
+          "nonempty": 675,
+          "vocabulary": 2422,
+          "1": {
+            "any_count": 120,
+            "mean_fraction": 0.17777777777777778
+          },
+          "5": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          },
+          "10": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          }
+        },
+        "words_no_make_model": {
+          "nonempty": 675,
+          "vocabulary": 1363,
+          "1": {
+            "any_count": 675,
+            "mean_fraction": 0.969183442072331
+          },
+          "5": {
+            "any_count": 675,
+            "mean_fraction": 0.8888631163075607
+          },
+          "10": {
+            "any_count": 675,
+            "mean_fraction": 0.8378288090510313
+          }
+        },
+        "char3_no_make_model": {
+          "nonempty": 675,
+          "vocabulary": 3441,
+          "1": {
+            "any_count": 675,
+            "mean_fraction": 0.9885356387445925
+          },
+          "5": {
+            "any_count": 675,
+            "mean_fraction": 0.9419671169030486
+          },
+          "10": {
+            "any_count": 675,
+            "mean_fraction": 0.8910289510535321
+          }
+        }
+      },
+      "compact_chars": {
+        "vocabulary": 64,
+        "rows": 675,
+        "nonempty": 675,
+        "distinct_patterns": 591,
+        "mean_active": 9.02962962962963
+      }
+    },
+    {
+      "fold": 2,
+      "coverage": {
+        "exact": {
+          "nonempty": 669,
+          "vocabulary": 2417,
+          "1": {
+            "any_count": 103,
+            "mean_fraction": 0.15396113602391628
+          },
+          "5": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          },
+          "10": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          }
+        },
+        "words_no_make_model": {
+          "nonempty": 669,
+          "vocabulary": 1361,
+          "1": {
+            "any_count": 669,
+            "mean_fraction": 0.9711463963706117
+          },
+          "5": {
+            "any_count": 669,
+            "mean_fraction": 0.8987843621251693
+          },
+          "10": {
+            "any_count": 669,
+            "mean_fraction": 0.8390709398556933
+          }
+        },
+        "char3_no_make_model": {
+          "nonempty": 669,
+          "vocabulary": 3468,
+          "1": {
+            "any_count": 669,
+            "mean_fraction": 0.9904391229709153
+          },
+          "5": {
+            "any_count": 669,
+            "mean_fraction": 0.9468244089515244
+          },
+          "10": {
+            "any_count": 669,
+            "mean_fraction": 0.8925904584004418
+          }
+        }
+      },
+      "compact_chars": {
+        "vocabulary": 64,
+        "rows": 669,
+        "nonempty": 669,
+        "distinct_patterns": 578,
+        "mean_active": 9.378176382660687
+      }
+    },
+    {
+      "fold": 3,
+      "coverage": {
+        "exact": {
+          "nonempty": 665,
+          "vocabulary": 2445,
+          "1": {
+            "any_count": 128,
+            "mean_fraction": 0.1924812030075188
+          },
+          "5": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          },
+          "10": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          }
+        },
+        "words_no_make_model": {
+          "nonempty": 665,
+          "vocabulary": 1391,
+          "1": {
+            "any_count": 665,
+            "mean_fraction": 0.9757521342483748
+          },
+          "5": {
+            "any_count": 665,
+            "mean_fraction": 0.8964781918165377
+          },
+          "10": {
+            "any_count": 665,
+            "mean_fraction": 0.8385548119382706
+          }
+        },
+        "char3_no_make_model": {
+          "nonempty": 665,
+          "vocabulary": 3481,
+          "1": {
+            "any_count": 665,
+            "mean_fraction": 0.9905048400097425
+          },
+          "5": {
+            "any_count": 665,
+            "mean_fraction": 0.9441808889982621
+          },
+          "10": {
+            "any_count": 665,
+            "mean_fraction": 0.8922369023254336
+          }
+        }
+      },
+      "compact_chars": {
+        "vocabulary": 64,
+        "rows": 665,
+        "nonempty": 665,
+        "distinct_patterns": 561,
+        "mean_active": 9.180451127819548
+      }
+    },
+    {
+      "fold": 4,
+      "coverage": {
+        "exact": {
+          "nonempty": 675,
+          "vocabulary": 2418,
+          "1": {
+            "any_count": 117,
+            "mean_fraction": 0.17333333333333334
+          },
+          "5": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          },
+          "10": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          }
+        },
+        "words_no_make_model": {
+          "nonempty": 675,
+          "vocabulary": 1360,
+          "1": {
+            "any_count": 675,
+            "mean_fraction": 0.9712334126778571
+          },
+          "5": {
+            "any_count": 675,
+            "mean_fraction": 0.8880378222600444
+          },
+          "10": {
+            "any_count": 675,
+            "mean_fraction": 0.8345776569109903
+          }
+        },
+        "char3_no_make_model": {
+          "nonempty": 675,
+          "vocabulary": 3472,
+          "1": {
+            "any_count": 675,
+            "mean_fraction": 0.9911183249741471
+          },
+          "5": {
+            "any_count": 675,
+            "mean_fraction": 0.9434641562311905
+          },
+          "10": {
+            "any_count": 675,
+            "mean_fraction": 0.8851094541486273
+          }
+        }
+      },
+      "compact_chars": {
+        "vocabulary": 64,
+        "rows": 675,
+        "nonempty": 675,
+        "distinct_patterns": 586,
+        "mean_active": 9.21037037037037
+      }
+    },
+    {
+      "fold": 5,
+      "coverage": {
+        "exact": {
+          "nonempty": 648,
+          "vocabulary": 2443,
+          "1": {
+            "any_count": 109,
+            "mean_fraction": 0.16820987654320987
+          },
+          "5": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          },
+          "10": {
+            "any_count": 0,
+            "mean_fraction": 0.0
+          }
+        },
+        "words_no_make_model": {
+          "nonempty": 648,
+          "vocabulary": 1369,
+          "1": {
+            "any_count": 647,
+            "mean_fraction": 0.969046210134173
+          },
+          "5": {
+            "any_count": 647,
+            "mean_fraction": 0.8939656194285824
+          },
+          "10": {
+            "any_count": 647,
+            "mean_fraction": 0.844803700243515
+          }
+        },
+        "char3_no_make_model": {
+          "nonempty": 648,
+          "vocabulary": 3437,
+          "1": {
+            "any_count": 648,
+            "mean_fraction": 0.98848260255679
+          },
+          "5": {
+            "any_count": 648,
+            "mean_fraction": 0.9475202661457729
+          },
+          "10": {
+            "any_count": 648,
+            "mean_fraction": 0.8970633807968199
+          }
+        }
+      },
+      "compact_chars": {
+        "vocabulary": 64,
+        "rows": 648,
+        "nonempty": 647,
+        "distinct_patterns": 560,
+        "mean_active": 9.535493827160494
+      }
+    }
+  ],
+  "test_coverage": {
+    "exact": {
+      "nonempty": 1952,
+      "vocabulary": 2971,
+      "1": {
+        "any_count": 421,
+        "mean_fraction": 0.21567622950819673
+      },
+      "5": {
+        "any_count": 4,
+        "mean_fraction": 0.0020491803278688526
+      },
+      "10": {
+        "any_count": 0,
+        "mean_fraction": 0.0
+      }
+    },
+    "words_no_make_model": {
+      "nonempty": 1952,
+      "vocabulary": 1486,
+      "1": {
+        "any_count": 1952,
+        "mean_fraction": 0.9727560363702782
+      },
+      "5": {
+        "any_count": 1951,
+        "mean_fraction": 0.9050537818852368
+      },
+      "10": {
+        "any_count": 1951,
+        "mean_fraction": 0.8505437896575191
+      }
+    },
+    "char3_no_make_model": {
+      "nonempty": 1952,
+      "vocabulary": 3626,
+      "1": {
+        "any_count": 1952,
+        "mean_fraction": 0.990568268660522
+      },
+      "5": {
+        "any_count": 1952,
+        "mean_fraction": 0.9552068637849327
+      },
+      "10": {
+        "any_count": 1952,
+        "mean_fraction": 0.9081553809768941
+      }
+    }
+  },
+  "test_compact_chars": {
+    "vocabulary": 64,
+    "rows": 1952,
+    "nonempty": 1951,
+    "distinct_patterns": 1482,
+    "mean_active": 9.16905737704918
+  },
+  "sha256": {
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "data/test.csv": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "research/campagne_p31/oof_aligned.npz": "8e6eceb972d6f15ab01858295da125e616ccbc62cf80b7cda1b88e2dc125b724"
+  },
+  "seconds": 0.48495280000497587
+}

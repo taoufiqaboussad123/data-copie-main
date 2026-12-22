@@ -1,0 +1,17 @@
+{
+  "pit_3": {
+    "converged": true,
+    "nit": 346,
+    "objective": 0.4137598481352888
+  },
+  "pit_4": {
+    "converged": false,
+    "nit": 650,
+    "objective": 0.409088532484308
+  },
+  "pit_dealer": {
+    "converged": false,
+    "nit": 650,
+    "objective": 0.4361174819764678
+  }
+}

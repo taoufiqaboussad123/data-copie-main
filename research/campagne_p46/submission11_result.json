@@ -1,0 +1,14 @@
+{
+  "submission_ref": 59984238,
+  "submission": "submissions/submission11_adaptive_geo.csv",
+  "status": "COMPLETE",
+  "public_mae": 2.90427,
+  "previous_reference": "S9",
+  "previous_public_mae": 3.01505,
+  "gain_vs_s9": 0.11078,
+  "public_rank": 9,
+  "rank_status": "Reported by user after submission",
+  "quota_before_upload": 4,
+  "submission_count_this_operation": 1,
+  "manifest": "research/campagne_p46/submission11_manifest.json"
+}

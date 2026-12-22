@@ -1,0 +1,155 @@
+{
+  "historical": {
+    "baseline_I": 2.6351870455002375,
+    "baseline_T": 2.6280239487643517,
+    "n_candidates": 38,
+    "configurations": 1710,
+    "selected": [],
+    "best_I": {
+      "base": "I",
+      "expert": "I_control_relative",
+      "segment": "dealer_known",
+      "weight": 0.3,
+      "n_unique": 1211,
+      "mae": 2.6342764848364393,
+      "gain": 0.0009105606637984305,
+      "wins": 5,
+      "seed1": 0.00026936928499668287,
+      "seed2": 0.0015517520426001786,
+      "bootstrap": [
+        -0.0009290754966671163,
+        0.0029577250511498834
+      ]
+    },
+    "best_T": {
+      "base": "T",
+      "expert": "T_ae_cdf",
+      "segment": "dealer_miss",
+      "weight": 0.3,
+      "n_unique": 224,
+      "mae": 2.627239818227329,
+      "gain": 0.0007841305370231125,
+      "wins": 7,
+      "seed1": 0.0010475966311875888,
+      "seed2": 0.0005206644428586358,
+      "bootstrap": [
+        -0.0018619932192348138,
+        0.0036034275077710077
+      ]
+    }
+  },
+  "grouped": [
+    {
+      "model": "pool_control",
+      "mae": 3.1396206571140093,
+      "gain_vs_pool_control": 0.0,
+      "wins": 0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "model": "pool_AE_I",
+      "mae": 3.140789427895326,
+      "gain_vs_pool_control": -0.0011687707813168686,
+      "wins": 2,
+      "lo": -0.020791378948747,
+      "hi": 0.018614517484834024
+    },
+    {
+      "model": "pool_AE_T",
+      "mae": 3.145087611986143,
+      "gain_vs_pool_control": -0.00546695487213346,
+      "wins": 2,
+      "lo": -0.025066918271969333,
+      "hi": 0.015623344252101878
+    },
+    {
+      "model": "censored_AE_I",
+      "mae": 3.191164164337808,
+      "gain_vs_pool_control": -0.051543507223798656,
+      "wins": 1,
+      "lo": -0.09419482164752033,
+      "hi": -0.0074839858070325565
+    },
+    {
+      "model": "censored_control",
+      "mae": 3.2055225758377706,
+      "gain_vs_pool_control": -0.06590191872376165,
+      "wins": 0,
+      "lo": -0.10442518731710734,
+      "hi": -0.027105825978924622
+    },
+    {
+      "model": "hurdle_control",
+      "mae": 3.270658306804973,
+      "gain_vs_pool_control": -0.13103764969096368,
+      "wins": 0,
+      "lo": -0.1752370360287036,
+      "hi": -0.0909356909178008
+    },
+    {
+      "model": "hurdle_AE_I",
+      "mae": 3.289161217224255,
+      "gain_vs_pool_control": -0.14954056011024588,
+      "wins": 0,
+      "lo": -0.19886299656842746,
+      "hi": -0.10481088065323721
+    },
+    {
+      "model": "hurdle_AE_inventory_T",
+      "mae": 3.331003079182378,
+      "gain_vs_pool_control": -0.19138242206836867,
+      "wins": 0,
+      "lo": -0.238761323101009,
+      "hi": -0.14705610661747825
+    }
+  ],
+  "non_nested_diagnostic": [
+    {
+      "diagnostic": "hgb_abs",
+      "weight": 0.2,
+      "apparent_mae": 2.6277134492932777,
+      "apparent_gain": 0.0003104994710741592,
+      "wins": 6,
+      "seed1": 2.01151875015851e-06,
+      "seed2": 0.00061898742339816
+    },
+    {
+      "diagnostic": "mix_0.02",
+      "weight": 0.2,
+      "apparent_mae": 2.6284325398684016,
+      "apparent_gain": -0.00040859110404990615,
+      "wins": 3,
+      "seed1": -0.0006046024122124957,
+      "seed2": -0.00021257979588731649
+    },
+    {
+      "diagnostic": "mix_0.08",
+      "weight": 0.2,
+      "apparent_mae": 2.6284521756439125,
+      "apparent_gain": -0.0004282268795604858,
+      "wins": 3,
+      "seed1": -0.0006327983931358971,
+      "seed2": -0.0002236553659850746
+    },
+    {
+      "diagnostic": "hgb_abs",
+      "weight": 0.5,
+      "apparent_mae": 2.6288161681645885,
+      "apparent_gain": -0.0007922194002365625,
+      "wins": 5,
+      "seed1": -0.00143051899572507,
+      "seed2": -0.00015391980474805487
+    },
+    {
+      "diagnostic": "hgb_relative",
+      "weight": 0.2,
+      "apparent_mae": 2.6290665067797816,
+      "apparent_gain": -0.001042558015429816,
+      "wins": 4,
+      "seed1": -0.0012902409433220062,
+      "seed2": -0.0007948750875376254
+    }
+  ],
+  "decision": "retain P104; no P106 submission or candidate"
+}

@@ -1,0 +1,22 @@
+{
+  "quant_raw": {
+    "converged": false,
+    "nit": 900,
+    "objective": 0.25089944237709016
+  },
+  "quant_zone": {
+    "converged": false,
+    "nit": 900,
+    "objective": 0.24859346948810962
+  },
+  "quant_hard": {
+    "converged": false,
+    "nit": 900,
+    "objective": 0.28457975289191384
+  },
+  "quant_asinh": {
+    "converged": false,
+    "nit": 900,
+    "objective": 0.145013953541856
+  }
+}

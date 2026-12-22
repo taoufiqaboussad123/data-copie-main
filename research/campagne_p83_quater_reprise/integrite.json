@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "original_hashes": {
+    "research/campagne_p83_quater/fold_84471613_1.npz": "18aa48dbf97a89271193d45a64406bfce52bad7eca135e41920e97758d9068b7",
+    "research/campagne_p83_quater/fold_84471613_2.npz": "84eaa3868059c0e38a6c57840ef7930444b629f32bf9e7b34be6f502881b7e2e",
+    "research/campagne_p83_quater/fold_84471614_1.npz": "ebe6a393db47915eaa030c217ae99f7cca611181b367a29c65b338f9282b77b6",
+    "research/campagne_p83_quater/fold_84471614_2.npz": "c0a6c10e7e51469bf9281bf44f362f69c2451ec567bea560640a0005663ca61e",
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research/campagne_p83_quater/run.py": "4f3c3437f4545b42944cfb21d71d12ff80b1eac891a222efa9a446dadef38156",
+    "research/campagne_p83_quater/MANIFESTE.md": "bb5cdaa2722b1eaa91a1a54385b3b2fe55a74abc67165b4c6f0870d4d342019a",
+    "research/campagne_p83_bis/pilote.py": "7f578f66dfb3117844d50162d3c9710e4b901999fe0e2dd02b56e5a206cbce74",
+    "research/campagne_p83_ter/run.py": "eb1e98a6636e6a1832b747236f684aa3f3a752ccf236d6bd3488c7cb0fa45598",
+    "research/campagne_p83_quater_reprise/resume.py": "869fc8b3cee3d696a9d0b800a66a26b111ea56f319b3b5aeef3bc221cf07d866"
+  },
+  "note": "Empreintes établies à la reprise. Contrôles structurels et numériques réussis."
+}

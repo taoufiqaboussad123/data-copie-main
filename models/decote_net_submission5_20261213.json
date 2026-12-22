@@ -1,0 +1,100 @@
+{
+  "candidate": "decote_net",
+  "source": "P3 confirmation archive; exact selected branch",
+  "kaggle_score_before_submission": 3.31446,
+  "local_exploratory_mae": 3.18923,
+  "local_confirmed_mae": 3.20607,
+  "new_full_train_cv_score_claimed": null,
+  "final_seed": 20261213,
+  "final_fold_seed_convention": 1,
+  "grouped": false,
+  "outer_expected_price_folds": 5,
+  "residual_folds": 3,
+  "target_predictors_excluded": [
+    "id",
+    "discount",
+    "n_messages"
+  ],
+  "hgb_params": {
+    "loss": "quantile",
+    "quantile": 0.5,
+    "max_iter": 300,
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.08,
+    "l2_regularization": 3,
+    "min_samples_leaf": 25,
+    "early_stopping": false,
+    "random_state": 20261214
+  },
+  "residual_params": {
+    "loss": "quantile",
+    "quantile": 0.5,
+    "max_iter": 120,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 45,
+    "learning_rate": 0.04,
+    "l2_regularization": 8,
+    "early_stopping": false,
+    "random_state": 20261214
+  },
+  "net_price_ridge_params": {
+    "alpha": 1.5,
+    "solver": "lsqr",
+    "tol": 1e-06,
+    "target": "log(price_mad * (1 - discount/100))",
+    "sample_weight": null
+  },
+  "net_price_model": {
+    "type": "fold-wise Ridge via DictVectorizer",
+    "folds": 5,
+    "average": "arithmetic mean of fold log-price estimates"
+  },
+  "market_price_model": {
+    "type": "LGBMRegressor",
+    "objective": "regression_l1",
+    "n_estimators": 350,
+    "num_leaves": 20,
+    "learning_rate": 0.03,
+    "min_child_samples": 35,
+    "reg_lambda": 5,
+    "n_jobs": 4
+  },
+  "data": {
+    "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "test_sha256": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "train_rows": 5000,
+    "test_rows": 3000
+  },
+  "parity_report": "research/submission5/parity_731_fold1.json",
+  "parity_max_abs_diff": 0.0,
+  "submission": "submissions/submission5_decote_net_20261213.csv",
+  "submission_sha256": "eb1240c1773aa6be554380bf872b6bad19db96cfab9d8fba3d8577303c2bbd92",
+  "model_bundle": "models/decote_net_submission5_20261213.joblib",
+  "model_bundle_sha256": "17f382e3e94cf3e7ccdb833074d71cea2077a5392b2da8821b951e827444a4b8",
+  "preparation_seconds": 36.51,
+  "external_data_or_pretrained_models": false,
+  "kaggle_upload_performed": false,
+  "source_sha256": {
+    "research/campagne_01/validation.py": "f9ef1155ea51ccf74aa63f44eabc26232a5482e14d45628f9e247f7c9f187ab4",
+    "research/campagne_01/decote.py": "c6d3fa8fbbad105dddd909bdd7600363c842d047cf41aaf0d8f6cdfd6f5f4ed2",
+    "research/campagne_01/distribution.py": "de61b8efa2860c9cc23a1645e0105650dac02f409a1316314c0675b5628bdcf1",
+    "research/campagne_01/temoin.py": "9a253c7ad62114a57f28624d0babe4b9f423faead3de888a893372efc028071b",
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "kit/data.py": "e8e292450d133ac84c277d82043807b828ad276b076118c5fed0d1a586a24f65",
+    "kit/research_advanced_candidates.py": "0ff22499b93e13c497148add2dc3c7219eb14246263921693d028066e6459c57",
+    "kit/research_features.py": "9e270aa7f3497aa40745a1d45326831fc0c658fc97b3752d3daf85893f1cd6e3",
+    "kit/research_four_hypotheses.py": "3c8a00b13a17cf536d86c2f1b0f874056dfc511e6a39e60c0cbb3501ff156355",
+    "kit/research_missingness_local_20261213.py": "a19a6197b2b270c788cd80ac7560c3c46ef355b2519d0c70b0abcf1d0193a488"
+  },
+  "versions": [
+    "3.12.13",
+    "1.9.1",
+    "4.7.0",
+    "3.1.1",
+    "2.5.4"
+  ],
+  "finalizer_script": "research/submission5/prepare_decote_net_submission5.py",
+  "finalizer_script_sha256": "c9b7f83c7f5a271b7680a2f37f3d61486876c285b35379a606873387c68032a8",
+  "fit_plan_sha256": "674613c66663f01c2399fff58d3e5c0de123a405019920f8bac99aceee52d13c",
+  "parity_report_sha256": "fa2dd475e4645961a161e3e6830522817ce56cc12c96a21253cbe046c7bac804"
+}

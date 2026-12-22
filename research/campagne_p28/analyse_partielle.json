@@ -1,0 +1,343 @@
+{
+  "completed_folds": 1,
+  "rows": 1000,
+  "target_profile": {
+    "total": 5000,
+    "zero": 1787,
+    "exact_03": 542,
+    "strictly_between_0_and_03": 0,
+    "other_below_03": 0,
+    "seller_types": {
+      "private": 2957,
+      "dealer": 2043
+    }
+  },
+  "full_five_fold_validation": false,
+  "fold_ids": [
+    1
+  ],
+  "overall": [
+    {
+      "segment": "all",
+      "model": "s9",
+      "n": 1000,
+      "mae": 3.2871792524702124,
+      "gain_vs_s9": 0.0,
+      "signed_error": 1.0225644418558144,
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "segment": "all",
+      "model": "prob_cal",
+      "n": 1000,
+      "mae": 3.285824199286142,
+      "gain_vs_s9": 0.00135505318406968,
+      "signed_error": 1.0567139077759766,
+      "wins": 277,
+      "losses": 306
+    },
+    {
+      "segment": "all",
+      "model": "quant_cal",
+      "n": 1000,
+      "mae": 3.2887267637588327,
+      "gain_vs_s9": -0.0015475112886202554,
+      "signed_error": 1.0828005013372306,
+      "wins": 274,
+      "losses": 307
+    },
+    {
+      "segment": "all",
+      "model": "both_cal",
+      "n": 1000,
+      "mae": 3.2885570651552096,
+      "gain_vs_s9": -0.0013778126849975782,
+      "signed_error": 1.119203848238142,
+      "wins": 273,
+      "losses": 310
+    },
+    {
+      "segment": "all",
+      "model": "limited",
+      "n": 1000,
+      "mae": 3.28016122494979,
+      "gain_vs_s9": 0.00701802752042253,
+      "signed_error": 0.9333501193450439,
+      "wins": 385,
+      "losses": 355
+    },
+    {
+      "segment": "all",
+      "model": "integrated",
+      "n": 1000,
+      "mae": 3.2773529271084825,
+      "gain_vs_s9": 0.009826325361729811,
+      "signed_error": 0.9329565234321935,
+      "wins": 392,
+      "losses": 348
+    },
+    {
+      "segment": "all",
+      "model": "cal_limited",
+      "n": 1000,
+      "mae": 3.277876183354884,
+      "gain_vs_s9": 0.009303069115327979,
+      "signed_error": 0.9807297617932671,
+      "wins": 385,
+      "losses": 355
+    },
+    {
+      "segment": "all",
+      "model": "combined",
+      "n": 1000,
+      "mae": 3.2742650318036666,
+      "gain_vs_s9": 0.012914220666545628,
+      "signed_error": 0.9641596987503208,
+      "wins": 396,
+      "losses": 344
+    },
+    {
+      "segment": "all",
+      "model": "blend",
+      "n": 1000,
+      "mae": 3.2797390075516644,
+      "gain_vs_s9": 0.007440244918547965,
+      "signed_error": 0.9933620703030677,
+      "wins": 401,
+      "losses": 339
+    }
+  ],
+  "calibration": [
+    {
+      "version": "raw",
+      "event": "zero",
+      "n": 1000,
+      "brier": 0.11026746849355544,
+      "predicted": 0.34745265759286165,
+      "observed": 0.349,
+      "near_half_n": 87,
+      "near_half_predicted": 0.5049580522354237,
+      "near_half_observed": 0.5747126436781609
+    },
+    {
+      "version": "raw",
+      "event": "minimal_given_positive",
+      "n": 651,
+      "brier": 0.09207196622410126,
+      "predicted": 0.14144850599851438,
+      "observed": 0.15360983102918588,
+      "near_half_n": 35,
+      "near_half_predicted": 0.49484453179422344,
+      "near_half_observed": 0.6571428571428571
+    },
+    {
+      "version": "raw",
+      "event": "low",
+      "n": 1000,
+      "brier": 0.13689786703089574,
+      "predicted": 0.4453559181929431,
+      "observed": 0.449,
+      "near_half_n": 124,
+      "near_half_predicted": 0.49658760466676627,
+      "near_half_observed": 0.532258064516129
+    },
+    {
+      "version": "raw",
+      "event": "tail_quantile",
+      "level": 0.05,
+      "n": 551,
+      "coverage": 0.09618874773139746
+    },
+    {
+      "version": "raw",
+      "event": "tail_quantile",
+      "level": 0.1,
+      "n": 551,
+      "coverage": 0.13793103448275862
+    },
+    {
+      "version": "raw",
+      "event": "tail_quantile",
+      "level": 0.2,
+      "n": 551,
+      "coverage": 0.2250453720508167
+    },
+    {
+      "version": "raw",
+      "event": "tail_quantile",
+      "level": 0.35,
+      "n": 551,
+      "coverage": 0.35571687840290384
+    },
+    {
+      "version": "raw",
+      "event": "tail_quantile",
+      "level": 0.5,
+      "n": 551,
+      "coverage": 0.4882032667876588
+    },
+    {
+      "version": "raw",
+      "event": "tail_quantile",
+      "level": 0.65,
+      "n": 551,
+      "coverage": 0.6279491833030852
+    },
+    {
+      "version": "raw",
+      "event": "tail_quantile",
+      "level": 0.8,
+      "n": 551,
+      "coverage": 0.7676950998185118
+    },
+    {
+      "version": "raw",
+      "event": "tail_quantile",
+      "level": 0.9,
+      "n": 551,
+      "coverage": 0.8602540834845736
+    },
+    {
+      "version": "raw",
+      "event": "tail_quantile",
+      "level": 0.95,
+      "n": 551,
+      "coverage": 0.9001814882032668
+    },
+    {
+      "version": "cal",
+      "event": "zero",
+      "n": 1000,
+      "brier": 0.11014078553206233,
+      "predicted": 0.35391073414884205,
+      "observed": 0.349,
+      "near_half_n": 92,
+      "near_half_predicted": 0.5015961477567771,
+      "near_half_observed": 0.5543478260869565
+    },
+    {
+      "version": "cal",
+      "event": "minimal_given_positive",
+      "n": 651,
+      "brier": 0.09163606033231084,
+      "predicted": 0.1560921422415574,
+      "observed": 0.15360983102918588,
+      "near_half_n": 37,
+      "near_half_predicted": 0.48263193992341563,
+      "near_half_observed": 0.5945945945945946
+    },
+    {
+      "version": "cal",
+      "event": "low",
+      "n": 1000,
+      "brier": 0.1367046684914985,
+      "predicted": 0.4603673598309138,
+      "observed": 0.449,
+      "near_half_n": 137,
+      "near_half_predicted": 0.49474149544281165,
+      "near_half_observed": 0.44525547445255476
+    },
+    {
+      "version": "cal",
+      "event": "tail_quantile",
+      "level": 0.05,
+      "n": 551,
+      "coverage": 0.034482758620689655
+    },
+    {
+      "version": "cal",
+      "event": "tail_quantile",
+      "level": 0.1,
+      "n": 551,
+      "coverage": 0.06533575317604355
+    },
+    {
+      "version": "cal",
+      "event": "tail_quantile",
+      "level": 0.2,
+      "n": 551,
+      "coverage": 0.18330308529945555
+    },
+    {
+      "version": "cal",
+      "event": "tail_quantile",
+      "level": 0.35,
+      "n": 551,
+      "coverage": 0.32667876588021777
+    },
+    {
+      "version": "cal",
+      "event": "tail_quantile",
+      "level": 0.5,
+      "n": 551,
+      "coverage": 0.46823956442831216
+    },
+    {
+      "version": "cal",
+      "event": "tail_quantile",
+      "level": 0.65,
+      "n": 551,
+      "coverage": 0.6333938294010889
+    },
+    {
+      "version": "cal",
+      "event": "tail_quantile",
+      "level": 0.8,
+      "n": 551,
+      "coverage": 0.8185117967332124
+    },
+    {
+      "version": "cal",
+      "event": "tail_quantile",
+      "level": 0.9,
+      "n": 551,
+      "coverage": 0.896551724137931
+    },
+    {
+      "version": "cal",
+      "event": "tail_quantile",
+      "level": 0.95,
+      "n": 551,
+      "coverage": 0.941923774954628
+    }
+  ],
+  "complementarity": {
+    "prob_cal": {
+      "residual_correlation": 0.9999368692282126,
+      "opposite_signs": 3
+    },
+    "quant_cal": {
+      "residual_correlation": 0.9999314400296618,
+      "opposite_signs": 7
+    },
+    "both_cal": {
+      "residual_correlation": 0.9997795837524384,
+      "opposite_signs": 11
+    },
+    "limited": {
+      "residual_correlation": 0.9996977183494146,
+      "opposite_signs": 12
+    },
+    "integrated": {
+      "residual_correlation": 0.9996331256985007,
+      "opposite_signs": 13
+    },
+    "cal_limited": {
+      "residual_correlation": 0.9993888237083376,
+      "opposite_signs": 13
+    },
+    "combined": {
+      "residual_correlation": 0.9992913528942531,
+      "opposite_signs": 17
+    },
+    "blend": {
+      "residual_correlation": 0.9998225181930738,
+      "opposite_signs": 7
+    }
+  },
+  "inference": "Un seul bloc disponible : aucun intervalle bootstrap par plis ni s\u00e9lection valide.",
+  "fold_sha256": {
+    "fold_1.npz": "1cb8be63207ad528f508c401e8df34d3e677064fd8df10dc77f508357a67b8b4"
+  }
+}

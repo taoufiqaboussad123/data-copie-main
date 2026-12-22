@@ -1,0 +1,17 @@
+{
+  "seconds": 719.5375836999738,
+  "status": {
+    "random_2": "saved",
+    "random_1": "saved",
+    "random_4": "saved",
+    "random_3": "saved",
+    "random_5": "saved",
+    "group_3": "saved",
+    "group_1": "saved",
+    "group_2": "saved",
+    "group_4": "saved",
+    "group_5": "saved"
+  },
+  "worker_budget": 1080,
+  "parallel_workers": 3
+}

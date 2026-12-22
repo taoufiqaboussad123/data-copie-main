@@ -1,0 +1,20 @@
+{
+  "INDUCTIVE": {
+    "rows": 3000,
+    "segment_count": 223,
+    "changed": 20,
+    "mean_abs_change": 0.0027930365952040267,
+    "min": 0.0,
+    "max": 31.440398270582016,
+    "sha256": "741faf0c0e02633bc4b7a905ba375c4dba50b5f1fbbb4aa79d5ed387ec6a0f6e"
+  },
+  "TRANSDUCTIVE": {
+    "rows": 3000,
+    "segment_count": 223,
+    "changed": 20,
+    "mean_abs_change": 0.0027930365952040267,
+    "min": 0.0,
+    "max": 31.440398270582016,
+    "sha256": "41c569aa90e9e05b333647ce70b939c1a249262f0fe8734787345d22b66a335f"
+  }
+}

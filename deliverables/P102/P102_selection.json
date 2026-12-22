@@ -1,0 +1,59 @@
+{
+  "reference": "P100",
+  "decision": "Exploratory only; P100 remains recommended.",
+  "rules": [
+    [
+      "dealer_flex",
+      "P101::joint_gauss",
+      0.3
+    ],
+    [
+      "old_km_known",
+      "P101::latent4",
+      0.2
+    ],
+    [
+      "private_flex_known",
+      "P102::fingerprint_lad_relative",
+      0.1
+    ]
+  ],
+  "oof_mae": 2.6560833208987558,
+  "oof_gain": 0.0072563410805221865,
+  "fold_wins": 8,
+  "seed_gains": [
+    0.009009328603399012,
+    0.005503353557645361
+  ],
+  "bootstrap_seller_conditional_95": [
+    -0.00300197,
+    0.01750519
+  ],
+  "test_candidate_not_submitted": "P102_EXPLORATORY_not_submitted.csv",
+  "plus": {
+    "additional_rules": [
+      [
+        "private_flex_known",
+        "P102::hierarchical_lad_0.004",
+        0.1
+      ],
+      [
+        "old_dealer_known",
+        "P102::raw_depth3_focus0_joint_180",
+        0.3
+      ]
+    ],
+    "oof_mae": 2.652949795074585,
+    "oof_gain": 0.010389866904693356,
+    "fold_wins": 9,
+    "seed_gains": [
+      0.010896376434489142,
+      0.009883357374897572
+    ],
+    "bootstrap_seller_conditional_95": [
+      -0.00242061,
+      0.02305162
+    ],
+    "decision": "Exploratory; not a confirmed improvement, P100 remains recommended."
+  }
+}

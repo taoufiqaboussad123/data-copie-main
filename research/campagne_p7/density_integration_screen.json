@@ -1,0 +1,22 @@
+{
+  "experiment": "market support features integrated in decote_net HGB and nested residual median model",
+  "seed": 537031,
+  "screen_folds": [
+    1,
+    2
+  ],
+  "reserved_seeds": [
+    8173,
+    9029
+  ],
+  "same_outer_partitions_and_frozen_comparator": true,
+  "nested_residual_features": true,
+  "support_target_free": true,
+  "n_messages_used": false,
+  "external_data": false,
+  "pretrained_models": false,
+  "submission_modified": false,
+  "outer_folds": 2,
+  "candidate_outer_fits": 2,
+  "confirmation_run": false
+}

@@ -1,0 +1,227 @@
+{
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "seed": 220319,
+  "threshold": 0.15,
+  "eligible_pairs": 2878,
+  "high_pairs": 722,
+  "low_pairs": 2156,
+  "matched": {
+    "high": 573,
+    "low": 1405,
+    "weight": 534,
+    "cities": 8,
+    "difference": -0.35028644740750586
+  },
+  "by_fold": {
+    "1": {
+      "high": 121,
+      "low": 239,
+      "weight": 107,
+      "cities": 6,
+      "difference": -1.1752333372032677
+    },
+    "2": {
+      "high": 132,
+      "low": 226,
+      "weight": 122,
+      "cities": 6,
+      "difference": -0.18419005537410904
+    },
+    "3": {
+      "high": 97,
+      "low": 371,
+      "weight": 89,
+      "cities": 5,
+      "difference": -0.08505989806500525
+    },
+    "4": {
+      "high": 76,
+      "low": 244,
+      "weight": 75,
+      "cities": 6,
+      "difference": 0.4065654495419226
+    },
+    "5": {
+      "high": 147,
+      "low": 325,
+      "weight": 141,
+      "cities": 6,
+      "difference": -0.43797082884451005
+    }
+  },
+  "by_city": {
+    "Agadir": {
+      "high": 2,
+      "low": 2,
+      "weight": 2,
+      "cities": 1,
+      "difference": 5.332785599440571
+    },
+    "Casablanca": {
+      "high": 368,
+      "low": 1043,
+      "weight": 359,
+      "cities": 1,
+      "difference": -0.5292764760685654
+    },
+    "Fès": {
+      "high": 0,
+      "low": 0,
+      "weight": 0,
+      "cities": 0,
+      "difference": null
+    },
+    "Kénitra": {
+      "high": 28,
+      "low": 28,
+      "weight": 20,
+      "cities": 1,
+      "difference": 0.7085569103622668
+    },
+    "Marrakech": {
+      "high": 17,
+      "low": 23,
+      "weight": 15,
+      "cities": 1,
+      "difference": 1.7610692059351687
+    },
+    "Meknès": {
+      "high": 0,
+      "low": 0,
+      "weight": 0,
+      "cities": 0,
+      "difference": null
+    },
+    "Oujda": {
+      "high": 8,
+      "low": 6,
+      "weight": 4,
+      "cities": 1,
+      "difference": -2.7228889021999882
+    },
+    "Rabat": {
+      "high": 97,
+      "low": 194,
+      "weight": 85,
+      "cities": 1,
+      "difference": -0.2710633756406011
+    },
+    "Tanger": {
+      "high": 47,
+      "low": 103,
+      "weight": 44,
+      "cities": 1,
+      "difference": -0.2828559533484896
+    },
+    "Tétouan": {
+      "high": 6,
+      "low": 6,
+      "weight": 5,
+      "cities": 1,
+      "difference": -0.3835702033125113
+    }
+  },
+  "leave_city_out": {
+    "Agadir": {
+      "high": 571,
+      "low": 1403,
+      "weight": 532,
+      "cities": 7,
+      "difference": -0.37165137991445363
+    },
+    "Casablanca": {
+      "high": 205,
+      "low": 362,
+      "weight": 175,
+      "cities": 7,
+      "difference": 0.0168988113886106
+    },
+    "Fès": {
+      "high": 573,
+      "low": 1405,
+      "weight": 534,
+      "cities": 8,
+      "difference": -0.35028644740750586
+    },
+    "Kénitra": {
+      "high": 545,
+      "low": 1377,
+      "weight": 514,
+      "cities": 7,
+      "difference": -0.39148657806002624
+    },
+    "Marrakech": {
+      "high": 556,
+      "low": 1382,
+      "weight": 519,
+      "cities": 7,
+      "difference": -0.41130828709949074
+    },
+    "Meknès": {
+      "high": 573,
+      "low": 1405,
+      "weight": 534,
+      "cities": 8,
+      "difference": -0.35028644740750586
+    },
+    "Oujda": {
+      "high": 565,
+      "low": 1399,
+      "weight": 530,
+      "cities": 7,
+      "difference": -0.33238001378643045
+    },
+    "Rabat": {
+      "high": 476,
+      "low": 1211,
+      "weight": 449,
+      "cities": 7,
+      "difference": -0.3652841335994588
+    },
+    "Tanger": {
+      "high": 526,
+      "low": 1302,
+      "weight": 490,
+      "cities": 7,
+      "difference": -0.3563414305474991
+    },
+    "Tétouan": {
+      "high": 567,
+      "low": 1399,
+      "weight": 529,
+      "cities": 7,
+      "difference": -0.349971856141863
+    }
+  },
+  "fold_counts": [
+    {
+      "fold": 1,
+      "eligible_cells": 254,
+      "near_pairs": 10685
+    },
+    {
+      "fold": 2,
+      "eligible_cells": 251,
+      "near_pairs": 10608
+    },
+    {
+      "fold": 3,
+      "eligible_cells": 247,
+      "near_pairs": 10825
+    },
+    {
+      "fold": 4,
+      "eligible_cells": 251,
+      "near_pairs": 10484
+    },
+    {
+      "fold": 5,
+      "eligible_cells": 248,
+      "near_pairs": 11547
+    }
+  ],
+  "positive_folds": 1,
+  "promising": false,
+  "seconds": 12.093478700029664,
+  "predictive_training_runs": 0
+}

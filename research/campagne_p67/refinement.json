@@ -1,0 +1,1157 @@
+{
+  "price_grid_controls": {
+    "base": {
+      "all": {
+        "contrast": 0.08473903966597053,
+        "matched_weight": 2395,
+        "strata": 16
+      },
+      "folds": [
+        {
+          "contrast": 0.47511261261261256,
+          "matched_weight": 444,
+          "strata": 12
+        },
+        {
+          "contrast": 0.3195095948827291,
+          "matched_weight": 469,
+          "strata": 14
+        },
+        {
+          "contrast": -0.7501128668171555,
+          "matched_weight": 443,
+          "strata": 12
+        },
+        {
+          "contrast": -0.22935982339955827,
+          "matched_weight": 453,
+          "strata": 12
+        },
+        {
+          "contrast": 0.5042483660130715,
+          "matched_weight": 459,
+          "strata": 13
+        }
+      ]
+    },
+    "prix": {
+      "all": {
+        "contrast": 0.14572630646589899,
+        "matched_weight": 2258,
+        "strata": 43
+      },
+      "folds": [
+        {
+          "contrast": 0.5456117021276596,
+          "matched_weight": 376,
+          "strata": 24
+        },
+        {
+          "contrast": 0.08406169665809773,
+          "matched_weight": 389,
+          "strata": 24
+        },
+        {
+          "contrast": -0.7080213903743314,
+          "matched_weight": 374,
+          "strata": 20
+        },
+        {
+          "contrast": -0.5575324675324675,
+          "matched_weight": 385,
+          "strata": 22
+        },
+        {
+          "contrast": 0.6262820512820512,
+          "matched_weight": 390,
+          "strata": 23
+        }
+      ]
+    },
+    "prix_ville": {
+      "all": {
+        "contrast": -0.007442748091603091,
+        "matched_weight": 1572,
+        "strata": 120
+      },
+      "folds": [
+        {
+          "contrast": 0.13522727272727258,
+          "matched_weight": 88,
+          "strata": 12
+        },
+        {
+          "contrast": -0.9822222222222224,
+          "matched_weight": 90,
+          "strata": 11
+        },
+        {
+          "contrast": -0.09158415841584165,
+          "matched_weight": 101,
+          "strata": 12
+        },
+        {
+          "contrast": -0.539351851851852,
+          "matched_weight": 108,
+          "strata": 15
+        },
+        {
+          "contrast": 0.8391752577319587,
+          "matched_weight": 97,
+          "strata": 13
+        }
+      ]
+    }
+  },
+  "price_grid_crosstabs": {
+    "seller_type": [
+      {
+        "False": 1019,
+        "True": 1024
+      },
+      {
+        "False": 1496,
+        "True": 1461
+      }
+    ],
+    "price_firm": [
+      {
+        "False": 1918,
+        "True": 1876
+      },
+      {
+        "False": 597,
+        "True": 609
+      }
+    ],
+    "city": [
+      {
+        "False": 172,
+        "True": 174
+      },
+      {
+        "False": 771,
+        "True": 712
+      },
+      {
+        "False": 173,
+        "True": 166
+      },
+      {
+        "False": 146,
+        "True": 152
+      },
+      {
+        "False": 258,
+        "True": 266
+      },
+      {
+        "False": 115,
+        "True": 118
+      },
+      {
+        "False": 131,
+        "True": 133
+      },
+      {
+        "False": 372,
+        "True": 376
+      },
+      {
+        "False": 246,
+        "True": 266
+      },
+      {
+        "False": 131,
+        "True": 122
+      }
+    ]
+  },
+  "engine_fiscal_support": {
+    "keys": 91,
+    "keys_at_least_20": 28,
+    "rows_at_least_20": 4664,
+    "keys_purity_80": 0,
+    "max_purity_at_least_20": 0.6683168316831684
+  },
+  "seller_consistency": {
+    "seller_type": {
+      "repeated_sellers": 129,
+      "inconsistent_sellers": 0,
+      "rows_in_inconsistent_sellers": 0
+    },
+    "city": {
+      "repeated_sellers": 129,
+      "inconsistent_sellers": 128,
+      "rows_in_inconsistent_sellers": 2040
+    },
+    "phone_verified": {
+      "repeated_sellers": 129,
+      "inconsistent_sellers": 115,
+      "rows_in_inconsistent_sellers": 1980
+    },
+    "seller_since_months": {
+      "repeated_sellers": 129,
+      "inconsistent_sellers": 129,
+      "rows_in_inconsistent_sellers": 2043
+    },
+    "seller_n_ads": {
+      "repeated_sellers": 129,
+      "inconsistent_sellers": 129,
+      "rows_in_inconsistent_sellers": 2043
+    }
+  },
+  "historical_documents_scanned": 122,
+  "historical_mentions": {
+    "prix_arrondi": [
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/RAPPORT.md",
+        "excerpt": "age et l'entretien. un etat inobserve ou une precision differente du prix pourraient suffire a expliquer les ecarts. les donnees ne d"
+      },
+      {
+        "path": "research/campagne_p51/BILAN.md",
+        "excerpt": "suffisamment fournie dans ce diagnostic. les prix ronds et les km arrondis ne montrent pas de contraste median stable sur cinq plis. l"
+      }
+    ],
+    "coherence_technique": [
+      {
+        "path": "research/campagne_01/RAPPORT.md",
+        "excerpt": "interieur de l’apprentissage des residus. la version stricte recalcule ces transformations pour chaque sous-pli."
+      },
+      {
+        "path": "research/campagne_p12/PLAN.md",
+        "excerpt": "gne des residus par decile de l’index. si la version conjointe ne depasse pas son temoin, l’hypothese du mauvais"
+      },
+      {
+        "path": "research/campagne_p14/BILAN.md",
+        "excerpt": "nal. la comparaison decisionnelle utilise la version corrigee qui isole explicitement 0 et 0,3 %, dans [`run_fin"
+      },
+      {
+        "path": "research/campagne_p18/BILAN.md",
+        "excerpt": " partagent exactement marque, modele, annee, cylindree normalisee, carburant et boite; elles sont negociables, de "
+      },
+      {
+        "path": "research/campagne_p18/PROTOCOLE.md",
+        "excerpt": "es et identiques pour marque, modele, annee, cylindree normalisee, carburant et boite, proviennent de vendeurs dif"
+      },
+      {
+        "path": "research/campagne_p19/BILAN.md",
+        "excerpt": "ergence. au niveau exact marque-modele-annee-cylindree-carburant-boite, seulement **5 a 10 strates** par train ext"
+      },
+      {
+        "path": "research/campagne_p19/PROTOCOLE.md",
+        "excerpt": "nnee; vehicule exact (marque, modele, annee, cylindree normalisee, carburant, boite); vehicule exact plus type de "
+      },
+      {
+        "path": "research/campagne_p22/PROTOCOLE.md",
+        "excerpt": "3. mediane de la distribution complete par inversion. si `p0>=0,5`, predire zero. sinon si `p0+(1-p0)pm>=0,5`, i"
+      },
+      {
+        "path": "research/campagne_p23/BILAN.md",
+        "excerpt": "us deux ans d’ecart et 25 % de difference de cylindree. le kilometrage est controle a un facteur deux quand il est"
+      },
+      {
+        "path": "research/campagne_p25/BILAN.md",
+        "excerpt": "aire complet des parametres installes et des versions figure dans [audit.json](audit.json). les trois branches p"
+      },
+      {
+        "path": "research/campagne_p25/PROTOCOLE.md",
+        "excerpt": " finales externes portent sur s8 complet, sa version a capacite selectionnee et leur melange fixe. les parametre"
+      },
+      {
+        "path": "research/campagne_p27_audit_astra/PLAN.md",
+        "excerpt": "e comme une convention explicite. borner l'inversion finale a [0,100].\n\nutiliser pour η des fonctions additives "
+      },
+      {
+        "path": "research/campagne_p27_audit_astra/RAPPORT.md",
+        "excerpt": "ferentes.\n\nle signal le plus utile est une inversion du sens des erreurs selon la probabilite de remise faible e"
+      },
+      {
+        "path": "research/campagne_p28/BILAN.md",
+        "excerpt": " a ete trouvee apres sauvegarde. la premiere version recalibrait aussi les prix fermes, contrairement a la regle"
+      },
+      {
+        "path": "research/campagne_p28/PROTOCOLE.md",
+        "excerpt": "_executed.py`. apres examen des segments, la version `run.py` restaure la prediction s9 sur les prix fermes pour"
+      },
+      {
+        "path": "research/campagne_p30/PROTOCOLE.md",
+        "excerpt": "le ≥ 5 vaut +0,201 sur 1 420 lignes. cette inversion descriptive souligne la composition des populations. elle n"
+      },
+      {
+        "path": "research/campagne_p33/BILAN.md",
+        "excerpt": " de nouveaute\n\np4 a deja teste des termes de version et interactions marque–terme, avec un gain de −0,02979 sur "
+      },
+      {
+        "path": "research/campagne_p34/PROTOCOLE.md",
+        "excerpt": "a partir des marqueurs deja observes en p33. cylindree decimale, portes, carburant, marqueur moteur, boite et puis"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/PLAN.md",
+        "excerpt": "ee, log du prix normalise, log(1+km), log de cylindree normalisee, puissance fiscale, photos, log(1+volume vendeur"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/RAPPORT.md",
+        "excerpt": ". le vehicule est decrit par marque, modele, version, annee, km, caracteristiques techniques, origine, premiere "
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/SYNTHESE.md",
+        "excerpt": "ssi essaye d'extraire des informations de la version du vehicule. sa meilleure variante gagne 0,00582 sur la mae"
+      },
+      {
+        "path": "research/campagne_p36/SYNTHESE.md",
+        "excerpt": "e nouveau modele a faire mieux que sa propre version sans ces interactions. elles ne le rendent pas meilleur que"
+      },
+      {
+        "path": "research/campagne_p37_simplicite/BILAN.md",
+        "excerpt": ", le log du prix corrige, les kilometres, la cylindree corrigee et les photos. elles decrivent l'usage, la gamme e"
+      },
+      {
+        "path": "research/campagne_p37_simplicite/PLAN.md",
+        "excerpt": "ons\n\n1. corriger les unites du prix et de la cylindree. preserver la difference entre kilometrage nul et inconnu.\n"
+      },
+      {
+        "path": "research/campagne_p38/BILAN.md",
+        "excerpt": " est ajoute. les categories, dont vendeur et version, sont regroupees sur le train negociable avec au plus 200 m"
+      },
+      {
+        "path": "research/campagne_p39_validation/PLAN.md",
+        "excerpt": "1. consigner l'accord, la date, ce plan, les versions des dependances et les empreintes du train et des sources."
+      },
+      {
+        "path": "research/campagne_p39_validation/RAPPORT.md",
+        "excerpt": "rige, 90e percentile | 331 550 | 349 000 |\n| cylindree corrigee, mediane | 1,8 | 1,8 |\n| puissance fiscale, median"
+      },
+      {
+        "path": "research/campagne_p39_validation/SYNTHESE.md",
+        "excerpt": "ge. p25-bis a choisi les parametres avec une version simplifiee de la recette. ces resultats ne suffisent pas a "
+      },
+      {
+        "path": "research/campagne_p4/BILAN.md",
+        "excerpt": "21055 | **+0,00166** | 100,8 s |\n| termes de version avec partage marque–terme | 3,16325 → 3,17635 | 3,26117 → 3"
+      },
+      {
+        "path": "research/campagne_p40/BILAN.md",
+        "excerpt": "t son resultat exploratoire.\n\n## 2. variable version\n\nle diagnostic [reproductible](diagnostic.py) lit les csv o"
+      },
+      {
+        "path": "research/campagne_p40/PLAN.md",
+        "excerpt": "\n\n## priorite 2 · fragments de caracteres de version\n\n**hypothese.** des fragments courts pourraient partager de"
+      },
+      {
+        "path": "research/campagne_p41_vendeurs/PLAN.md",
+        "excerpt": " et conserver les quantiles hors pli avant inversion. verifier la parite de p₀, pₘ et de la mediane brute avec l"
+      },
+      {
+        "path": "research/campagne_p41_vendeurs/RAPPORT.md",
+        "excerpt": "r 218. le mois ne precise pas l'annee. ces incoherences apparentes ne prouvent pas une erreur ou une anonymisation"
+      },
+      {
+        "path": "research/campagne_p44/BILAN.md",
+        "excerpt": "atitude a la distance en degres. fixer la conversion avant evaluation.\n- ponderation. donner davantage de poids "
+      },
+      {
+        "path": "research/campagne_p50/BILAN.md",
+        "excerpt": "# p50 · fragments de version\n\n## conclusion\n\naucune representation testee ne reduit la m"
+      },
+      {
+        "path": "research/campagne_p50/PROTOCOLE.md",
+        "excerpt": "# p50 · information de la variable version\n\nutiliser uniquement les cinq plis de developpement 220319 "
+      },
+      {
+        "path": "research/campagne_p51/BILAN.md",
+        "excerpt": "s\n\nla normalisation des unites de prix et de cylindree peut faire disparaitre la forme brute de saisie si elle n’e"
+      },
+      {
+        "path": "research/campagne_p55/PROTOCOLE.md",
+        "excerpt": "ernes sur ecart de prix, age relatif a 2011, cylindree normalisee, puissance fiscale, nombre de photos, type de ve"
+      },
+      {
+        "path": "research/campagne_p5_exploration/BILAN.md",
+        "excerpt": "e. les prix inferieurs a 1 000 suivent la conversion officielle deja documentee : multiplication par 1 000.\n\npou"
+      },
+      {
+        "path": "research/campagne_p6/BILAN.md",
+        "excerpt": "telephone, les absences de kilometrage et de version, ainsi que des interactions de ces etats avec l’ecart entre"
+      },
+      {
+        "path": "research/campagne_p61/BILAN.md",
+        "excerpt": "ele et annee. parmi elles, 136 partagent une version normalisee renseignee et 15 satisfont simultanement version"
+      },
+      {
+        "path": "research/campagne_p61/PROTOCOLE.md",
+        "excerpt": "rtageant marque, modele et annee normalises. version normalisee par casse, accents et ponctuation. prix selon la"
+      },
+      {
+        "path": "research/campagne_p63_a/PROTOCOLE.md",
+        "excerpt": "` sert seulement au bootstrap. le prix et la cylindree suivent la normalisation historique.\n\nles embeddings, les p"
+      },
+      {
+        "path": "research/campagne_p65/BILAN.md",
+        "excerpt": "les absences les plus frequentes concernent `version` (33,36 % train, 34,93 % test), `service_history` (34,36 %,"
+      },
+      {
+        "path": "research/campagne_p7/PLAN.md",
+        "excerpt": "mpute ou latent, partage ridge marque/modele/version, knn generique et moyennes de pairs, mlp tabulaire/distilla"
+      },
+      {
+        "path": "research/campagne_p8/BILAN.md",
+        "excerpt": "moins bonne que la reference. en refaire une version multinomiale par classes sous un autre nom ne serait pas su"
+      },
+      {
+        "path": "research/campagne_p9/BILAN.md",
+        "excerpt": "orrelation oof | mae de log-prix net apres inversion algebrique | correlation apres inversion |\n|---:|---:|---:|"
+      },
+      {
+        "path": "research/HANDOVER.md",
+        "excerpt": "33/protocole_propose.md). la priorite est la coherence technique entre version et champs structures. les interacti"
+      }
+    ],
+    "absences": [
+      {
+        "path": "research/campagne_01/RAPPORT.md",
+        "excerpt": " connu. les annonces anciennes a kilometrage absent conservent une mae de 6,77287, avec un gain de seulement 0,"
+      },
+      {
+        "path": "research/campagne_p10/BILAN.md",
+        "excerpt": "nt avec les comptes du pli d'apprentissage : absente `0`, rare `1–4`, frequente `5+` annonces. dans les plis de"
+      },
+      {
+        "path": "research/campagne_p11/BILAN.md",
+        "excerpt": "11 — distribution posterieure du kilometrage manquant\n\ndate : 14 decembre 2026  \nreference : `decote_net`, cible "
+      },
+      {
+        "path": "research/campagne_p14/BILAN.md",
+        "excerpt": "| 4,230 | 4,179 |\n| negociables, kilometrage manquant | 259 | 6,267 | 6,602 | 6,713 | 6,501 |\n| negociables, vehi"
+      },
+      {
+        "path": "research/campagne_p15/BILAN.md",
+        "excerpt": " la completude et aux indicateurs de valeurs manquantes. les photos et descriptions sont relatives aux annonces du "
+      },
+      {
+        "path": "research/campagne_p17/BILAN.md",
+        "excerpt": "ain |\n|---|---:|---:|---:|---:|\n| historique absent | 1 718 | 3,44948 | 3,44199 | +0,00750 |\n| historique « oui"
+      },
+      {
+        "path": "research/campagne_p17/PROTOCOLE.md",
+        "excerpt": "r les memes mae/gains par `service_history` (absent/oui/non), vendeur (dealer/private), prix ferme/negociable, "
+      },
+      {
+        "path": "research/campagne_p19/BILAN.md",
+        "excerpt": "ante du prix affiche associee au kilometrage absent\n\n## decision\n\nni b ni c n’ameliore p12. la reference p12 re"
+      },
+      {
+        "path": "research/campagne_p19/PROTOCOLE.md",
+        "excerpt": "ante du prix affiche associee au kilometrage absent\n\n**preenregistrement — 14 decembre 2026, avant tout entrain"
+      },
+      {
+        "path": "research/campagne_p22/PROTOCOLE.md",
+        "excerpt": "port empirique dans `(0,0,3]`. si une classe manque, utiliser sa frequence constante et le repli de support doc"
+      },
+      {
+        "path": "research/campagne_p23/BILAN.md",
+        "excerpt": "5 | 4,4931 | 4,5101 | 4,5084 | 4,4747 |\n| km absent | 816 | 5,7151 | 5,7229 | 5,7263 | 5,7200 | 5,7162 |\n| sans"
+      },
+      {
+        "path": "research/campagne_p23/PROTOCOLE.md",
+        "excerpt": "t et km disponibles, sans cible. les groupes absents se replient sur marque puis global.\n\nla fiabilite est `s²/"
+      },
+      {
+        "path": "research/campagne_p24/BILAN.md",
+        "excerpt": "s | 4,4595 | 4,5567 | 4,5811 | 4,4867 |\n| km absent | 5,7151 | 5,7933 | 5,8058 | 5,7229 |\n| anciens negociables"
+      },
+      {
+        "path": "research/campagne_p24/PROTOCOLE.md",
+        "excerpt": "lis, segments rares, vendeurs, anciens et km absents. comparer aussi aux oof p22 partage et melange pour les co"
+      },
+      {
+        "path": "research/campagne_p25/BILAN.md",
+        "excerpt": "e utilise un modele de substitution. il peut manquer des interactions entre branches ou avec le correcteur. les "
+      },
+      {
+        "path": "research/campagne_p25/PROTOCOLE.md",
+        "excerpt": " de a sur ces memes sous-plis. ce proxy peut manquer des interactions entre branches. les mesures finales extern"
+      },
+      {
+        "path": "research/campagne_p25bis/BILAN.md",
+        "excerpt": "urs correcteurs imbriques. ce substitut peut manquer des interactions avec les autres branches.\n\nl’evaluation ex"
+      },
+      {
+        "path": "research/campagne_p25bis/PROTOCOLE.md",
+        "excerpt": "ee, qui pese 50 % dans s8. ce substitut peut manquer des interactions avec les deux autres branches. le choix mi"
+      },
+      {
+        "path": "research/campagne_p26/BILAN.md",
+        "excerpt": "s anciens | 1 906 | +0,04103 |\n| kilometrage absent | 816 | +0,08699 |\n| negociables anciens sans kilometrage |"
+      },
+      {
+        "path": "research/campagne_p27_audit_astra/PLAN.md",
+        "excerpt": "t entretien, ainsi qu'une interaction a × km absent. pour s, limiter les termes a annee, absence de km et statu"
+      },
+      {
+        "path": "research/campagne_p27_audit_astra/RAPPORT.md",
+        "excerpt": "attaque au role du prix quand le kilometrage manque.\n\n**ce qui est acquis.** l'equipe indique 3,01505 sur le pu"
+      },
+      {
+        "path": "research/campagne_p27_audit_astra/SYNTHESE.md",
+        "excerpt": "ente selon que le kilometrage est declare ou absent ? | 20–45 min |\n\nje commencerais par la premiere question. "
+      },
+      {
+        "path": "research/campagne_p28/BILAN.md",
+        "excerpt": "m | 96 | 7,30356 | 7,28254 | +0,02102 |\n| km absent | 163 | 6,26668 | 6,25747 | +0,00922 |\n| km renseigne | 837"
+      },
+      {
+        "path": "research/campagne_p29/BILAN.md",
+        "excerpt": "ltat ne prouve pas que le mecanisme reel est absent. p28 reste suspendue et h1 ouverte. les partitions 8173 et "
+      },
+      {
+        "path": "research/campagne_p29/PROTOCOLE.md",
+        "excerpt": "ee, absence de km et prix ferme. les valeurs manquantes numeriques sont imputees par mediane du train et accompagne"
+      },
+      {
+        "path": "research/campagne_p30/BILAN.md",
+        "excerpt": " a des strates marque, modele, cohorte et km manquant de taille au moins cinq, la correlation de pearson brute va"
+      },
+      {
+        "path": "research/campagne_p32/BILAN.md",
+        "excerpt": "onserve les categories et traite les valeurs manquantes selon ses regles. la difference couvre donc aussi le traite"
+      },
+      {
+        "path": "research/campagne_p32/PROTOCOLE.md",
+        "excerpt": "e train externe), anciens (annee ≤ 2011), km absent, vendeur. bootstrap apparie par vendeur 5 000 tirages grain"
+      },
+      {
+        "path": "research/campagne_p33/BILAN.md",
+        "excerpt": "9 une correction de prix liee au kilometrage absent. p23 a teste une valorisation hierarchique avec incertitude"
+      },
+      {
+        "path": "research/campagne_p34/PROTOCOLE.md",
+        "excerpt": "hamp comparable, statut coherent, divergent, absent ou ambigu. un champ structure manquant ou une categorie non"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/PLAN.md",
+        "excerpt": "artagee, a geometrie differente quand les km manquent | premier, sur les 3 794 negociables | moyenne a elevee | m"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/RAPPORT.md",
+        "excerpt": "t. je ne peux donc pas certifier des clauses absentes ni la signification metier de chaque champ. les contraint"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/SYNTHESE.md",
+        "excerpt": "# p35 · pourquoi s9 manque de grandes remises\n\n## ce que je ferais ensuite\n\nje gardera"
+      },
+      {
+        "path": "research/campagne_p36/BILAN.md",
+        "excerpt": " kaggle nouveau.\n\nla diversification liee au manque de kilometrage ameliore le modele par rapport a son ablatio"
+      },
+      {
+        "path": "research/campagne_p36/PROTOCOLE.md",
+        "excerpt": "s interactions a, d et leurs charnieres avec manque de km, professionnel, entretien non et absent, puis manque "
+      },
+      {
+        "path": "research/campagne_p36/SYNTHESE.md",
+        "excerpt": "eur totale. les interactions de prix avec le manque de km aident le nouveau modele a faire mieux que sa propre "
+      },
+      {
+        "path": "research/campagne_p37_simplicite/BILAN.md",
+        "excerpt": "e de negociation. un indicateur distingue km absent et km nul. les prix sous 1 000 sont multiplies par 1 000, l"
+      },
+      {
+        "path": "research/campagne_p37_simplicite/PLAN.md",
+        "excerpt": "deux csv et les consignes recues. les regles absentes n'ont pas pu etre verifiees hors ligne.\n\n### la bonne gra"
+      },
+      {
+        "path": "research/campagne_p38/BILAN.md",
+        "excerpt": "nd les huit champs p37 et l'indicateur de km absent. le complet ajoute les champs officiels disponibles hors id"
+      },
+      {
+        "path": "research/campagne_p38/PROTOCOLE.md",
+        "excerpt": "precoce externe.\n\nbase p37, indicateur de km absent et z en option. complet, tous les champs officiels sauf id,"
+      },
+      {
+        "path": "research/campagne_p39_validation/PLAN.md",
+        "excerpt": " de vendeur × prix ferme × annee ≤ 2011 × km absent comme controle descriptif fixe. ne pas choisir la ponderati"
+      },
+      {
+        "path": "research/campagne_p39_validation/RAPPORT.md",
+        "excerpt": " la lecture, avant les controles des valeurs manquantes. l'identifiant d'annonce sert a l'alignement. les partition"
+      },
+      {
+        "path": "research/campagne_p4/BILAN.md",
+        "excerpt": "\nla ridge de reference traite le kilometrage manquant par un indicateur et l’annee, sans injecter d’estimation po"
+      },
+      {
+        "path": "research/campagne_p40/BILAN.md",
+        "excerpt": "escriptive de 3,26388 sur les 1 668 versions absentes, 3,07477 sur les 2 755 versions presentes inedites et 2,7"
+      },
+      {
+        "path": "research/campagne_p40/PLAN.md",
+        "excerpt": "r les annonces a version inconnue, connue et absente, ainsi que les segments difficiles.\n\n**cout indicatif.** 2"
+      },
+      {
+        "path": "research/campagne_p42/BILAN.md",
+        "excerpt": "rs | 2 957 | 3,5081 | 3,7642 | 3,5751 |\n| km absent | 816 | 5,6512 | 5,9881 | 5,7579 |\n| anciens negociables sa"
+      },
+      {
+        "path": "research/campagne_p42/PROTOCOLE.md",
+        "excerpt": "deur professionnel, photos, entretien non et absent, a × m et d × m. standardiser sur le train, retirer les con"
+      },
+      {
+        "path": "research/campagne_p43_geographie/BILAN.md",
+        "excerpt": "i × ville × type vendeur × annee ≤ 2011 × km absent × prix corrige (seuils 50 000 et 150 000 mad). ce centrage "
+      },
+      {
+        "path": "research/campagne_p47/BILAN.md",
+        "excerpt": "iers. il vaut 0,13674 lorsque le kilometrage manque et 0,10368 lorsqu’il est renseigne. ces groupes ont des com"
+      },
+      {
+        "path": "research/campagne_p47/PROTOCOLE.md",
+        "excerpt": " et par 2 pour le meme statut de kilometrage manquant.\n\nles echelles sont fixees avant calcul. comparer a s11 et "
+      },
+      {
+        "path": "research/campagne_p50/PROTOCOLE.md",
+        "excerpt": "s vendeur dans ce modele. les champs version manquante et longueur sont dans le temoin. aucune cible auxiliaire n’"
+      },
+      {
+        "path": "research/campagne_p51/BILAN.md",
+        "excerpt": " × ville × type de vendeur × anciennete × km absent × classe de prix, avec au moins trois lignes de chaque cote"
+      },
+      {
+        "path": "research/campagne_p53/BILAN.md",
+        "excerpt": ",34310 | 3,32274 | 3,34575 | +0,02036 |\n| km absent | 816 | 5,51447 | 5,50836 | 5,51596 | +0,00612 |\n\nun gain p"
+      },
+      {
+        "path": "research/campagne_p54/BILAN.md",
+        "excerpt": " 2 957 | 3,34310 | 3,33851 | +0,00459 |\n| km absent | 816 | 5,51447 | 5,44835 | +0,06612 |\n\nles gains globaux p"
+      },
+      {
+        "path": "research/campagne_p55/BILAN.md",
+        "excerpt": "annonces, annee ≤2011, prix negociable et km absent. le [protocole](protocole.md) compare s11, p54 uniquement s"
+      },
+      {
+        "path": "research/campagne_p55/PROTOCOLE.md",
+        "excerpt": ": prix negociable, annee ≤ 2011, kilometrage absent. comparer s11, p54 restreint au segment, une correction eco"
+      },
+      {
+        "path": "research/campagne_p57/BILAN.md",
+        "excerpt": "ld vendeur, les vendeurs du pli externe sont absents du train. une separation interne par vendeur fournit les r"
+      },
+      {
+        "path": "research/campagne_p57/PROTOCOLE.md",
+        "excerpt": " officielles disponibles, les indicateurs de manque, le prix relatif hierarchique calcule sur le seul train int"
+      },
+      {
+        "path": "research/campagne_p58/PROTOCOLE.md",
+        "excerpt": "variables sont s11, ecart de prix, annee, km manquant, puissance, photos, vendeur professionnel, coordonnees et n"
+      },
+      {
+        "path": "research/campagne_p5_exploration/BILAN.md",
+        "excerpt": "les immatricules en 2011 ou avant, et les km manquent pour 32 % a 42 % d’entre elles. le prix bas seul ne peut do"
+      },
+      {
+        "path": "research/campagne_p6/BILAN.md",
+        "excerpt": "lis externes sont remplacees par des valeurs manquantes dans les objets consultes par les modeles puis restaurees a"
+      },
+      {
+        "path": "research/campagne_p60/BILAN.md",
+        "excerpt": "es sur les plis aleatoires, avec des valeurs manquantes hors prix negociables. p57 archive des probabilites du **si"
+      },
+      {
+        "path": "research/campagne_p61/BILAN.md",
+        "excerpt": "candidates faibles. les seuils peuvent aussi manquer de vraies repetitions dont le prix, le lieu ou les donnees "
+      },
+      {
+        "path": "research/campagne_p61/PROTOCOLE.md",
+        "excerpt": "dents sont satisfaits hors km connu, avec km absent pour au moins une annonce. ne pas le considerer comme fiabl"
+      },
+      {
+        "path": "research/campagne_p63/PLAN.md",
+        "excerpt": "ter une representation explicite des valeurs manquantes. une couche d’attention calcule `softmax(qkᵀ/√d) v` sur les"
+      },
+      {
+        "path": "research/campagne_p63_a/PROTOCOLE.md",
+        "excerpt": "d’une modalite dediee, ainsi que les valeurs absentes. les variables numeriques sont imputees, standardisees et"
+      },
+      {
+        "path": "research/campagne_p65/BILAN.md",
+        "excerpt": "ages` existe dans les deux fichiers mais est manquant sur 100 % du test. [dictionnaire complet](dictionnaire_s11."
+      },
+      {
+        "path": "research/campagne_p66/BILAN.md",
+        "excerpt": "\n| particuliers | 162 / 598 | 27,09 % |\n| km absent | 44 / 182 | 24,18 % |\n| km present | 147 / 1 024 | 14,36 %"
+      },
+      {
+        "path": "research/campagne_p66/PROTOCOLE.md",
+        "excerpt": "ions et les groupes vendeur, annee ≤2011, km absent, ville,\nprix relatif et interactions vendeur–annee–km, vend"
+      },
+      {
+        "path": "research/campagne_p7/BILAN.md",
+        "excerpt": "e (km observes a un facteur 2 ou meme statut manquant). la distance est une distance a echelles fixees a l’avance"
+      },
+      {
+        "path": "research/campagne_p7/PLAN.md",
+        "excerpt": "hiers, mais ses **3 000 valeurs de test sont manquantes**. il reste donc inutilisable pour les predictions et doit "
+      },
+      {
+        "path": "research/campagne_p8/BILAN.md",
+        "excerpt": "diane par arbres. cette implementation etait absente des campagnes precedentes et peut exploiter des voisinages"
+      },
+      {
+        "path": "research/campagne_p9/BILAN.md",
+        "excerpt": " | 2,3094 | 2,3232 | +0,0143 |\n| kilometrage manquant | 331 | 5,7528 | 5,7975 | 5,7014 | 5,8341 | +0,0514 |\n| kil"
+      },
+      {
+        "path": "research/HANDOVER.md",
+        "excerpt": "ec 0/5 pli favorable. les interactions de km absent ameliorent l'ablation sans ces interactions, mais le modele"
+      }
+    ],
+    "vendeur": [
+      {
+        "path": "research/campagne_01/RAPPORT.md",
+        "excerpt": "1 | [0,07097 – 0,17035] | 5/5 |\n| groupkfold vendeur | 3,28600 | 3,19946 | 0,08655 | [0,03310 – 0,14061] | 4/5 |"
+      },
+      {
+        "path": "research/campagne_p10/BILAN.md",
+        "excerpt": " ou bornes aux extremites. aucun identifiant vendeur ni cible de test n'est utilise.\n- uniquement les donnees of"
+      },
+      {
+        "path": "research/campagne_p11/BILAN.md",
+        "excerpt": "ster prudente car le prix comprend une marge vendeur et du bruit. les variables posterieures pourraient aider `d"
+      },
+      {
+        "path": "research/campagne_p12/BILAN.md",
+        "excerpt": "res exclusion descriptive des cinq plus gros vendeurs, avec 3,26113 contre 3,29166 pour s5 et 3,26449 pour 25/75"
+      },
+      {
+        "path": "research/campagne_p12/PLAN.md",
+        "excerpt": "ule) et une reponse croissante h par type de vendeur a l’ecart log(p) − v(x). ajouter un terme d’annonce regular"
+      },
+      {
+        "path": "research/campagne_p14/BILAN.md",
+        "excerpt": "ement au score comparatif. aucun identifiant vendeur, `n_messages`, test, donnee externe ou modele preentraine n"
+      },
+      {
+        "path": "research/campagne_p15/BILAN.md",
+        "excerpt": "` et les cinq plis p12. dans chaque pli, les vendeurs du train exterieur sont separes en deux groupes disjoints "
+      },
+      {
+        "path": "research/campagne_p17/BILAN.md",
+        "excerpt": "f | gain vs p12 | ic 95 % apparie, bootstrap vendeur |\n|---|---:|---:|---:|\n| p12, melange s5/s6 50/50 | **3,159"
+      },
+      {
+        "path": "research/campagne_p17/PROTOCOLE.md",
+        "excerpt": "ntile a 95 % des gains, reechantillonne par `seller_id` (5 000 tirages, graine 17017). rapporter les memes mae/"
+      },
+      {
+        "path": "research/campagne_p18/BILAN.md",
+        "excerpt": "nces signees de log-prix, de kilometrage, de vendeur et d’historique d’entretien, avec interactions impaires pri"
+      },
+      {
+        "path": "research/campagne_p18/PROTOCOLE.md",
+        "excerpt": "rmalisee, carburant et boite, proviennent de vendeurs differents, ont un kilometrage connu a moins de 30 000 km "
+      },
+      {
+        "path": "research/campagne_p19/BILAN.md",
+        "excerpt": "oof | gain vs a | ic 95 % apparie, bootstrap vendeur |\n|---|---:|---:|---:|\n| **a — p12 inchange** | **3,15903**"
+      },
+      {
+        "path": "research/campagne_p19/PROTOCOLE.md",
+        "excerpt": "rburant, boite); vehicule exact plus type de vendeur et statut de prix ferme. un groupe n’informe son niveau que"
+      },
+      {
+        "path": "research/campagne_p22/BILAN.md",
+        "excerpt": " donc a 0,3 % dans les cinq apprentissages. `seller_type` contient 2 043 `dealer` et 2 957 `private`. l’ancienn"
+      },
+      {
+        "path": "research/campagne_p22/PROTOCOLE.md",
+        "excerpt": "age.\n\nrapporter mae globale/par pli, groupes vendeur, prix ferme, photos 0–2/3–5/6–10, ancien ≤2011, km absent, "
+      },
+      {
+        "path": "research/campagne_p23/BILAN.md",
+        "excerpt": "es ic utilisent 5 000 reechantillonnages par vendeur et une correction simultanee max-|t| sur quatre contrastes."
+      },
+      {
+        "path": "research/campagne_p23/PROTOCOLE.md",
+        "excerpt": "l’ic simultane a 95 %. bootstrap apparie par vendeur, 5 000 tirages, graine 230320, correction max-|t| sur les q"
+      },
+      {
+        "path": "research/campagne_p24/BILAN.md",
+        "excerpt": " |\n\nles 5 000 tirages bootstrap apparies par vendeur couvrent simultanement les 14 contrastes prevus. tous les c"
+      },
+      {
+        "path": "research/campagne_p24/PROTOCOLE.md",
+        "excerpt": "taire.\n\nrapporter mae, plis, segments rares, vendeurs, anciens et km absents. comparer aussi aux oof p22 partage"
+      },
+      {
+        "path": "research/campagne_p25/BILAN.md",
+        "excerpt": " nul. le bootstrap reechantillonne les 3 086 vendeurs par blocs, 5 000 fois, avec la graine 250320. les interval"
+      },
+      {
+        "path": "research/campagne_p25/PROTOCOLE.md",
+        "excerpt": "sitive de l'intervalle bootstrap apparie par vendeur, simultane a 95 % pour les trois contrastes prevus. bootstr"
+      },
+      {
+        "path": "research/campagne_p25bis/BILAN.md",
+        "excerpt": " entre plis. les 5 000 tirages bootstrap par vendeur donnent un intervalle du gain incluant zero. une seule comp"
+      },
+      {
+        "path": "research/campagne_p25bis/PROTOCOLE.md",
+        "excerpt": "par pertes absolues appariees. bootstrap par vendeur de 5 000 tirages, graines 260320 pour p26 et 250320 pour p2"
+      },
+      {
+        "path": "research/campagne_p26/BILAN.md",
+        "excerpt": "fs. le bootstrap apparie reechantillonne les vendeurs 5 000 fois, graine 260320, avec correction de bonferroni p"
+      },
+      {
+        "path": "research/campagne_p27_audit_astra/PLAN.md",
+        "excerpt": "arche, annee et log-km, des effets de ville, vendeur, statut ferme, photos et entretien, ainsi qu'une interactio"
+      },
+      {
+        "path": "research/campagne_p27_audit_astra/RAPPORT.md",
+        "excerpt": "ves. les colonnes d'identite d'annonce et de vendeur et le nombre de messages sont exclus du chargement analytiq"
+      },
+      {
+        "path": "research/campagne_p28/BILAN.md",
+        "excerpt": "les apprentissages se chevauchent. le champ `seller_id` reste present dans les predicteurs sources du pipeline "
+      },
+      {
+        "path": "research/campagne_p28/PROTOCOLE.md",
+        "excerpt": ", gain apres retrait de chaque pli, segments vendeur, statut, anciennete, km et tranches de l. mesurer brier et "
+      },
+      {
+        "path": "research/campagne_p29/BILAN.md",
+        "excerpt": "t exploratoires. les resultats detailles par vendeur, photos, statut et age figurent dans le csv.\n\n## cout et re"
+      },
+      {
+        "path": "research/campagne_p29/PROTOCOLE.md",
+        "excerpt": "r le train seulement. ajouter ville, type de vendeur, entretien, prix ferme, absence de km et a × absence. w con"
+      },
+      {
+        "path": "research/campagne_p30/BILAN.md",
+        "excerpt": ". le prior utilise des variables techniques, vendeur et annonce sans prix. un second modele estime une densite s"
+      },
+      {
+        "path": "research/campagne_p30/PROTOCOLE.md",
+        "excerpt": "ient caracteristiques techniques, annee, km, vendeur et annonce sans prix. encodages, medianes et echelles ajust"
+      },
+      {
+        "path": "research/campagne_p31/BILAN.md",
+        "excerpt": "es issues de 5 000 tirages apparies de 3 086 vendeurs, corrigees par bonferroni sur 11 contrastes. les gains par"
+      },
+      {
+        "path": "research/campagne_p31/PROTOCOLE.md",
+        "excerpt": "es appariees. bootstrap de 5 000 tirages par vendeur, graine 310320, intervalle normal simultane bonferroni sur "
+      },
+      {
+        "path": "research/campagne_p32/BILAN.md",
+        "excerpt": "75 et 3,38238 sur les protocoles 42, 2025 et vendeur, contre 3,31956, 3,34017 et 3,32932 pour hgb.\n\n`kit/researc"
+      },
+      {
+        "path": "research/campagne_p32/PROTOCOLE.md",
+        "excerpt": "net ridge et a/b, ainsi que les interactions vendeur. les auxiliaires sont reconstruits dans chaque train. `n_me"
+      },
+      {
+        "path": "research/campagne_p33/BILAN.md",
+        "excerpt": "nee ancienne, quartile de prix, km absent et vendeur, elle vaut +0,326 sur 2 037 lignes avec au moins cinq de ch"
+      },
+      {
+        "path": "research/campagne_p34/PROTOCOLE.md",
+        "excerpt": "eurs s9 dans des strates age, absence de km, vendeur et marque. ce diagnostic ne selectionne aucun parametre.\n\ne"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/PLAN.md",
+        "excerpt": "retenu. exclure identifiants d'annonce et de vendeur, messages et derives du nouveau design. les auxiliaires his"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/RAPPORT.md",
+        "excerpt": "calendrier, photos et longueurs de texte. le vendeur est decrit par type, identifiant, activite, anciennete et v"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/SYNTHESE.md",
+        "excerpt": "our le vehicule. si le prix est tres bas, le vendeur a peut-etre deja fait une concession. mais si le kilometrag"
+      },
+      {
+        "path": "research/campagne_p36/BILAN.md",
+        "excerpt": "et leurs charnieres avec le manque de km, le vendeur professionnel et l'entretien non ou absent. il ajoute les i"
+      },
+      {
+        "path": "research/campagne_p36/PROTOCOLE.md",
+        "excerpt": "nne de messages, identifiant d'annonce ou de vendeur dans le nouveau modele. les auxiliaires historiques conserv"
+      },
+      {
+        "path": "research/campagne_p37_simplicite/BILAN.md",
+        "excerpt": "nnonce. les trois categories sont le type de vendeur, la ville et l'entretien. elles decrivent le contexte de ne"
+      },
+      {
+        "path": "research/campagne_p37_simplicite/PLAN.md",
+        "excerpt": "nts, de memes marque, modele, annee, type de vendeur et statut de disponibilite du kilometrage. la plus chere a "
+      },
+      {
+        "path": "research/campagne_p38/BILAN.md",
+        "excerpt": "log du prix est ajoute. les categories, dont vendeur et version, sont regroupees sur le train negociable avec au"
+      },
+      {
+        "path": "research/campagne_p38/PROTOCOLE.md",
+        "excerpt": "indicateur de km absent. les identifiants de vendeur sont des categories disponibles, jamais des cibles. categor"
+      },
+      {
+        "path": "research/campagne_p39_validation/PLAN.md",
+        "excerpt": "ue apres retrait d'un pli, l'erreur type par vendeur et par marque-modele. utiliser la repartition en 16 cellule"
+      },
+      {
+        "path": "research/campagne_p39_validation/RAPPORT.md",
+        "excerpt": "e autant dans le score officiel, meme si son vendeur publie souvent.\n\n## 2. train et test, memes populations obs"
+      },
+      {
+        "path": "research/campagne_p39_validation/SYNTHESE.md",
+        "excerpt": "nnelle du test. dans 1 175 cas sur 1 176, le vendeur a deja publie dans le train. pour les particuliers, aucun d"
+      },
+      {
+        "path": "research/campagne_p4/BILAN.md",
+        "excerpt": "scount`, `n_messages`, `km`, `price_mad` et `seller_id`. les estimations q20/q50/q80 sont transformees en bases"
+      },
+      {
+        "path": "research/campagne_p40/BILAN.md",
+        "excerpt": "actions fixes 0, ±3, ±7, avec separation des vendeurs pour la calibration. | ecran sur cinq plis des oof p12, sa"
+      },
+      {
+        "path": "research/campagne_p40/PLAN.md",
+        "excerpt": "gnees. utiliser 5 000 reechantillonnages par vendeur et une correction de bonferroni pour les contrastes preenre"
+      },
+      {
+        "path": "research/campagne_p41_vendeurs/PLAN.md",
+        "excerpt": " des caracteristiques de l'annonce, certains vendeurs ont une propension a conceder au plus 0,3 % que p22 estime"
+      },
+      {
+        "path": "research/campagne_p41_vendeurs/RAPPORT.md",
+        "excerpt": "# p41 · le vendeur explique-t-il encore les erreurs de s9 ?\n\n**verdict.** s9 e"
+      },
+      {
+        "path": "research/campagne_p42/BILAN.md",
+        "excerpt": "5/5 plis. les bornes bootstrap corrigees par vendeur sont [−0,27982 ; −0,17326]. par marque–modele, elles sont ["
+      },
+      {
+        "path": "research/campagne_p42/PROTOCOLE.md",
+        "excerpt": "\n\napplication de h2 de p35, sans partage par vendeur. reference s9 fixe, 75 % s8 et 25 % p22, 3,09991967 oof et "
+      },
+      {
+        "path": "research/campagne_p43_geographie/BILAN.md",
+        "excerpt": "tion\n\non compare des annonces negociables de vendeurs differents, dans la meme ville et le meme pli externe. ain"
+      },
+      {
+        "path": "research/campagne_p44/BILAN.md",
+        "excerpt": "t inchanges.\n\n| graine | gain | ic bootstrap vendeur a 95 % |\n|---|---:|---|\n| 8173 | 0,09666 | [0,07624 ; 0,118"
+      },
+      {
+        "path": "research/campagne_p45/BILAN.md",
+        "excerpt": "84 | 0,01470 | 5/5 |\n\nl’intervalle bootstrap vendeur a 95 % du gain adaptatif sur p44 est [0,00461 ; 0,02537]. c"
+      },
+      {
+        "path": "research/campagne_p45/PROTOCOLE.md",
+        "excerpt": "li entrent dans la correction. meme ville et vendeur different pour les voisins. la moyenne de ville utilise les"
+      },
+      {
+        "path": "research/campagne_p46/BILAN.md",
+        "excerpt": " et chaque graine. les intervalles bootstrap vendeur a 95 % du gain sur p44 sont [0,00201 ; 0,02253] et [0,00073"
+      },
+      {
+        "path": "research/campagne_p46/PROTOCOLE.md",
+        "excerpt": "partagees par ordre du train). meme ville et vendeur different. correction fixe 0,5 × n/(n+5) × (m − m), ou m es"
+      },
+      {
+        "path": "research/campagne_p47/BILAN.md",
+        "excerpt": "1.\n\n| variante | mae oof | gain sur s11 | ic vendeur 95 % | plis favorables |\n|---|---:|---:|---|---:|\n| s11 ada"
+      },
+      {
+        "path": "research/campagne_p47/PROTOCOLE.md",
+        "excerpt": "a moins de 0,04° dans la meme ville, chez un vendeur different, dans le train du pli. conserver les poids unifor"
+      },
+      {
+        "path": "research/campagne_p48/BILAN.md",
+        "excerpt": "dele | mae oof | gain sur s11 | ic bootstrap vendeur 95 % | plis favorables |\n|---|---:|---:|---|---:|\n| s9 | 3,"
+      },
+      {
+        "path": "research/campagne_p48/PROTOCOLE.md",
+        "excerpt": "de 0,02° de chaque reference en excluant son vendeur. construire les quartiles de ces comptes dans le train. les"
+      },
+      {
+        "path": "research/campagne_p49/BILAN.md",
+        "excerpt": ":|\n| s11 | 2,99084 | — | — |\n| mois et ville–vendeur | 2,99084 | 0 | 0/5 |\n| jour et ville–vendeur | 2,99007 | +"
+      },
+      {
+        "path": "research/campagne_p49/PROTOCOLE.md",
+        "excerpt": "du jour. p41 avait compare des mois pour les vendeurs. p15 incluait les champs temporels dans une politique. p43"
+      },
+      {
+        "path": "research/campagne_p50/BILAN.md",
+        "excerpt": " intervalles sont des bootstrap apparies par vendeur a 5 000 tirages, non corriges pour comparaisons multiples. "
+      },
+      {
+        "path": "research/campagne_p50/PROTOCOLE.md",
+        "excerpt": "05. inclure le prix affiche et les attributs vendeur dans ce modele. les champs version manquante et longueur so"
+      },
+      {
+        "path": "research/campagne_p51/BILAN.md",
+        "excerpt": " autres plis, de la meme ville et d’un autre vendeur. les paires de diagnostic sont dans le meme pli externe et "
+      },
+      {
+        "path": "research/campagne_p53/BILAN.md",
+        "excerpt": " residus sont ensuite cherches chez d’autres vendeurs de la meme ville, jusqu’a 20 voisins a moins de 0,04°. la "
+      },
+      {
+        "path": "research/campagne_p53/CLOTURE.md",
+        "excerpt": "inq plis reste incertain, avec un intervalle vendeur [−0,01019 ; +0,01553]. aucun candidat retenu. le [bilan](bi"
+      },
+      {
+        "path": "research/campagne_p53/PROTOCOLE.md",
+        "excerpt": "s 20 voisins de la bibliotheque, meme ville, vendeur different, distance en degres strictement inferieure a 0,04"
+      },
+      {
+        "path": "research/campagne_p54/BILAN.md",
+        "excerpt": " train externe, de la meme ville et d’autres vendeurs. le voisinage reprend les vingt plus proches au maximum a "
+      },
+      {
+        "path": "research/campagne_p54/PROTOCOLE.md",
+        "excerpt": "stribution de ville des negociables d’autres vendeurs. les voisins sont ceux de la meme ville et d’un autre vend"
+      },
+      {
+        "path": "research/campagne_p55/BILAN.md",
+        "excerpt": "90815 | 6,355690 | +0,000266 |\n\nl’intervalle vendeur corrige pour trois comparaisons du gain p54 restreint vaut "
+      },
+      {
+        "path": "research/campagne_p55/PROTOCOLE.md",
+        "excerpt": "puissance fiscale, nombre de photos, type de vendeur, indicateur km absent, indicateur ancien et interaction eca"
+      },
+      {
+        "path": "research/campagne_p57/BILAN.md",
+        "excerpt": "xternes s11 viennent de p45. pour groupkfold vendeur, les vendeurs du pli externe sont absents du train. une sep"
+      },
+      {
+        "path": "research/campagne_p57/PROTOCOLE.md",
+        "excerpt": "plis, kfold melange 220319 et groupkfold par vendeur. pour les plis aleatoires, reutiliser la calibration intern"
+      },
+      {
+        "path": "research/campagne_p58/BILAN.md",
+        "excerpt": "signe vaut 0,5600 en aleatoire et 0,5532 par vendeur. apres retrait supplementaire des **remises observees** a 0"
+      },
+      {
+        "path": "research/campagne_p58/PROTOCOLE.md",
+        "excerpt": "leatoires 220319 et les cinq plis groupkfold vendeur, reutiliser les s11 externes p57. les residus internes prov"
+      },
+      {
+        "path": "research/campagne_p5_exploration/BILAN.md",
+        "excerpt": "anceux.\n3. une statistique de dispersion par vendeur est prometteuse a etudier : parmi 114 vendeurs professionne"
+      },
+      {
+        "path": "research/campagne_p6/BILAN.md",
+        "excerpt": ":|---:|---:|---:|\n| dispersion de remise par vendeur, retrecie par type | 3,33588 → 3,41770 | 3,06842 → 3,17081 "
+      },
+      {
+        "path": "research/campagne_p60/BILAN.md",
+        "excerpt": "ilites du **signe du residu**, y compris par vendeur, sans probabilites des atomes de la cible.\n\n## limite metho"
+      },
+      {
+        "path": "research/campagne_p60/PROTOCOLE.md",
+        "excerpt": "emes plis externes aleatoires et groupes par vendeur. comparer les pertes appariees avec bootstrap par vendeur e"
+      },
+      {
+        "path": "research/campagne_p61/BILAN.md",
+        "excerpt": "ree, on obtient **11 paires, 22 annonces, 22 vendeurs distincts**. ces paires sont des candidates faibles. les s"
+      },
+      {
+        "path": "research/campagne_p61/PROTOCOLE.md",
+        "excerpt": "derer comme fiable. decrire separement memes vendeurs et vendeurs distincts.\n- les autres paires sont des compar"
+      },
+      {
+        "path": "research/campagne_p62/BILAN.md",
+        "excerpt": " plis 220319, 2 878 paires de negociables de vendeurs differents relient des cellules adjacentes a moins de 3 km"
+      },
+      {
+        "path": "research/campagne_p62/PROTOCOLE.md",
+        "excerpt": "ue pli externe, les paires de negociables de vendeurs differents, dans des cellules adjacentes de la meme ville,"
+      },
+      {
+        "path": "research/campagne_p63/PLAN.md",
+        "excerpt": "sans km, dispersion et bootstrap apparie par vendeur. comparer a s11 sur les memes lignes. une amelioration regu"
+      },
+      {
+        "path": "research/campagne_p63_a/BILAN.md",
+        "excerpt": "91** point, avec un intervalle bootstrap par vendeur a 95 % de **[−1,08149 ; −0,66535]**. le resultat porte sur "
+      },
+      {
+        "path": "research/campagne_p63_a/PROTOCOLE.md",
+        "excerpt": "approprie. `n_messages`, ses derives, `id`, `seller_id` et `discount` sont exclus des predicteurs. `seller_id` "
+      },
+      {
+        "path": "research/campagne_p64/BILAN.md",
+        "excerpt": "20319 contient 1 000\nannonces, issues de 699 vendeurs. les trois decalages ont ete fixes avant le\ncalcul. la par"
+      },
+      {
+        "path": "research/campagne_p64/PROTOCOLE.md",
+        "excerpt": " residus signes et intervalles bootstrap par vendeur (5 000 tirages, graine\n640001). intervalles descriptifs sur"
+      },
+      {
+        "path": "research/campagne_p66/BILAN.md",
+        "excerpt": "ennent les villes, leurs croisements avec\nle vendeur et les interactions predefinies. les [resumes numeriques](n"
+      },
+      {
+        "path": "research/campagne_p66/PROTOCOLE.md",
+        "excerpt": "0`, decrire\nles distributions et les groupes vendeur, annee ≤2011, km absent, ville,\nprix relatif et interaction"
+      },
+      {
+        "path": "research/campagne_p7/BILAN.md",
+        "excerpt": "le statut de km, le prix ferme et le type de vendeur. sur les deux plis p7 reunis, les correlations partielles d"
+      },
+      {
+        "path": "research/campagne_p7/PLAN.md",
+        "excerpt": "ales les plus fortes : `price_firm` −0,450, `seller_n_ads` −0,317, `n_photos` −0,293, `desc_length` −0,220 et `"
+      },
+      {
+        "path": "research/campagne_p8/BILAN.md",
+        "excerpt": " petites feuilles peuvent encore agreger des vendeurs et vehicules tres differents. la mae observee montre que c"
+      },
+      {
+        "path": "research/HANDOVER.md",
+        "excerpt": "es de negociation avec partage partiel entre vendeurs. les remises ≤ 0,3 % concernent 44,6 % des professionnels "
+      }
+    ],
+    "equipement": [
+      {
+        "path": "research/campagne_p33/BILAN.md",
+        "excerpt": "ent aussi incluses. p1 a teste les resumes d’equipement, dont le nombre d’options et la securite. les options brute"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/PLAN.md",
+        "excerpt": "ndeur, log(1+longueur description), nombre d'options presentes, a, b, d. indicatrices de manque pour chaque num"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/RAPPORT.md",
+        "excerpt": "ues, origine, premiere main, entretien et 16 equipements. l'annonce decrit prix, caractere ferme, localisation, cal"
+      },
+      {
+        "path": "research/campagne_p38/PROTOCOLE.md",
+        "excerpt": ".\n\nbase p37, indicateur de km absent et z en option. complet, tous les champs officiels sauf id, discount et me"
+      },
+      {
+        "path": "research/campagne_p39_validation/RAPPORT.md",
+        "excerpt": "iscale, mediane | 10 | 10 |\n| nombre moyen d'options | 6,37 | 6,39 |\n\naucun doublon exact parmi les champs comm"
+      },
+      {
+        "path": "research/campagne_p61/BILAN.md",
+        "excerpt": "m. le critere strict complet, incluant km et equipements, donne **0 paire**. le critere sans version mais avec les "
+      },
+      {
+        "path": "research/campagne_p61/PROTOCOLE.md",
+        "excerpt": "s, meme ville et distance ≤ 1 km, au moins 8 equipements comparables et au plus 1 difference. ces criteres restent "
+      },
+      {
+        "path": "research/campagne_p65/BILAN.md",
+        "excerpt": "ls restent numeriques bruts dans s11, et les options sont utilisees comme indicateurs individuels. les interact"
+      },
+      {
+        "path": "research/HANDOVER.md",
+        "excerpt": "s prix–usage viennent ensuite. les groupes d’equipements restent une piste faible. [resume chiffre](campagne_p33/su"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "gp_coarse": {
+    "converged": false,
+    "nit": 250,
+    "objective": 1.1772940453001421
+  },
+  "gp_multiscale": {
+    "converged": false,
+    "nit": 250,
+    "objective": 1.1568355449668943
+  },
+  "gp_flexible": {
+    "converged": false,
+    "nit": 250,
+    "objective": 1.12905180109555
+  },
+  "gp_hetero": {
+    "converged": false,
+    "nit": 250,
+    "objective": 1.127505616392964
+  },
+  "gp_hedonic": {
+    "converged": false,
+    "nit": 250,
+    "objective": 1.112929362289305
+  },
+  "gp_private": {
+    "converged": false,
+    "nit": 250,
+    "objective": 1.0786669002599687
+  },
+  "gp_asinh": {
+    "converged": false,
+    "nit": 250,
+    "objective": 0.6055827874369203
+  },
+  "gp_weak_base": {
+    "converged": false,
+    "nit": 250,
+    "objective": 1.0839807879775567
+  }
+}

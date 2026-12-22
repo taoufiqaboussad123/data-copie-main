@@ -1,0 +1,17 @@
+{
+  "seconds": 59.37307879998116,
+  "seed": 220319,
+  "sha256": {
+    "run.py": "fecffa6f5da9ae240e22c3363c2fa9fa4cb9c1be5a97b9a9e29480166ed991c2",
+    "PROTOCOLE_EXECUTION.md": "0f022e5208dcea2af4c26e1e00fb2bea7a428817c252ace4a2d144f82f81269f"
+  },
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "reserved_seeds_used": [],
+  "seconds_per_fold": [
+    12.510986400011461,
+    11.068719300004886,
+    11.890277200000128,
+    11.198098599998048,
+    12.650833499996224
+  ]
+}

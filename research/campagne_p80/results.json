@@ -1,0 +1,482 @@
+{
+  "rule": "price_firm=0, 2009<=reg_year<=2011, km absent, A>0.15",
+  "selected": {
+    "n": 49,
+    "mae": 4.772591622033702,
+    "mean_residual": -1.7057342257659573,
+    "median_residual": -2.3238401708798353,
+    "median_discount": 10.2,
+    "zero_share": 0.10204081632653061,
+    "median_prediction": 11.634359691295227
+  },
+  "eligible_train": 185,
+  "eligible_test": 103,
+  "test_exact_count": null,
+  "test_bound": [
+    0,
+    103
+  ],
+  "test_projections": {
+    "year_key": {
+      "covered": 103,
+      "expected_on_covered": 28.105995446496323,
+      "uncovered": 0,
+      "lower": 28.105995446496323,
+      "upper": 28.105995446496323
+    },
+    "year_key × seller_key": {
+      "covered": 103,
+      "expected_on_covered": 27.81976744186047,
+      "uncovered": 0,
+      "lower": 27.81976744186047,
+      "upper": 27.81976744186047
+    },
+    "year_key × seller_key × price_band": {
+      "covered": 103,
+      "expected_on_covered": 26.298716153127913,
+      "uncovered": 0,
+      "lower": 26.298716153127913,
+      "upper": 26.298716153127913
+    }
+  },
+  "characteristics": {
+    "make": [
+      {
+        "value": "Volvo",
+        "n": 6
+      },
+      {
+        "value": "Vauxhall",
+        "n": 6
+      },
+      {
+        "value": "Audi",
+        "n": 5
+      },
+      {
+        "value": "Volkswagen",
+        "n": 5
+      },
+      {
+        "value": "Peugeot",
+        "n": 4
+      },
+      {
+        "value": "Ford",
+        "n": 4
+      },
+      {
+        "value": "Citroen",
+        "n": 3
+      },
+      {
+        "value": "MINI",
+        "n": 2
+      },
+      {
+        "value": "Kia",
+        "n": 2
+      },
+      {
+        "value": "Honda",
+        "n": 2
+      },
+      {
+        "value": "Nissan",
+        "n": 2
+      },
+      {
+        "value": "Fiat",
+        "n": 1
+      },
+      {
+        "value": "Toyota",
+        "n": 1
+      },
+      {
+        "value": "Saab",
+        "n": 1
+      },
+      {
+        "value": "Renault",
+        "n": 1
+      },
+      {
+        "value": "Mercedes-Benz",
+        "n": 1
+      },
+      {
+        "value": "Lexus",
+        "n": 1
+      },
+      {
+        "value": "BMW",
+        "n": 1
+      },
+      {
+        "value": "Land Rover",
+        "n": 1
+      }
+    ],
+    "model": [
+      {
+        "value": "XC60",
+        "n": 2
+      },
+      {
+        "value": "308 SW",
+        "n": 2
+      },
+      {
+        "value": "Meriva",
+        "n": 2
+      },
+      {
+        "value": "Astra",
+        "n": 2
+      },
+      {
+        "value": "Qashqai",
+        "n": 2
+      },
+      {
+        "value": "DS3",
+        "n": 2
+      },
+      {
+        "value": "Insignia",
+        "n": 2
+      },
+      {
+        "value": "A5 Cabriolet",
+        "n": 1
+      },
+      {
+        "value": "Punto Evo",
+        "n": 1
+      },
+      {
+        "value": "Auris",
+        "n": 1
+      },
+      {
+        "value": "Ka",
+        "n": 1
+      },
+      {
+        "value": "C30",
+        "n": 1
+      },
+      {
+        "value": "Convertible",
+        "n": 1
+      },
+      {
+        "value": "Berlingo",
+        "n": 1
+      },
+      {
+        "value": "Sportage",
+        "n": 1
+      },
+      {
+        "value": "9-5",
+        "n": 1
+      },
+      {
+        "value": "Transporter",
+        "n": 1
+      },
+      {
+        "value": "4007",
+        "n": 1
+      },
+      {
+        "value": "C-Max",
+        "n": 1
+      },
+      {
+        "value": "Scenic",
+        "n": 1
+      },
+      {
+        "value": "Polo",
+        "n": 1
+      },
+      {
+        "value": "Focus",
+        "n": 1
+      },
+      {
+        "value": "M Class",
+        "n": 1
+      },
+      {
+        "value": "A4",
+        "n": 1
+      },
+      {
+        "value": "Golf Plus",
+        "n": 1
+      },
+      {
+        "value": "V70",
+        "n": 1
+      },
+      {
+        "value": "Accord",
+        "n": 1
+      },
+      {
+        "value": "A6 Avant",
+        "n": 1
+      },
+      {
+        "value": "S80",
+        "n": 1
+      },
+      {
+        "value": "V60",
+        "n": 1
+      },
+      {
+        "value": "IS F",
+        "n": 1
+      },
+      {
+        "value": "Countryman",
+        "n": 1
+      },
+      {
+        "value": "107",
+        "n": 1
+      },
+      {
+        "value": "Kuga",
+        "n": 1
+      },
+      {
+        "value": "Soul",
+        "n": 1
+      },
+      {
+        "value": "A3 Cabriolet",
+        "n": 1
+      },
+      {
+        "value": "Insight",
+        "n": 1
+      },
+      {
+        "value": "X6",
+        "n": 1
+      },
+      {
+        "value": "Caravelle",
+        "n": 1
+      },
+      {
+        "value": "Discovery 4",
+        "n": 1
+      },
+      {
+        "value": "Tiguan",
+        "n": 1
+      },
+      {
+        "value": "S3",
+        "n": 1
+      }
+    ],
+    "reg_year": [
+      {
+        "value": "2009",
+        "n": 19
+      },
+      {
+        "value": "2010",
+        "n": 19
+      },
+      {
+        "value": "2011",
+        "n": 11
+      }
+    ],
+    "city": [
+      {
+        "value": "Casablanca",
+        "n": 10
+      },
+      {
+        "value": "Rabat",
+        "n": 8
+      },
+      {
+        "value": "Tanger",
+        "n": 8
+      },
+      {
+        "value": "Marrakech",
+        "n": 5
+      },
+      {
+        "value": "Agadir",
+        "n": 5
+      },
+      {
+        "value": "Kénitra",
+        "n": 4
+      },
+      {
+        "value": "Fès",
+        "n": 3
+      },
+      {
+        "value": "Meknès",
+        "n": 2
+      },
+      {
+        "value": "Oujda",
+        "n": 2
+      },
+      {
+        "value": "Tétouan",
+        "n": 2
+      }
+    ],
+    "seller_type": [
+      {
+        "value": "private",
+        "n": 34
+      },
+      {
+        "value": "dealer",
+        "n": 15
+      }
+    ]
+  },
+  "quantiles_0_10_25_50_75_90_100": {
+    "price": [
+      30500.0,
+      40800.0,
+      56500.0,
+      74500.0,
+      107000.0,
+      188900.0,
+      373500.0
+    ],
+    "A": [
+      0.1559936925606568,
+      0.16431731397339774,
+      0.2035692271479988,
+      0.28368603034166534,
+      0.43685470765090173,
+      0.5242690044498233,
+      1.0544963634381723
+    ],
+    "discount": [
+      0.0,
+      0.2400000000000002,
+      5.8,
+      10.2,
+      13.8,
+      18.400000000000006,
+      27.3
+    ],
+    "pred": [
+      4.339196625722293,
+      7.152652516997692,
+      9.763778669857839,
+      11.634359691295227,
+      13.3845731878501,
+      15.681626082213818,
+      19.533766242324333
+    ],
+    "e": [
+      -13.317136814478484,
+      -7.94247327482463,
+      -6.113948825605909,
+      -2.3238401708798353,
+      1.9494820784563185,
+      4.891659651407568,
+      15.665640308704774
+    ]
+  },
+  "folds": {
+    "1": {
+      "n": 9,
+      "mae": 4.364536911363015,
+      "mean_residual": 0.4158384476235264,
+      "median_residual": -0.5953564874333832,
+      "median_discount": 10.8,
+      "zero_share": 0.0,
+      "median_prediction": 12.496822925015696
+    },
+    "2": {
+      "n": 8,
+      "mae": 4.206854860502542,
+      "mean_residual": -0.4380968688441055,
+      "median_residual": 0.6282022353572767,
+      "median_discount": 14.100000000000001,
+      "zero_share": 0.0,
+      "median_prediction": 13.031332423805004
+    },
+    "3": {
+      "n": 8,
+      "mae": 6.450000911964693,
+      "mean_residual": -4.627209590476129,
+      "median_residual": -3.9128475245655268,
+      "median_discount": 4.1,
+      "zero_share": 0.25,
+      "median_prediction": 10.153897770995112
+    },
+    "4": {
+      "n": 15,
+      "mae": 5.4642626275305535,
+      "mean_residual": -1.7372359126573582,
+      "median_residual": -3.657266153940908,
+      "median_discount": 7.9,
+      "zero_share": 0.2,
+      "median_prediction": 11.192731148839504
+    },
+    "5": {
+      "n": 9,
+      "mae": 3.039707964965349,
+      "mean_residual": -2.3047258585246,
+      "median_residual": -2.0407186423089145,
+      "median_discount": 8.8,
+      "zero_share": 0.0,
+      "median_prediction": 9.93897395774372
+    }
+  },
+  "bootstrap95_conditional": {
+    "mae": [
+      3.8195340538956946,
+      5.859619060217684
+    ],
+    "mean_residual": [
+      -3.246246754294449,
+      0.003139634710976769
+    ],
+    "median_residual": [
+      -3.657266153940908,
+      0.361026042256281
+    ]
+  },
+  "potential": {
+    "perfect_global_upper": 0.04677139789593028,
+    "perfect_segment_upper": 4.772591622033702,
+    "median_shift": -2.3238401708798353,
+    "clipped_in_sample_mae": 4.496424420927449,
+    "segment_gain": 0.2761672011062535,
+    "global_gain": 0.002706438570841284
+  },
+  "selection": {
+    "archived_rows": 98,
+    "dimensions": 11,
+    "rows_n40_five_folds": 28,
+    "rows_same_residual_sign_five": 1,
+    "rows_same_y_sign_five": 10
+  },
+  "seconds": 0.8236043000360951
+}

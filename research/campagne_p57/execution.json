@@ -1,0 +1,56 @@
+{
+  "seconds": 895.0266133000259,
+  "status": [
+    [
+      "random",
+      1,
+      "complete"
+    ],
+    [
+      "random",
+      2,
+      "complete"
+    ],
+    [
+      "random",
+      3,
+      "complete"
+    ],
+    [
+      "random",
+      4,
+      "complete"
+    ],
+    [
+      "random",
+      5,
+      "complete"
+    ],
+    [
+      "group",
+      1,
+      "complete"
+    ],
+    [
+      "group",
+      2,
+      "complete"
+    ],
+    [
+      "group",
+      3,
+      "complete"
+    ],
+    [
+      "group",
+      4,
+      "complete"
+    ],
+    [
+      "group",
+      5,
+      "complete"
+    ]
+  ],
+  "worker_budget": 1120
+}

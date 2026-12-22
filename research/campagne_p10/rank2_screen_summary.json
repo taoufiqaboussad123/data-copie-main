@@ -1,0 +1,70 @@
+{
+  "experiment": "rank2 covariate-adjusted model-year residual factorization",
+  "rank0_reference": "P9 lambda=1 frozen OOF predictions, parity verified on folds 1 and 2",
+  "fold_scores": [
+    {
+      "fold": 1,
+      "n": 1000,
+      "mae_rank0": 3.308140044156534,
+      "mae_rank2": 3.2337841865730197,
+      "gain_rank2": 0.07435585758351415
+    },
+    {
+      "fold": 2,
+      "n": 1000,
+      "mae_rank0": 3.1545089013504457,
+      "mae_rank2": 3.137549970728792,
+      "gain_rank2": 0.016958930621653767
+    }
+  ],
+  "mae_rank0": 3.2313244727534896,
+  "mae_rank2": 3.185667078650906,
+  "gain_rank2": 0.04565739410258374,
+  "paired_mean_loss_change_rank2_minus_rank0": -0.045657394102584056,
+  "auxiliary_fold_metrics": [
+    {
+      "fold": 1,
+      "n": 1000,
+      "mae_log_net": NaN,
+      "rmse_log_net": NaN,
+      "correlation_log_net": NaN,
+      "n_absent_cells": 217,
+      "n_rare_cells": 643,
+      "n_frequent_cells": 140,
+      "median_cell_count": 2.0,
+      "mae_log_net_absent": NaN,
+      "mae_log_net_rare_1_4": NaN,
+      "mae_log_net_frequent_5plus": NaN
+    },
+    {
+      "fold": 2,
+      "n": 1000,
+      "mae_log_net": NaN,
+      "rmse_log_net": NaN,
+      "correlation_log_net": NaN,
+      "n_absent_cells": 241,
+      "n_rare_cells": 620,
+      "n_frequent_cells": 139,
+      "median_cell_count": 2.0,
+      "mae_log_net_absent": NaN,
+      "mae_log_net_rare_1_4": NaN,
+      "mae_log_net_frequent_5plus": NaN
+    }
+  ],
+  "als": {
+    "iterations": 24,
+    "lambda_model": 1.5,
+    "lambda_year": 1.5,
+    "lambda_temporal": 3.0
+  },
+  "development_seed": 947123,
+  "folds": [
+    1,
+    2
+  ],
+  "reserved_splits_used": [],
+  "external_data": false,
+  "pretrained_model": false,
+  "submission_modified": false,
+  "elapsed_seconds": 123.0218176000053
+}

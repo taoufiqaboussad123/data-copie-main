@@ -1,0 +1,2416 @@
+[
+  {
+    "seed": 42,
+    "reference_segmented_model": {
+      "oof_mae": 3.438909499543613,
+      "fold_mae": [
+        3.1922,
+        3.4818,
+        3.5978,
+        3.5597,
+        3.3631
+      ],
+      "fold_std": 0.16454176573069584
+    },
+    "n_messages_proxy_model": {
+      "oof_mae": 3.4350541777708363,
+      "fold_mae": [
+        3.1691,
+        3.4264,
+        3.5462,
+        3.6416,
+        3.392
+      ],
+      "fold_std": 0.17865069280970733
+    },
+    "same_fold_gain": 0.0038553217727765876,
+    "aux_log_count_validation": [
+      {
+        "fold": 1,
+        "observed_n": 910,
+        "log_mae": 0.5735947709918529,
+        "log_correlation": 0.44181976563540276
+      },
+      {
+        "fold": 2,
+        "observed_n": 903,
+        "log_mae": 0.589293236227851,
+        "log_correlation": 0.461317821956994
+      },
+      {
+        "fold": 3,
+        "observed_n": 894,
+        "log_mae": 0.6203608538831704,
+        "log_correlation": 0.4629470147703553
+      },
+      {
+        "fold": 4,
+        "observed_n": 882,
+        "log_mae": 0.6060494121444427,
+        "log_correlation": 0.4939593664371434
+      },
+      {
+        "fold": 5,
+        "observed_n": 897,
+        "log_mae": 0.6149624740068936,
+        "log_correlation": 0.4251729807784584
+      }
+    ],
+    "negotiable_error_analysis": [
+      {
+        "model": "reference",
+        "n_negotiable": 3794,
+        "top_decile_threshold": 8.815481813595643,
+        "top_decile_n": 380,
+        "top_decile_mae": 12.757328330929662,
+        "other_negotiable_mae": 2.9064038465040403,
+        "top_error_profiles": [
+          {
+            "feature": "price_mad",
+            "top_error_median": 56000.0,
+            "other_median": 113500.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "reg_year",
+            "top_error_median": 2008.0,
+            "other_median": 2014.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "km",
+            "top_error_median": 101250.0,
+            "other_median": 54000.0,
+            "top_error_missing_rate": 0.4105263157894737,
+            "other_missing_rate": 0.14001171646162858
+          },
+          {
+            "feature": "engine_l",
+            "top_error_median": 2.0,
+            "other_median": 1.8,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "fiscal_power",
+            "top_error_median": 11.0,
+            "other_median": 10.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_n_ads",
+            "top_error_median": 2.0,
+            "other_median": 2.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_since_months",
+            "top_error_median": 53.0,
+            "other_median": 53.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "n_photos",
+            "top_error_median": 4.0,
+            "other_median": 4.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "title_length",
+            "top_error_median": 38.0,
+            "other_median": 38.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "desc_length",
+            "top_error_median": 61.0,
+            "other_median": 56.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lat",
+            "top_error_median": 33.9755,
+            "other_median": 33.897,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lon",
+            "top_error_median": -6.8375,
+            "other_median": -6.867,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          }
+        ],
+        "worst_supported_groups": [
+          {
+            "feature": "model",
+            "group": "Astra",
+            "n": 54,
+            "mae": 5.639080737084679,
+            "median_abs_error": 4.418481852800982
+          },
+          {
+            "feature": "make",
+            "group": "Land Rover",
+            "n": 136,
+            "mae": 4.868076182664937,
+            "median_abs_error": 3.384567381946419
+          },
+          {
+            "feature": "body_type",
+            "group": "Convertible",
+            "n": 162,
+            "mae": 4.814209681707539,
+            "median_abs_error": 3.6185380525477115
+          },
+          {
+            "feature": "city",
+            "group": "F\u00e8s",
+            "n": 254,
+            "mae": 4.8126315296274065,
+            "median_abs_error": 3.5958714416995354
+          },
+          {
+            "feature": "city",
+            "group": "Marrakech",
+            "n": 406,
+            "mae": 4.787567462917071,
+            "median_abs_error": 3.365599487622536
+          },
+          {
+            "feature": "body_type",
+            "group": "Estate",
+            "n": 206,
+            "mae": 4.781979740237208,
+            "median_abs_error": 3.2579192795453427
+          },
+          {
+            "feature": "model",
+            "group": "Fiesta",
+            "n": 73,
+            "mae": 4.566705958913004,
+            "median_abs_error": 3.915891554142071
+          },
+          {
+            "feature": "city",
+            "group": "T\u00e9touan",
+            "n": 198,
+            "mae": 4.46850699535716,
+            "median_abs_error": 2.9748671689617066
+          },
+          {
+            "feature": "make",
+            "group": "BMW",
+            "n": 208,
+            "mae": 4.458573427248724,
+            "median_abs_error": 3.4534820993508175
+          },
+          {
+            "feature": "make",
+            "group": "Audi",
+            "n": 320,
+            "mae": 4.3693634753766695,
+            "median_abs_error": 2.842257362310574
+          },
+          {
+            "feature": "make",
+            "group": "Porsche",
+            "n": 58,
+            "mae": 4.301931568207298,
+            "median_abs_error": 2.7828489929573244
+          },
+          {
+            "feature": "make",
+            "group": "Volvo",
+            "n": 142,
+            "mae": 4.259149552075887,
+            "median_abs_error": 2.994904983179792
+          },
+          {
+            "feature": "model",
+            "group": "X5",
+            "n": 60,
+            "mae": 4.249865835118695,
+            "median_abs_error": 3.5028381860841327
+          },
+          {
+            "feature": "city",
+            "group": "Rabat",
+            "n": 563,
+            "mae": 4.240261421881413,
+            "median_abs_error": 3.2683311502765773
+          },
+          {
+            "feature": "service_history",
+            "group": "non",
+            "n": 662,
+            "mae": 4.228084270682963,
+            "median_abs_error": 3.1512980256031105
+          },
+          {
+            "feature": "make",
+            "group": "Honda",
+            "n": 87,
+            "mae": 4.220716840216069,
+            "median_abs_error": 3.248687635930284
+          },
+          {
+            "feature": "make",
+            "group": "Renault",
+            "n": 106,
+            "mae": 4.208471718056222,
+            "median_abs_error": 3.0539205538372585
+          },
+          {
+            "feature": "model",
+            "group": "Focus",
+            "n": 68,
+            "mae": 4.205562142077159,
+            "median_abs_error": 3.472609759819139
+          },
+          {
+            "feature": "city",
+            "group": "Agadir",
+            "n": 272,
+            "mae": 4.203751883314794,
+            "median_abs_error": 3.1787136505319245
+          },
+          {
+            "feature": "model",
+            "group": "Mondeo",
+            "n": 53,
+            "mae": 4.156789763124647,
+            "median_abs_error": 3.4849604509255636
+          },
+          {
+            "feature": "make",
+            "group": "Peugeot",
+            "n": 154,
+            "mae": 4.128433508869663,
+            "median_abs_error": 3.220144229672272
+          },
+          {
+            "feature": "body_type",
+            "group": "Saloon",
+            "n": 286,
+            "mae": 4.112536812763956,
+            "median_abs_error": 2.9049177603571215
+          },
+          {
+            "feature": "service_history",
+            "group": "__NA__",
+            "n": 1281,
+            "mae": 4.108688411037027,
+            "median_abs_error": 2.9753758703505646
+          },
+          {
+            "feature": "make",
+            "group": "Mazda",
+            "n": 90,
+            "mae": 4.108152793694793,
+            "median_abs_error": 3.150555317042831
+          },
+          {
+            "feature": "origin",
+            "group": "Import\u00e9e neuve",
+            "n": 338,
+            "mae": 4.061432058825282,
+            "median_abs_error": 2.988745704994228
+          }
+        ]
+      },
+      {
+        "model": "n_messages proxy",
+        "n_negotiable": 3794,
+        "top_decile_threshold": 8.937291211102389,
+        "top_decile_n": 380,
+        "top_decile_mae": 12.65138681932682,
+        "other_negotiable_mae": 2.9125494720298746,
+        "top_error_profiles": [
+          {
+            "feature": "price_mad",
+            "top_error_median": 56750.0,
+            "other_median": 113000.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "reg_year",
+            "top_error_median": 2008.0,
+            "other_median": 2014.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "km",
+            "top_error_median": 97000.0,
+            "other_median": 54500.0,
+            "top_error_missing_rate": 0.39210526315789473,
+            "other_missing_rate": 0.14206209724663152
+          },
+          {
+            "feature": "engine_l",
+            "top_error_median": 2.0,
+            "other_median": 1.8,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "fiscal_power",
+            "top_error_median": 11.0,
+            "other_median": 10.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_n_ads",
+            "top_error_median": 2.0,
+            "other_median": 2.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_since_months",
+            "top_error_median": 53.0,
+            "other_median": 53.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "n_photos",
+            "top_error_median": 4.0,
+            "other_median": 4.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "title_length",
+            "top_error_median": 38.0,
+            "other_median": 38.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "desc_length",
+            "top_error_median": 61.0,
+            "other_median": 56.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lat",
+            "top_error_median": 33.9315,
+            "other_median": 33.902,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lon",
+            "top_error_median": -6.856,
+            "other_median": -6.863,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          }
+        ],
+        "worst_supported_groups": [
+          {
+            "feature": "model",
+            "group": "Astra",
+            "n": 54,
+            "mae": 5.885855405482362,
+            "median_abs_error": 4.00013054947606
+          },
+          {
+            "feature": "city",
+            "group": "Marrakech",
+            "n": 406,
+            "mae": 4.898313502413665,
+            "median_abs_error": 3.6735114093641013
+          },
+          {
+            "feature": "body_type",
+            "group": "Convertible",
+            "n": 162,
+            "mae": 4.792463112767418,
+            "median_abs_error": 3.75662406504717
+          },
+          {
+            "feature": "city",
+            "group": "F\u00e8s",
+            "n": 254,
+            "mae": 4.779068841938827,
+            "median_abs_error": 3.5505375595796185
+          },
+          {
+            "feature": "body_type",
+            "group": "Estate",
+            "n": 206,
+            "mae": 4.771361475191812,
+            "median_abs_error": 3.3889284438636675
+          },
+          {
+            "feature": "make",
+            "group": "Land Rover",
+            "n": 136,
+            "mae": 4.713026969039821,
+            "median_abs_error": 3.5046454818681667
+          },
+          {
+            "feature": "make",
+            "group": "BMW",
+            "n": 208,
+            "mae": 4.487051194669383,
+            "median_abs_error": 3.6782995644625474
+          },
+          {
+            "feature": "city",
+            "group": "T\u00e9touan",
+            "n": 198,
+            "mae": 4.439262696343916,
+            "median_abs_error": 3.2813115257148864
+          },
+          {
+            "feature": "make",
+            "group": "Renault",
+            "n": 106,
+            "mae": 4.372264564701313,
+            "median_abs_error": 2.9795871968647676
+          },
+          {
+            "feature": "make",
+            "group": "Audi",
+            "n": 320,
+            "mae": 4.306250212419508,
+            "median_abs_error": 3.0495684375796626
+          },
+          {
+            "feature": "model",
+            "group": "Fiesta",
+            "n": 73,
+            "mae": 4.26480054895934,
+            "median_abs_error": 3.7033915767442007
+          },
+          {
+            "feature": "service_history",
+            "group": "non",
+            "n": 662,
+            "mae": 4.242671578870575,
+            "median_abs_error": 3.2947715161736353
+          },
+          {
+            "feature": "make",
+            "group": "Volvo",
+            "n": 142,
+            "mae": 4.231848088759327,
+            "median_abs_error": 2.9861715364060073
+          },
+          {
+            "feature": "city",
+            "group": "Rabat",
+            "n": 563,
+            "mae": 4.206666187009649,
+            "median_abs_error": 3.4726847712595963
+          },
+          {
+            "feature": "make",
+            "group": "Mazda",
+            "n": 90,
+            "mae": 4.19793801392353,
+            "median_abs_error": 3.1742014709935087
+          },
+          {
+            "feature": "make",
+            "group": "Honda",
+            "n": 87,
+            "mae": 4.191406184624998,
+            "median_abs_error": 2.9245064952699398
+          },
+          {
+            "feature": "origin",
+            "group": "Import\u00e9e neuve",
+            "n": 338,
+            "mae": 4.162052755643714,
+            "median_abs_error": 3.188731442688459
+          },
+          {
+            "feature": "city",
+            "group": "Agadir",
+            "n": 272,
+            "mae": 4.142651033299296,
+            "median_abs_error": 3.1158702712563713
+          },
+          {
+            "feature": "service_history",
+            "group": "__NA__",
+            "n": 1281,
+            "mae": 4.1249626904592445,
+            "median_abs_error": 3.06675321744786
+          },
+          {
+            "feature": "model",
+            "group": "X5",
+            "n": 60,
+            "mae": 4.120903329190686,
+            "median_abs_error": 2.8200717356594547
+          },
+          {
+            "feature": "model",
+            "group": "Focus",
+            "n": 68,
+            "mae": 4.102672165878981,
+            "median_abs_error": 3.4134288956783236
+          },
+          {
+            "feature": "body_type",
+            "group": "Coupe",
+            "n": 184,
+            "mae": 4.096292774834326,
+            "median_abs_error": 2.7591782412653982
+          },
+          {
+            "feature": "body_type",
+            "group": "Saloon",
+            "n": 286,
+            "mae": 4.086586117969797,
+            "median_abs_error": 2.811412716080129
+          },
+          {
+            "feature": "model",
+            "group": "Mondeo",
+            "n": 53,
+            "mae": 4.077627443327677,
+            "median_abs_error": 3.4744423165179783
+          },
+          {
+            "feature": "make",
+            "group": "Toyota",
+            "n": 168,
+            "mae": 4.069523711570547,
+            "median_abs_error": 2.5883024015849454
+          }
+        ]
+      }
+    ],
+    "seconds": 64.05
+  },
+  {
+    "seed": 2025,
+    "reference_segmented_model": {
+      "oof_mae": 3.4494883316217138,
+      "fold_mae": [
+        3.6697,
+        3.2768,
+        3.3654,
+        3.5578,
+        3.3778
+      ],
+      "fold_std": 0.1599085151484951
+    },
+    "n_messages_proxy_model": {
+      "oof_mae": 3.419353914000737,
+      "fold_mae": [
+        3.6334,
+        3.2963,
+        3.3357,
+        3.5245,
+        3.3069
+      ],
+      "fold_std": 0.15139141164902042
+    },
+    "same_fold_gain": 0.030134417620976794,
+    "aux_log_count_validation": [
+      {
+        "fold": 1,
+        "observed_n": 886,
+        "log_mae": 0.6103062260947313,
+        "log_correlation": 0.4600370503657182
+      },
+      {
+        "fold": 2,
+        "observed_n": 904,
+        "log_mae": 0.5838588538552867,
+        "log_correlation": 0.44888104391185274
+      },
+      {
+        "fold": 3,
+        "observed_n": 894,
+        "log_mae": 0.6199117404439347,
+        "log_correlation": 0.42493141709812093
+      },
+      {
+        "fold": 4,
+        "observed_n": 902,
+        "log_mae": 0.5945452629475666,
+        "log_correlation": 0.49277224601599334
+      },
+      {
+        "fold": 5,
+        "observed_n": 900,
+        "log_mae": 0.5880020831591087,
+        "log_correlation": 0.47619764515314533
+      }
+    ],
+    "negotiable_error_analysis": [
+      {
+        "model": "reference",
+        "n_negotiable": 3794,
+        "top_decile_threshold": 9.061143256809093,
+        "top_decile_n": 380,
+        "top_decile_mae": 12.863032942968621,
+        "other_negotiable_mae": 2.9101315582251006,
+        "top_error_profiles": [
+          {
+            "feature": "price_mad",
+            "top_error_median": 52000.0,
+            "other_median": 113500.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "reg_year",
+            "top_error_median": 2008.0,
+            "other_median": 2014.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "km",
+            "top_error_median": 107500.0,
+            "other_median": 54000.0,
+            "top_error_missing_rate": 0.41842105263157897,
+            "other_missing_rate": 0.13913298183948447
+          },
+          {
+            "feature": "engine_l",
+            "top_error_median": 2.0,
+            "other_median": 1.8,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "fiscal_power",
+            "top_error_median": 11.0,
+            "other_median": 10.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_n_ads",
+            "top_error_median": 2.0,
+            "other_median": 2.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_since_months",
+            "top_error_median": 55.0,
+            "other_median": 53.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "n_photos",
+            "top_error_median": 4.0,
+            "other_median": 4.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "title_length",
+            "top_error_median": 38.0,
+            "other_median": 38.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "desc_length",
+            "top_error_median": 60.0,
+            "other_median": 56.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lat",
+            "top_error_median": 33.9515,
+            "other_median": 33.9015,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lon",
+            "top_error_median": -6.854,
+            "other_median": -6.864,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          }
+        ],
+        "worst_supported_groups": [
+          {
+            "feature": "model",
+            "group": "Astra",
+            "n": 54,
+            "mae": 6.031604663671864,
+            "median_abs_error": 3.869108458308261
+          },
+          {
+            "feature": "body_type",
+            "group": "Estate",
+            "n": 206,
+            "mae": 4.858740640414063,
+            "median_abs_error": 3.0193144755749977
+          },
+          {
+            "feature": "city",
+            "group": "Marrakech",
+            "n": 406,
+            "mae": 4.85160098670081,
+            "median_abs_error": 3.5391680564688466
+          },
+          {
+            "feature": "body_type",
+            "group": "Convertible",
+            "n": 162,
+            "mae": 4.776196959800839,
+            "median_abs_error": 3.2604390983591776
+          },
+          {
+            "feature": "make",
+            "group": "Land Rover",
+            "n": 136,
+            "mae": 4.7099845265744475,
+            "median_abs_error": 3.5736610616045845
+          },
+          {
+            "feature": "city",
+            "group": "F\u00e8s",
+            "n": 254,
+            "mae": 4.4930194605283695,
+            "median_abs_error": 3.0841161619760546
+          },
+          {
+            "feature": "city",
+            "group": "T\u00e9touan",
+            "n": 198,
+            "mae": 4.483949962837442,
+            "median_abs_error": 2.9120371904605236
+          },
+          {
+            "feature": "model",
+            "group": "Mondeo",
+            "n": 53,
+            "mae": 4.479632832079198,
+            "median_abs_error": 3.8087081637828444
+          },
+          {
+            "feature": "make",
+            "group": "Audi",
+            "n": 320,
+            "mae": 4.4570455405169245,
+            "median_abs_error": 2.8298796171005787
+          },
+          {
+            "feature": "model",
+            "group": "Fiesta",
+            "n": 73,
+            "mae": 4.440834119068241,
+            "median_abs_error": 3.3358535711933435
+          },
+          {
+            "feature": "model",
+            "group": "Focus",
+            "n": 68,
+            "mae": 4.384035363498979,
+            "median_abs_error": 3.5965759439131557
+          },
+          {
+            "feature": "make",
+            "group": "Renault",
+            "n": 106,
+            "mae": 4.347235349285,
+            "median_abs_error": 3.168646669199373
+          },
+          {
+            "feature": "make",
+            "group": "Porsche",
+            "n": 58,
+            "mae": 4.336440758745931,
+            "median_abs_error": 3.165668346883639
+          },
+          {
+            "feature": "city",
+            "group": "Rabat",
+            "n": 563,
+            "mae": 4.3360500001026265,
+            "median_abs_error": 3.3849238788576677
+          },
+          {
+            "feature": "body_type",
+            "group": "Saloon",
+            "n": 286,
+            "mae": 4.29541083080934,
+            "median_abs_error": 3.0412506429352533
+          },
+          {
+            "feature": "service_history",
+            "group": "non",
+            "n": 662,
+            "mae": 4.267140269154572,
+            "median_abs_error": 3.049979032594877
+          },
+          {
+            "feature": "make",
+            "group": "Honda",
+            "n": 87,
+            "mae": 4.247276490845045,
+            "median_abs_error": 3.3056704505850263
+          },
+          {
+            "feature": "make",
+            "group": "Mazda",
+            "n": 90,
+            "mae": 4.2148068088737185,
+            "median_abs_error": 3.182319683679206
+          },
+          {
+            "feature": "make",
+            "group": "BMW",
+            "n": 208,
+            "mae": 4.205709290104354,
+            "median_abs_error": 3.277049570358309
+          },
+          {
+            "feature": "make",
+            "group": "Volvo",
+            "n": 142,
+            "mae": 4.155979114200943,
+            "median_abs_error": 2.886535182054918
+          },
+          {
+            "feature": "city",
+            "group": "Agadir",
+            "n": 272,
+            "mae": 4.148065174908191,
+            "median_abs_error": 2.93835775072486
+          },
+          {
+            "feature": "body_type",
+            "group": "Coupe",
+            "n": 184,
+            "mae": 4.118881000874699,
+            "median_abs_error": 2.896744167901635
+          },
+          {
+            "feature": "fuel",
+            "group": "Petrol",
+            "n": 1722,
+            "mae": 4.084881561276489,
+            "median_abs_error": 2.9102574023760113
+          },
+          {
+            "feature": "make",
+            "group": "Toyota",
+            "n": 168,
+            "mae": 4.071096105859712,
+            "median_abs_error": 2.6014128908775875
+          },
+          {
+            "feature": "service_history",
+            "group": "__NA__",
+            "n": 1281,
+            "mae": 4.070629891649768,
+            "median_abs_error": 2.9450678589495656
+          }
+        ]
+      },
+      {
+        "model": "n_messages proxy",
+        "n_negotiable": 3794,
+        "top_decile_threshold": 9.135656706817015,
+        "top_decile_n": 380,
+        "top_decile_mae": 12.818102244611758,
+        "other_negotiable_mae": 2.8709990383864143,
+        "top_error_profiles": [
+          {
+            "feature": "price_mad",
+            "top_error_median": 57000.0,
+            "other_median": 113500.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "reg_year",
+            "top_error_median": 2008.0,
+            "other_median": 2014.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "km",
+            "top_error_median": 101500.0,
+            "other_median": 54500.0,
+            "top_error_missing_rate": 0.4236842105263158,
+            "other_missing_rate": 0.13854715875805507
+          },
+          {
+            "feature": "engine_l",
+            "top_error_median": 2.0,
+            "other_median": 1.8,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "fiscal_power",
+            "top_error_median": 11.0,
+            "other_median": 10.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_n_ads",
+            "top_error_median": 2.0,
+            "other_median": 2.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_since_months",
+            "top_error_median": 54.5,
+            "other_median": 53.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "n_photos",
+            "top_error_median": 4.0,
+            "other_median": 4.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "title_length",
+            "top_error_median": 38.0,
+            "other_median": 38.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "desc_length",
+            "top_error_median": 61.5,
+            "other_median": 56.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lat",
+            "top_error_median": 33.9555,
+            "other_median": 33.902,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lon",
+            "top_error_median": -6.853,
+            "other_median": -6.864,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          }
+        ],
+        "worst_supported_groups": [
+          {
+            "feature": "model",
+            "group": "Astra",
+            "n": 54,
+            "mae": 5.826620739989323,
+            "median_abs_error": 4.324092522312105
+          },
+          {
+            "feature": "body_type",
+            "group": "Estate",
+            "n": 206,
+            "mae": 4.8417038067577005,
+            "median_abs_error": 3.219836359604087
+          },
+          {
+            "feature": "city",
+            "group": "Marrakech",
+            "n": 406,
+            "mae": 4.803694928337103,
+            "median_abs_error": 3.528243144427593
+          },
+          {
+            "feature": "body_type",
+            "group": "Convertible",
+            "n": 162,
+            "mae": 4.769069299262772,
+            "median_abs_error": 3.907798223298377
+          },
+          {
+            "feature": "city",
+            "group": "F\u00e8s",
+            "n": 254,
+            "mae": 4.715504301534597,
+            "median_abs_error": 3.454564118989575
+          },
+          {
+            "feature": "make",
+            "group": "Land Rover",
+            "n": 136,
+            "mae": 4.676749454140203,
+            "median_abs_error": 3.7755941085630464
+          },
+          {
+            "feature": "city",
+            "group": "T\u00e9touan",
+            "n": 198,
+            "mae": 4.450967027413317,
+            "median_abs_error": 2.856643883716367
+          },
+          {
+            "feature": "make",
+            "group": "Audi",
+            "n": 320,
+            "mae": 4.428448675580789,
+            "median_abs_error": 2.99831120915148
+          },
+          {
+            "feature": "make",
+            "group": "BMW",
+            "n": 208,
+            "mae": 4.348407398395496,
+            "median_abs_error": 3.1905133662415617
+          },
+          {
+            "feature": "make",
+            "group": "Honda",
+            "n": 87,
+            "mae": 4.308390996947241,
+            "median_abs_error": 3.3883538195729983
+          },
+          {
+            "feature": "make",
+            "group": "Volvo",
+            "n": 142,
+            "mae": 4.255905025917177,
+            "median_abs_error": 2.789959356573739
+          },
+          {
+            "feature": "service_history",
+            "group": "non",
+            "n": 662,
+            "mae": 4.2470621245449385,
+            "median_abs_error": 3.201518334753773
+          },
+          {
+            "feature": "city",
+            "group": "Rabat",
+            "n": 563,
+            "mae": 4.225701974403402,
+            "median_abs_error": 3.354936193746668
+          },
+          {
+            "feature": "make",
+            "group": "Mazda",
+            "n": 90,
+            "mae": 4.22027204828642,
+            "median_abs_error": 2.6861932068276566
+          },
+          {
+            "feature": "make",
+            "group": "Renault",
+            "n": 106,
+            "mae": 4.218387940068312,
+            "median_abs_error": 2.9053380018003327
+          },
+          {
+            "feature": "body_type",
+            "group": "Coupe",
+            "n": 184,
+            "mae": 4.178904440009359,
+            "median_abs_error": 2.534998361259931
+          },
+          {
+            "feature": "city",
+            "group": "Agadir",
+            "n": 272,
+            "mae": 4.158841452279298,
+            "median_abs_error": 3.0945559756115735
+          },
+          {
+            "feature": "make",
+            "group": "Porsche",
+            "n": 58,
+            "mae": 4.155131469246276,
+            "median_abs_error": 2.896089370129941
+          },
+          {
+            "feature": "body_type",
+            "group": "Saloon",
+            "n": 286,
+            "mae": 4.151855951717997,
+            "median_abs_error": 2.9006036123335104
+          },
+          {
+            "feature": "model",
+            "group": "Mondeo",
+            "n": 53,
+            "mae": 4.124674530575074,
+            "median_abs_error": 3.5142633217297714
+          },
+          {
+            "feature": "model",
+            "group": "Focus",
+            "n": 68,
+            "mae": 4.123622588412612,
+            "median_abs_error": 3.690212697564024
+          },
+          {
+            "feature": "model",
+            "group": "Fiesta",
+            "n": 73,
+            "mae": 4.105697335580886,
+            "median_abs_error": 3.1886246386444372
+          },
+          {
+            "feature": "service_history",
+            "group": "__NA__",
+            "n": 1281,
+            "mae": 4.10307813102612,
+            "median_abs_error": 2.9999727507331624
+          },
+          {
+            "feature": "model",
+            "group": "X5",
+            "n": 60,
+            "mae": 4.100102000439363,
+            "median_abs_error": 3.2798680896911785
+          },
+          {
+            "feature": "origin",
+            "group": "Import\u00e9e neuve",
+            "n": 338,
+            "mae": 4.065662982998091,
+            "median_abs_error": 2.9478441190086437
+          }
+        ]
+      }
+    ],
+    "seconds": 73.98
+  },
+  {
+    "seed": 2026,
+    "validation": "KFold seed 2026",
+    "reference_segmented_model": {
+      "oof_mae": 3.4427558204169078,
+      "fold_mae": [
+        3.349,
+        3.3848,
+        3.3551,
+        3.4195,
+        3.7053
+      ],
+      "fold_std": 0.1494377649120188
+    },
+    "n_messages_proxy_model": {
+      "oof_mae": 3.4128032371041934,
+      "fold_mae": [
+        3.3429,
+        3.3773,
+        3.3146,
+        3.3835,
+        3.6458
+      ],
+      "fold_std": 0.13316014989129946
+    },
+    "same_fold_gain": 0.02995258331271433,
+    "aux_log_count_validation": [
+      {
+        "fold": 1,
+        "observed_n": 896,
+        "log_mae": 0.5925150091884985,
+        "log_correlation": 0.4299021340344167
+      },
+      {
+        "fold": 2,
+        "observed_n": 902,
+        "log_mae": 0.6114318129215228,
+        "log_correlation": 0.49700634005748484
+      },
+      {
+        "fold": 3,
+        "observed_n": 895,
+        "log_mae": 0.5717867968824416,
+        "log_correlation": 0.48890685209837365
+      },
+      {
+        "fold": 4,
+        "observed_n": 906,
+        "log_mae": 0.5954117471086721,
+        "log_correlation": 0.425719700427454
+      },
+      {
+        "fold": 5,
+        "observed_n": 887,
+        "log_mae": 0.6248176745425514,
+        "log_correlation": 0.46110754256920183
+      }
+    ],
+    "negotiable_error_analysis": [
+      {
+        "model": "reference",
+        "n_negotiable": 3794,
+        "top_decile_threshold": 9.117027276746256,
+        "top_decile_n": 380,
+        "top_decile_mae": 12.983342439757802,
+        "other_negotiable_mae": 2.8868801918501967,
+        "top_error_profiles": [
+          {
+            "feature": "price_mad",
+            "top_error_median": 56250.0,
+            "other_median": 113500.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "reg_year",
+            "top_error_median": 2008.0,
+            "other_median": 2014.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "km",
+            "top_error_median": 101500.0,
+            "other_median": 54000.0,
+            "top_error_missing_rate": 0.4342105263157895,
+            "other_missing_rate": 0.13737551259519626
+          },
+          {
+            "feature": "engine_l",
+            "top_error_median": 2.0,
+            "other_median": 1.8,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "fiscal_power",
+            "top_error_median": 11.0,
+            "other_median": 10.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_n_ads",
+            "top_error_median": 2.0,
+            "other_median": 2.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_since_months",
+            "top_error_median": 52.5,
+            "other_median": 53.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "n_photos",
+            "top_error_median": 4.0,
+            "other_median": 4.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "title_length",
+            "top_error_median": 39.0,
+            "other_median": 38.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "desc_length",
+            "top_error_median": 60.5,
+            "other_median": 56.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lat",
+            "top_error_median": 33.957,
+            "other_median": 33.9015,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lon",
+            "top_error_median": -6.8629999999999995,
+            "other_median": -6.862500000000001,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          }
+        ],
+        "worst_supported_groups": [
+          {
+            "feature": "model",
+            "group": "Astra",
+            "n": 54,
+            "mae": 5.711735997455661,
+            "median_abs_error": 4.4350734637668126
+          },
+          {
+            "feature": "city",
+            "group": "Marrakech",
+            "n": 406,
+            "mae": 4.932632097945942,
+            "median_abs_error": 3.6251388907579214
+          },
+          {
+            "feature": "make",
+            "group": "Land Rover",
+            "n": 136,
+            "mae": 4.801833230082104,
+            "median_abs_error": 3.220551707703907
+          },
+          {
+            "feature": "body_type",
+            "group": "Convertible",
+            "n": 162,
+            "mae": 4.780407084721712,
+            "median_abs_error": 3.85970987995761
+          },
+          {
+            "feature": "body_type",
+            "group": "Estate",
+            "n": 206,
+            "mae": 4.72622565315285,
+            "median_abs_error": 2.9078159269294477
+          },
+          {
+            "feature": "city",
+            "group": "T\u00e9touan",
+            "n": 198,
+            "mae": 4.61153134988222,
+            "median_abs_error": 2.892066807070471
+          },
+          {
+            "feature": "city",
+            "group": "F\u00e8s",
+            "n": 254,
+            "mae": 4.554631312211227,
+            "median_abs_error": 3.2437507082454466
+          },
+          {
+            "feature": "make",
+            "group": "Porsche",
+            "n": 58,
+            "mae": 4.534996280691039,
+            "median_abs_error": 3.276976602911326
+          },
+          {
+            "feature": "model",
+            "group": "Fiesta",
+            "n": 73,
+            "mae": 4.494355877471908,
+            "median_abs_error": 3.7816344737630905
+          },
+          {
+            "feature": "model",
+            "group": "Focus",
+            "n": 68,
+            "mae": 4.44956786925751,
+            "median_abs_error": 3.6795361893638403
+          },
+          {
+            "feature": "make",
+            "group": "Audi",
+            "n": 320,
+            "mae": 4.409292424350534,
+            "median_abs_error": 2.78205532500699
+          },
+          {
+            "feature": "make",
+            "group": "BMW",
+            "n": 208,
+            "mae": 4.4077233939525255,
+            "median_abs_error": 3.033901170937513
+          },
+          {
+            "feature": "city",
+            "group": "Rabat",
+            "n": 563,
+            "mae": 4.305186527152949,
+            "median_abs_error": 3.2301091057947424
+          },
+          {
+            "feature": "make",
+            "group": "Honda",
+            "n": 87,
+            "mae": 4.281006262313355,
+            "median_abs_error": 3.6985263887276005
+          },
+          {
+            "feature": "service_history",
+            "group": "non",
+            "n": 662,
+            "mae": 4.264090759578026,
+            "median_abs_error": 3.0829790172166707
+          },
+          {
+            "feature": "model",
+            "group": "Mondeo",
+            "n": 53,
+            "mae": 4.235960199179344,
+            "median_abs_error": 2.9889151926386286
+          },
+          {
+            "feature": "make",
+            "group": "Mazda",
+            "n": 90,
+            "mae": 4.216350920941203,
+            "median_abs_error": 2.94630351247885
+          },
+          {
+            "feature": "body_type",
+            "group": "Coupe",
+            "n": 184,
+            "mae": 4.1999965857212604,
+            "median_abs_error": 2.467346618822244
+          },
+          {
+            "feature": "city",
+            "group": "Agadir",
+            "n": 272,
+            "mae": 4.173701892068701,
+            "median_abs_error": 3.2347833395970453
+          },
+          {
+            "feature": "body_type",
+            "group": "Saloon",
+            "n": 286,
+            "mae": 4.166419799264823,
+            "median_abs_error": 2.739776505094138
+          },
+          {
+            "feature": "make",
+            "group": "Toyota",
+            "n": 168,
+            "mae": 4.164792649838243,
+            "median_abs_error": 2.6498312769604118
+          },
+          {
+            "feature": "make",
+            "group": "Volvo",
+            "n": 142,
+            "mae": 4.155548934114629,
+            "median_abs_error": 2.7165040107057425
+          },
+          {
+            "feature": "make",
+            "group": "Peugeot",
+            "n": 154,
+            "mae": 4.151955848415683,
+            "median_abs_error": 3.231186955443266
+          },
+          {
+            "feature": "model",
+            "group": "X5",
+            "n": 60,
+            "mae": 4.148045481290636,
+            "median_abs_error": 2.9966323261376213
+          },
+          {
+            "feature": "make",
+            "group": "Renault",
+            "n": 106,
+            "mae": 4.112437107061507,
+            "median_abs_error": 2.7897002083310816
+          }
+        ]
+      },
+      {
+        "model": "n_messages proxy",
+        "n_negotiable": 3794,
+        "top_decile_threshold": 8.990480421476786,
+        "top_decile_n": 380,
+        "top_decile_mae": 12.8487335420997,
+        "other_negotiable_mae": 2.8579957350682728,
+        "top_error_profiles": [
+          {
+            "feature": "price_mad",
+            "top_error_median": 57250.0,
+            "other_median": 113000.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "reg_year",
+            "top_error_median": 2008.0,
+            "other_median": 2014.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "km",
+            "top_error_median": 99500.0,
+            "other_median": 54000.0,
+            "top_error_missing_rate": 0.42894736842105263,
+            "other_missing_rate": 0.13796133567662566
+          },
+          {
+            "feature": "engine_l",
+            "top_error_median": 2.0,
+            "other_median": 1.8,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "fiscal_power",
+            "top_error_median": 11.0,
+            "other_median": 10.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_n_ads",
+            "top_error_median": 2.0,
+            "other_median": 2.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_since_months",
+            "top_error_median": 52.0,
+            "other_median": 53.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "n_photos",
+            "top_error_median": 4.0,
+            "other_median": 4.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "title_length",
+            "top_error_median": 38.0,
+            "other_median": 38.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "desc_length",
+            "top_error_median": 59.0,
+            "other_median": 56.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lat",
+            "top_error_median": 33.9515,
+            "other_median": 33.9005,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lon",
+            "top_error_median": -6.8605,
+            "other_median": -6.863,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          }
+        ],
+        "worst_supported_groups": [
+          {
+            "feature": "model",
+            "group": "Astra",
+            "n": 54,
+            "mae": 5.667934120555036,
+            "median_abs_error": 4.327611145886069
+          },
+          {
+            "feature": "city",
+            "group": "Marrakech",
+            "n": 406,
+            "mae": 4.858644524255338,
+            "median_abs_error": 3.438835436826352
+          },
+          {
+            "feature": "make",
+            "group": "Land Rover",
+            "n": 136,
+            "mae": 4.840792437296223,
+            "median_abs_error": 3.584897448306248
+          },
+          {
+            "feature": "city",
+            "group": "F\u00e8s",
+            "n": 254,
+            "mae": 4.666683867512008,
+            "median_abs_error": 3.179361977356595
+          },
+          {
+            "feature": "body_type",
+            "group": "Estate",
+            "n": 206,
+            "mae": 4.626724352089925,
+            "median_abs_error": 2.693884706048821
+          },
+          {
+            "feature": "body_type",
+            "group": "Convertible",
+            "n": 162,
+            "mae": 4.549981883722131,
+            "median_abs_error": 3.4041981637120173
+          },
+          {
+            "feature": "city",
+            "group": "T\u00e9touan",
+            "n": 198,
+            "mae": 4.47051497808833,
+            "median_abs_error": 3.123693703935401
+          },
+          {
+            "feature": "make",
+            "group": "BMW",
+            "n": 208,
+            "mae": 4.46133222128828,
+            "median_abs_error": 3.3313213954609457
+          },
+          {
+            "feature": "model",
+            "group": "Fiesta",
+            "n": 73,
+            "mae": 4.3054282107173165,
+            "median_abs_error": 3.760122747919075
+          },
+          {
+            "feature": "make",
+            "group": "Mazda",
+            "n": 90,
+            "mae": 4.276066354080437,
+            "median_abs_error": 3.244919138182509
+          },
+          {
+            "feature": "make",
+            "group": "Audi",
+            "n": 320,
+            "mae": 4.254639916793991,
+            "median_abs_error": 2.7995918294604616
+          },
+          {
+            "feature": "body_type",
+            "group": "Coupe",
+            "n": 184,
+            "mae": 4.249405839736851,
+            "median_abs_error": 2.8570048383640336
+          },
+          {
+            "feature": "service_history",
+            "group": "non",
+            "n": 662,
+            "mae": 4.247157783359823,
+            "median_abs_error": 3.0313033758950585
+          },
+          {
+            "feature": "make",
+            "group": "Volvo",
+            "n": 142,
+            "mae": 4.201833982794082,
+            "median_abs_error": 2.9276178328031928
+          },
+          {
+            "feature": "city",
+            "group": "Rabat",
+            "n": 563,
+            "mae": 4.19475592073206,
+            "median_abs_error": 3.299182495472546
+          },
+          {
+            "feature": "model",
+            "group": "Focus",
+            "n": 68,
+            "mae": 4.165076475251856,
+            "median_abs_error": 3.164269275428654
+          },
+          {
+            "feature": "make",
+            "group": "Renault",
+            "n": 106,
+            "mae": 4.151539592483039,
+            "median_abs_error": 2.7219571547350494
+          },
+          {
+            "feature": "make",
+            "group": "Honda",
+            "n": 87,
+            "mae": 4.145730686842775,
+            "median_abs_error": 3.226076248611481
+          },
+          {
+            "feature": "make",
+            "group": "Porsche",
+            "n": 58,
+            "mae": 4.1444326034481405,
+            "median_abs_error": 2.5519952535240997
+          },
+          {
+            "feature": "city",
+            "group": "Agadir",
+            "n": 272,
+            "mae": 4.093011780589269,
+            "median_abs_error": 2.825767696131077
+          },
+          {
+            "feature": "origin",
+            "group": "Import\u00e9e neuve",
+            "n": 338,
+            "mae": 4.082964909931791,
+            "median_abs_error": 2.7931944391652666
+          },
+          {
+            "feature": "service_history",
+            "group": "__NA__",
+            "n": 1281,
+            "mae": 4.048521973702449,
+            "median_abs_error": 2.957746628821634
+          },
+          {
+            "feature": "model",
+            "group": "X5",
+            "n": 60,
+            "mae": 4.0238560727217845,
+            "median_abs_error": 2.8651501050684622
+          },
+          {
+            "feature": "make",
+            "group": "Toyota",
+            "n": 168,
+            "mae": 4.013975622105808,
+            "median_abs_error": 2.755869535068974
+          },
+          {
+            "feature": "make",
+            "group": "Peugeot",
+            "n": 154,
+            "mae": 4.008404421151005,
+            "median_abs_error": 3.124605351334906
+          }
+        ]
+      }
+    ],
+    "seconds": 108.03
+  },
+  {
+    "seed": 42,
+    "validation": "GroupKFold by seller_id",
+    "reference_segmented_model": {
+      "oof_mae": 3.445717671053116,
+      "fold_mae": [
+        3.591,
+        3.2681,
+        3.4496,
+        3.3184,
+        3.6015
+      ],
+      "fold_std": 0.1525808242422222
+    },
+    "n_messages_proxy_model": {
+      "oof_mae": 3.4706025556403723,
+      "fold_mae": [
+        3.6773,
+        3.329,
+        3.4522,
+        3.3338,
+        3.5607
+      ],
+      "fold_std": 0.1499509283722885
+    },
+    "same_fold_gain": -0.02488488458725646,
+    "aux_log_count_validation": [
+      {
+        "fold": 1,
+        "observed_n": 897,
+        "log_mae": 0.6387126275784378,
+        "log_correlation": 0.44553922356439585
+      },
+      {
+        "fold": 2,
+        "observed_n": 892,
+        "log_mae": 0.5841210940033921,
+        "log_correlation": 0.46683729639899996
+      },
+      {
+        "fold": 3,
+        "observed_n": 909,
+        "log_mae": 0.5973106655767116,
+        "log_correlation": 0.5070555321294036
+      },
+      {
+        "fold": 4,
+        "observed_n": 899,
+        "log_mae": 0.5813207876336907,
+        "log_correlation": 0.48320373171183223
+      },
+      {
+        "fold": 5,
+        "observed_n": 889,
+        "log_mae": 0.5999162324516578,
+        "log_correlation": 0.4154294494200047
+      }
+    ],
+    "negotiable_error_analysis": [
+      {
+        "model": "reference",
+        "n_negotiable": 3794,
+        "top_decile_threshold": 8.880999878377422,
+        "top_decile_n": 380,
+        "top_decile_mae": 12.716315002385281,
+        "other_negotiable_mae": 2.9209398518919665,
+        "top_error_profiles": [
+          {
+            "feature": "price_mad",
+            "top_error_median": 56250.0,
+            "other_median": 113500.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "reg_year",
+            "top_error_median": 2008.0,
+            "other_median": 2014.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "km",
+            "top_error_median": 100750.0,
+            "other_median": 54000.0,
+            "top_error_missing_rate": 0.4263157894736842,
+            "other_missing_rate": 0.13825424721734036
+          },
+          {
+            "feature": "engine_l",
+            "top_error_median": 2.0,
+            "other_median": 1.8,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "fiscal_power",
+            "top_error_median": 11.0,
+            "other_median": 10.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_n_ads",
+            "top_error_median": 2.0,
+            "other_median": 2.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_since_months",
+            "top_error_median": 54.5,
+            "other_median": 53.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "n_photos",
+            "top_error_median": 4.0,
+            "other_median": 4.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "title_length",
+            "top_error_median": 38.0,
+            "other_median": 38.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "desc_length",
+            "top_error_median": 60.0,
+            "other_median": 56.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lat",
+            "top_error_median": 33.9455,
+            "other_median": 33.9005,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lon",
+            "top_error_median": -6.854,
+            "other_median": -6.864,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          }
+        ],
+        "worst_supported_groups": [
+          {
+            "feature": "model",
+            "group": "Astra",
+            "n": 54,
+            "mae": 5.570319171177501,
+            "median_abs_error": 4.3304025465865985
+          },
+          {
+            "feature": "city",
+            "group": "Marrakech",
+            "n": 406,
+            "mae": 4.914946588123959,
+            "median_abs_error": 3.5210939209115155
+          },
+          {
+            "feature": "model",
+            "group": "Fiesta",
+            "n": 73,
+            "mae": 4.803395909797852,
+            "median_abs_error": 4.133954972775927
+          },
+          {
+            "feature": "make",
+            "group": "Land Rover",
+            "n": 136,
+            "mae": 4.803078541063942,
+            "median_abs_error": 3.3747412716432796
+          },
+          {
+            "feature": "body_type",
+            "group": "Estate",
+            "n": 206,
+            "mae": 4.747395933974247,
+            "median_abs_error": 2.8979634212006093
+          },
+          {
+            "feature": "body_type",
+            "group": "Convertible",
+            "n": 162,
+            "mae": 4.738791605307722,
+            "median_abs_error": 3.951717635133897
+          },
+          {
+            "feature": "city",
+            "group": "T\u00e9touan",
+            "n": 198,
+            "mae": 4.484566311474381,
+            "median_abs_error": 2.8133707325236665
+          },
+          {
+            "feature": "city",
+            "group": "F\u00e8s",
+            "n": 254,
+            "mae": 4.470363640477697,
+            "median_abs_error": 3.4409619801236753
+          },
+          {
+            "feature": "make",
+            "group": "Audi",
+            "n": 320,
+            "mae": 4.459740637452834,
+            "median_abs_error": 3.113883334896461
+          },
+          {
+            "feature": "make",
+            "group": "BMW",
+            "n": 208,
+            "mae": 4.411813026833723,
+            "median_abs_error": 3.5538712360071987
+          },
+          {
+            "feature": "model",
+            "group": "X5",
+            "n": 60,
+            "mae": 4.402076910054377,
+            "median_abs_error": 3.6530307792913153
+          },
+          {
+            "feature": "model",
+            "group": "Focus",
+            "n": 68,
+            "mae": 4.367034598702869,
+            "median_abs_error": 3.57703264366618
+          },
+          {
+            "feature": "make",
+            "group": "Renault",
+            "n": 106,
+            "mae": 4.325033995242056,
+            "median_abs_error": 3.1692838111903736
+          },
+          {
+            "feature": "service_history",
+            "group": "non",
+            "n": 662,
+            "mae": 4.2987621122653445,
+            "median_abs_error": 3.226754073354228
+          },
+          {
+            "feature": "make",
+            "group": "Honda",
+            "n": 87,
+            "mae": 4.296434191987251,
+            "median_abs_error": 3.5512949469424537
+          },
+          {
+            "feature": "make",
+            "group": "Volvo",
+            "n": 142,
+            "mae": 4.28519478833347,
+            "median_abs_error": 2.884192856985888
+          },
+          {
+            "feature": "city",
+            "group": "Rabat",
+            "n": 563,
+            "mae": 4.263619115217324,
+            "median_abs_error": 3.3159193213853437
+          },
+          {
+            "feature": "city",
+            "group": "Agadir",
+            "n": 272,
+            "mae": 4.261835454100912,
+            "median_abs_error": 3.2858895907350743
+          },
+          {
+            "feature": "body_type",
+            "group": "Saloon",
+            "n": 286,
+            "mae": 4.219055667424371,
+            "median_abs_error": 3.0902995079357587
+          },
+          {
+            "feature": "model",
+            "group": "Mondeo",
+            "n": 53,
+            "mae": 4.160689832754084,
+            "median_abs_error": 3.217147159538076
+          },
+          {
+            "feature": "make",
+            "group": "Porsche",
+            "n": 58,
+            "mae": 4.149443516326081,
+            "median_abs_error": 2.885584481934815
+          },
+          {
+            "feature": "service_history",
+            "group": "__NA__",
+            "n": 1281,
+            "mae": 4.129768701803424,
+            "median_abs_error": 3.1277888054347995
+          },
+          {
+            "feature": "make",
+            "group": "Mazda",
+            "n": 90,
+            "mae": 4.129706891109946,
+            "median_abs_error": 2.925032142306779
+          },
+          {
+            "feature": "make",
+            "group": "Toyota",
+            "n": 168,
+            "mae": 4.054647012155875,
+            "median_abs_error": 3.039363900512053
+          },
+          {
+            "feature": "fuel",
+            "group": "Petrol",
+            "n": 1722,
+            "mae": 4.05399306151514,
+            "median_abs_error": 3.041440868614828
+          }
+        ]
+      },
+      {
+        "model": "n_messages proxy",
+        "n_negotiable": 3794,
+        "top_decile_threshold": 9.111458733465529,
+        "top_decile_n": 380,
+        "top_decile_mae": 12.802213705755062,
+        "other_negotiable_mae": 2.947824127127984,
+        "top_error_profiles": [
+          {
+            "feature": "price_mad",
+            "top_error_median": 57250.0,
+            "other_median": 113500.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "reg_year",
+            "top_error_median": 2008.0,
+            "other_median": 2014.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "km",
+            "top_error_median": 101500.0,
+            "other_median": 54000.0,
+            "top_error_missing_rate": 0.4105263157894737,
+            "other_missing_rate": 0.14001171646162858
+          },
+          {
+            "feature": "engine_l",
+            "top_error_median": 2.0,
+            "other_median": 1.8,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "fiscal_power",
+            "top_error_median": 11.0,
+            "other_median": 10.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_n_ads",
+            "top_error_median": 2.0,
+            "other_median": 2.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "seller_since_months",
+            "top_error_median": 51.5,
+            "other_median": 53.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "n_photos",
+            "top_error_median": 4.0,
+            "other_median": 4.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "title_length",
+            "top_error_median": 38.0,
+            "other_median": 38.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "desc_length",
+            "top_error_median": 60.0,
+            "other_median": 56.0,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lat",
+            "top_error_median": 33.9315,
+            "other_median": 33.9015,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          },
+          {
+            "feature": "lon",
+            "top_error_median": -6.8545,
+            "other_median": -6.864,
+            "top_error_missing_rate": 0.0,
+            "other_missing_rate": 0.0
+          }
+        ],
+        "worst_supported_groups": [
+          {
+            "feature": "model",
+            "group": "Astra",
+            "n": 54,
+            "mae": 5.781805271185847,
+            "median_abs_error": 4.498853340820462
+          },
+          {
+            "feature": "city",
+            "group": "Marrakech",
+            "n": 406,
+            "mae": 4.9712227541187435,
+            "median_abs_error": 3.6207621494464224
+          },
+          {
+            "feature": "body_type",
+            "group": "Convertible",
+            "n": 162,
+            "mae": 4.807063825113859,
+            "median_abs_error": 3.6573609580070414
+          },
+          {
+            "feature": "make",
+            "group": "Land Rover",
+            "n": 136,
+            "mae": 4.767826022260065,
+            "median_abs_error": 4.017597549609993
+          },
+          {
+            "feature": "body_type",
+            "group": "Estate",
+            "n": 206,
+            "mae": 4.742488778916885,
+            "median_abs_error": 2.998949488252139
+          },
+          {
+            "feature": "make",
+            "group": "Mazda",
+            "n": 90,
+            "mae": 4.6607372081612315,
+            "median_abs_error": 3.688901432632492
+          },
+          {
+            "feature": "city",
+            "group": "F\u00e8s",
+            "n": 254,
+            "mae": 4.618303188169207,
+            "median_abs_error": 3.559238435660524
+          },
+          {
+            "feature": "model",
+            "group": "Fiesta",
+            "n": 73,
+            "mae": 4.571624796634086,
+            "median_abs_error": 3.547104867704597
+          },
+          {
+            "feature": "make",
+            "group": "BMW",
+            "n": 208,
+            "mae": 4.531253109255825,
+            "median_abs_error": 3.605455869466906
+          },
+          {
+            "feature": "model",
+            "group": "X5",
+            "n": 60,
+            "mae": 4.453452268277219,
+            "median_abs_error": 3.62288888351666
+          },
+          {
+            "feature": "make",
+            "group": "Audi",
+            "n": 320,
+            "mae": 4.450973526676648,
+            "median_abs_error": 3.0168271911965743
+          },
+          {
+            "feature": "model",
+            "group": "Focus",
+            "n": 68,
+            "mae": 4.4056059015701114,
+            "median_abs_error": 3.8206866329077385
+          },
+          {
+            "feature": "city",
+            "group": "T\u00e9touan",
+            "n": 198,
+            "mae": 4.364855011758224,
+            "median_abs_error": 3.1056934121356656
+          },
+          {
+            "feature": "service_history",
+            "group": "non",
+            "n": 662,
+            "mae": 4.346126507462129,
+            "median_abs_error": 3.2375736845473693
+          },
+          {
+            "feature": "make",
+            "group": "Volvo",
+            "n": 142,
+            "mae": 4.322018842931837,
+            "median_abs_error": 2.948925636307898
+          },
+          {
+            "feature": "city",
+            "group": "Rabat",
+            "n": 563,
+            "mae": 4.30477669555799,
+            "median_abs_error": 3.3394592837807093
+          },
+          {
+            "feature": "make",
+            "group": "Toyota",
+            "n": 168,
+            "mae": 4.231789813042615,
+            "median_abs_error": 2.729779896862544
+          },
+          {
+            "feature": "service_history",
+            "group": "__NA__",
+            "n": 1281,
+            "mae": 4.203096681495883,
+            "median_abs_error": 3.1492673658345747
+          },
+          {
+            "feature": "make",
+            "group": "Honda",
+            "n": 87,
+            "mae": 4.173254962193624,
+            "median_abs_error": 3.2144362588735618
+          },
+          {
+            "feature": "body_type",
+            "group": "Saloon",
+            "n": 286,
+            "mae": 4.171587680524593,
+            "median_abs_error": 3.147859636239156
+          },
+          {
+            "feature": "make",
+            "group": "Renault",
+            "n": 106,
+            "mae": 4.1581729843106805,
+            "median_abs_error": 2.9938395994153097
+          },
+          {
+            "feature": "city",
+            "group": "Agadir",
+            "n": 272,
+            "mae": 4.145530340430285,
+            "median_abs_error": 2.920315414189507
+          },
+          {
+            "feature": "origin",
+            "group": "Import\u00e9e neuve",
+            "n": 338,
+            "mae": 4.132705566634179,
+            "median_abs_error": 2.923020712182343
+          },
+          {
+            "feature": "model",
+            "group": "Mondeo",
+            "n": 53,
+            "mae": 4.108037131536393,
+            "median_abs_error": 3.336658197606294
+          },
+          {
+            "feature": "make",
+            "group": "Porsche",
+            "n": 58,
+            "mae": 4.060046502961572,
+            "median_abs_error": 3.0256207619319766
+          }
+        ]
+      }
+    ],
+    "seconds": 106.0
+  }
+]

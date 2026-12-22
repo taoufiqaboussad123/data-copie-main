@@ -1,0 +1,34 @@
+{
+  "seconds": 7.51544119999744,
+  "train": 3200,
+  "validation": 800,
+  "identity_error": 3.915543651172859e-05,
+  "models": {
+    "censored": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 137,
+      "objective": 4.6126111046870015,
+      "gradient_max": 0.00010003778523471973,
+      "gradient_check_max": 6.445676457855765e-11
+    },
+    "truncated": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 193,
+      "objective": 5.169692651058439,
+      "gradient_max": 3.987694264422526e-05,
+      "gradient_check_max": 8.024039072074274e-11
+    }
+  },
+  "tail_nll": {
+    "censored": 5.245986810834839,
+    "truncated": 5.240764071062724
+  },
+  "internal_seed": 290001,
+  "outer_fold": 1,
+  "external_rows_used": 0,
+  "estimated_full_seconds_with_margin": 72.14823551997543,
+  "estimated_total_seconds": 109.66367671997287,
+  "go": true
+}

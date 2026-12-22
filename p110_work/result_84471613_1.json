@@ -1,0 +1,30 @@
+{
+  "n_atoms": 449,
+  "average_atom_width": 0.2221036059606359,
+  "fit": {
+    "global_correct": {
+      "success": true,
+      "nit": 4,
+      "loss": 0.4904222431411592,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    "global_wrong": {
+      "success": true,
+      "nit": 4,
+      "loss": 0.48292930002986373,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    "context_correct": {
+      "success": true,
+      "nit": 15,
+      "loss": 0.48420619526865644,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    "context_wrong": {
+      "success": true,
+      "nit": 15,
+      "loss": 0.47716100909221937,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    }
+  }
+}

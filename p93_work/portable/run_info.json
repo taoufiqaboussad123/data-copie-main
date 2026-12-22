@@ -1,0 +1,7 @@
+{
+  "status": "exploratory",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "seconds": 200.52850365638733
+}

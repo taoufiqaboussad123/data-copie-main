@@ -1,0 +1,21 @@
+{
+  "outer_seed": 220319,
+  "outer_fold": 1,
+  "inner_seed": 630017,
+  "model_seed": 630018,
+  "inner_fraction": 0.2,
+  "dimension": 32,
+  "heads": 4,
+  "layers": 1,
+  "feedforward": 64,
+  "dropout": 0.15,
+  "min_category_count": 8,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "max_epochs": 80,
+  "patience": 10,
+  "max_seconds": 600,
+  "bootstrap_seed": 630019,
+  "bootstrap_draws": 2000
+}

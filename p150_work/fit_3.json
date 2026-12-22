@@ -1,0 +1,22 @@
+{
+  "context_replay": 1.7861268020169518e-12,
+  "gam_raw": {
+    "success": true,
+    "iterations": 54,
+    "objective": 0.32416128598632044,
+    "initial_objective": 0.38611991934164913
+  },
+  "gam_add": {
+    "success": true,
+    "iterations": 61,
+    "objective": 0.2766639852585839,
+    "initial_objective": 0.2807020384960025
+  },
+  "gam_interact": {
+    "success": true,
+    "iterations": 56,
+    "objective": 0.2764776420652918,
+    "initial_objective": 0.2807020384960025
+  },
+  "seconds": 3.708841562271118
+}

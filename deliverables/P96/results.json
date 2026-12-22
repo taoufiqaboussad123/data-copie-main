@@ -1,0 +1,14 @@
+{
+  "mean_gain": 0.01685199151321325,
+  "lo": 0.008561223247510727,
+  "hi": 0.025808645029791227,
+  "mae": 2.7349696751669867,
+  "fold_wins": 10,
+  "test_n": 3000,
+  "test_min": 0.0,
+  "test_max": 29.808690653734242,
+  "changed": 1879,
+  "mean_abs_change": 0.16872298195998295,
+  "sha256": "c0fa25f58abe0379d82d2ebea9f697e2347d4887c23dd9383b8fc68bee1543e4",
+  "status": "exploratory; not submitted"
+}

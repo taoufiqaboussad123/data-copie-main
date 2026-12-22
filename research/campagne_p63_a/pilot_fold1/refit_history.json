@@ -1,0 +1,130 @@
+[
+  {
+    "epoch": 1,
+    "train_batch_mae": 5.016371463775635
+  },
+  {
+    "epoch": 2,
+    "train_batch_mae": 4.749723331451416
+  },
+  {
+    "epoch": 3,
+    "train_batch_mae": 4.544786518096924
+  },
+  {
+    "epoch": 4,
+    "train_batch_mae": 4.478990856170654
+  },
+  {
+    "epoch": 5,
+    "train_batch_mae": 4.42964965057373
+  },
+  {
+    "epoch": 6,
+    "train_batch_mae": 4.323517776489258
+  },
+  {
+    "epoch": 7,
+    "train_batch_mae": 4.262922840118408
+  },
+  {
+    "epoch": 8,
+    "train_batch_mae": 4.239288869857788
+  },
+  {
+    "epoch": 9,
+    "train_batch_mae": 4.161123764038086
+  },
+  {
+    "epoch": 10,
+    "train_batch_mae": 4.087264171600342
+  },
+  {
+    "epoch": 11,
+    "train_batch_mae": 4.097751335144043
+  },
+  {
+    "epoch": 12,
+    "train_batch_mae": 4.089906499862671
+  },
+  {
+    "epoch": 13,
+    "train_batch_mae": 4.040871131896973
+  },
+  {
+    "epoch": 14,
+    "train_batch_mae": 3.990813415527344
+  },
+  {
+    "epoch": 15,
+    "train_batch_mae": 4.061285446166992
+  },
+  {
+    "epoch": 16,
+    "train_batch_mae": 3.958536357879639
+  },
+  {
+    "epoch": 17,
+    "train_batch_mae": 3.900773208618164
+  },
+  {
+    "epoch": 18,
+    "train_batch_mae": 3.88080041885376
+  },
+  {
+    "epoch": 19,
+    "train_batch_mae": 3.8513835830688476
+  },
+  {
+    "epoch": 20,
+    "train_batch_mae": 3.8400873222351075
+  },
+  {
+    "epoch": 21,
+    "train_batch_mae": 3.8930859642028808
+  },
+  {
+    "epoch": 22,
+    "train_batch_mae": 3.8064424629211424
+  },
+  {
+    "epoch": 23,
+    "train_batch_mae": 3.8006101684570313
+  },
+  {
+    "epoch": 24,
+    "train_batch_mae": 3.8306243591308595
+  },
+  {
+    "epoch": 25,
+    "train_batch_mae": 3.790977970123291
+  },
+  {
+    "epoch": 26,
+    "train_batch_mae": 3.743507865905762
+  },
+  {
+    "epoch": 27,
+    "train_batch_mae": 3.7740241451263428
+  },
+  {
+    "epoch": 28,
+    "train_batch_mae": 3.7540065994262695
+  },
+  {
+    "epoch": 29,
+    "train_batch_mae": 3.743114822387695
+  },
+  {
+    "epoch": 30,
+    "train_batch_mae": 3.717746566772461
+  },
+  {
+    "epoch": 31,
+    "train_batch_mae": 3.741553554534912
+  },
+  {
+    "epoch": 32,
+    "train_batch_mae": 3.702875061035156
+  }
+]

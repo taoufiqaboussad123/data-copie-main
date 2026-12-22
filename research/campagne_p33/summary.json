@@ -1,0 +1,41 @@
+{
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "oof_sha256": "8e6eceb972d6f15ab01858295da125e616ccbc62cf80b7cda1b88e2dc125b724",
+  "rows": 5000,
+  "seed": 220319,
+  "s9_mae": 3.0999196723445186,
+  "flex_mae": 3.4485755359403245,
+  "flex_tail_threshold": 8.586094525903231,
+  "version": {
+    "present": 3332,
+    "missing": 1668,
+    "distinct": 2971,
+    "engine_parsed": 2769,
+    "engine_multiple": 0,
+    "engine_comparable": 2769,
+    "engine_mismatch": 35,
+    "door_comparable": 2937,
+    "door_mismatch": 535,
+    "fuel_comparable": 923,
+    "fuel_mismatch": 0,
+    "gear_comparable": 1187,
+    "gear_mismatch": 448,
+    "any_comparable": 3310,
+    "any_mismatch": 929
+  },
+  "options": {
+    "columns": 16,
+    "distinct_patterns": 1442,
+    "singleton_patterns": 1075,
+    "flex_unseen_model_pattern": 3120,
+    "flex_unseen_global_pattern": 897
+  },
+  "tail_all": {
+    "n": 250,
+    "median_discount": 19.75,
+    "median_prediction": 4.1137836438241795,
+    "share_underestimated": 0.852,
+    "share_flex": 0.64
+  },
+  "seconds": 0.5109454999910668
+}

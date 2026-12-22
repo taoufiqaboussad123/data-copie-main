@@ -1,0 +1,16 @@
+{
+  "folds": 5,
+  "posterior_reconstruction_max": 0.0,
+  "median_reconstruction_max": 0.0,
+  "blend_reconstruction_max": 0.0,
+  "normalization_max": 8.881784197001252e-16,
+  "max_gradient_check": 3.058134301348048e-11,
+  "max_final_gradient": 2.2788777140474795e-05,
+  "price_logscale_range": [
+    -2.393697616380448,
+    -1.3449583607285305
+  ],
+  "supports_verified_train_only": true,
+  "forbidden_feature_names_absent": true,
+  "reserved_seeds_used": []
+}

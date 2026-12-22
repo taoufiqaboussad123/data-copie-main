@@ -1,0 +1,32 @@
+{
+  "relative_4_0.045_1.0": {
+    "iter": 300,
+    "success": false,
+    "loss": 0.5352660468855455
+  },
+  "relative_6_0.025_1.0": {
+    "iter": 300,
+    "success": false,
+    "loss": 0.5106267652533172
+  },
+  "relative_4_0.045_2.5": {
+    "iter": 300,
+    "success": false,
+    "loss": 0.5432187163814779
+  },
+  "tail_4_0.045_1.0": {
+    "iter": 241,
+    "success": true,
+    "loss": 0.6983210934684385
+  },
+  "cdf_4_0.035_1.0": {
+    "iter": 50,
+    "success": true,
+    "loss": 0.4117920232180874
+  },
+  "cdf_4_0.035_2.5": {
+    "iter": 62,
+    "success": true,
+    "loss": 0.4239024949531279
+  }
+}

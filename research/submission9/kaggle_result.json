@@ -1,0 +1,16 @@
+{
+  "submission": "submissions/submission9_blend_p26.csv",
+  "description": "S9 - P26 blend S8 P22 shared and P25-bis",
+  "submission_ref": 59938629,
+  "status": "COMPLETE",
+  "public_mae": 3.01505,
+  "public_rank_reported": 9,
+  "total_submissions_reported": 9,
+  "previous_s8_public_mae": 3.04037,
+  "gain_vs_s8": 0.02532,
+  "submissions_remaining_at_upload": 2,
+  "submission_count_this_operation": 1,
+  "sha256_csv": "391decc7f006f5fdc766e65a2b95bd3c1cc3cd4f7e79eaab5b6f3fbca0f0f162",
+  "recipe_and_hashes": "research/submission9/manifest.json",
+  "note": "P25-bis selected alpha 1.5 on all training data. Its predictions match S8 within 3.55e-15."
+}

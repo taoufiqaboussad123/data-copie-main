@@ -1,0 +1,33 @@
+{
+  "recipe": "S7 = (S5 + S6) / 2",
+  "arithmetic": "Decimal, no clipping or rounding",
+  "sha256": {
+    "submissions/submission5_decote_net_20261213.csv": "eb1240c1773aa6be554380bf872b6bad19db96cfab9d8fba3d8577303c2bbd92",
+    "submissions/submission_p10_rank2_decote_net_20261214.csv": "32e1ee2614d0f2c62dc5aede367390effe5f7ce921f644812cce64a837d5d462",
+    "data/test.csv": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "data/sample_submission.csv": "ff8f7951d7c974096689546c681e0b3654352368c758a03e23ddf967230370c0",
+    "submissions/submission7_blend_s5_s6.csv": "0573ecdc723b90fa8bb49b563c176bbe9eaefac81a1d5338e562adbc36590cc4",
+    "research/submission7/prepare.py": "2a2c1e460e07fc60a4e364d704cbffef650863388aa94434e009766268025ac6",
+    "kit/check_submission.py": "e65932bb1bc16cba6857e5b21ceac15c33da3e6c690a38f495089f07584ffb0c"
+  },
+  "shape": [
+    3000,
+    2
+  ],
+  "exact_means": 3000,
+  "fixed_zero": 736,
+  "unique_ids": 3000,
+  "aligned_to_test_and_sample": true,
+  "min": "0",
+  "max": "24.0196199310",
+  "mean": "4.045331078103593274833333333333333333333333333333333333333333333",
+  "zero_count": 815,
+  "official_check": "OK",
+  "local_reference": {
+    "seed": 947123,
+    "folds": 5,
+    "mae": 3.1590342974982013
+  },
+  "training": false,
+  "upload": false
+}

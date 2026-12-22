@@ -1,0 +1,24 @@
+{
+  "seed": 170319,
+  "offsets": [
+    0,
+    100003,
+    200006
+  ],
+  "fold_seconds": [
+    172.44904730000417,
+    113.72429260000354,
+    132.65967069999897,
+    112.57856249999895,
+    131.7514824999962
+  ],
+  "elapsed_seconds": 663.3086987999995,
+  "parity_fold1": [
+    0.0,
+    0.0
+  ],
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "reserved_used": [],
+  "external_data": false,
+  "pretrained": false
+}

@@ -1,0 +1,12 @@
+{
+  "dealer_focus": {
+    "converged": false,
+    "nit": 950,
+    "objective": 1.0801553653270224
+  },
+  "old_focus": {
+    "converged": false,
+    "nit": 950,
+    "objective": 1.0609559217188118
+  }
+}

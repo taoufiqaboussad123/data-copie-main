@@ -1,0 +1,58 @@
+{
+  "status": "initial_two_folds_complete",
+  "seed": 947123,
+  "folds": [
+    1,
+    2
+  ],
+  "P12_definition": "0.5 * (P9 lambda=1 OOF + P10 rank2 OOF)",
+  "models": {
+    "P12": {
+      "MAE": 3.1849054096426728,
+      "n": 2000
+    },
+    "single": {
+      "MAE": 3.87175,
+      "n": 2000
+    },
+    "constant": {
+      "MAE": 3.925,
+      "n": 2000
+    },
+    "conditional": {
+      "MAE": 3.8150500000000003,
+      "n": 2000
+    }
+  },
+  "paired_seller_bootstrap": {
+    "single": {
+      "mean_gain": -0.6868445903573273,
+      "seller_cluster_bootstrap_95": [
+        -0.8215563894532778,
+        -0.5587203265901994
+      ],
+      "fraction_resamples_positive": 0.0
+    },
+    "constant": {
+      "mean_gain": -0.740094590357327,
+      "seller_cluster_bootstrap_95": [
+        -0.8829081706514103,
+        -0.6092666866476799
+      ],
+      "fraction_resamples_positive": 0.0
+    },
+    "conditional": {
+      "mean_gain": -0.6301445903573275,
+      "seller_cluster_bootstrap_95": [
+        -0.7646186819915111,
+        -0.5109203413066614
+      ],
+      "fraction_resamples_positive": 0.0
+    }
+  },
+  "runtime_seconds": 14.627793799998472,
+  "reserved_partitions_loaded": [],
+  "external_data_used": false,
+  "n_messages_used": false,
+  "submission_created": false
+}

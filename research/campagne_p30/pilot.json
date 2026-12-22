@@ -1,0 +1,52 @@
+{
+  "seconds": 4.093860699998913,
+  "train": 2443,
+  "validation": 598,
+  "external_rows_used": 0,
+  "internal_seed": 300001,
+  "models": {
+    "prior": {
+      "iterations": 150,
+      "objective": 1.6180425860134324,
+      "gradient_max": 3.1763743802603792e-06,
+      "gradient_check": 1.1102123076683462e-11,
+      "success": true,
+      "zero_iterations": 118
+    },
+    "direct": {
+      "iterations": 153,
+      "objective": 1.5805337778150892,
+      "gradient_max": 7.295965341648913e-06,
+      "gradient_check": 1.1102123076683462e-11,
+      "success": true,
+      "zero_iterations": 84
+    },
+    "inv": {
+      "iterations": 48,
+      "objective": -1.469386004540995,
+      "gradient_max": 9.79908012369951e-06,
+      "gradient_check": 3.1402130895585856e-11,
+      "log_scales": [
+        -2.415915050742491,
+        -1.4175297700401457
+      ],
+      "success": true
+    },
+    "inv0": {
+      "iterations": 53,
+      "objective": -1.4635662994163496,
+      "gradient_max": 8.390350359063477e-06,
+      "gradient_check": 2.5837110229076643e-11,
+      "log_scales": [
+        -2.417507345987812,
+        -1.3590263235273403
+      ],
+      "success": true
+    }
+  },
+  "internal_class_logloss": 1.6874879314177045,
+  "normalization_max": 1.1102230246251565e-15,
+  "estimated_full_seconds_with_margin": 39.301062719989574,
+  "estimated_total_seconds": 73.39492341998849,
+  "go": true
+}

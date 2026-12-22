@@ -1,0 +1,27 @@
+{
+  "seconds": 60.8438623000111,
+  "feature_seconds": 9.45461859999341,
+  "native_seconds": 15.057627600006526,
+  "onehot_seconds": 4.118141800019657,
+  "hgb_seconds": 5.1874968000047375,
+  "residual_seconds": 26.973195799975656,
+  "internal_mae": 3.3901081750544386,
+  "internal_corrected_mae": 3.372702211579587,
+  "residual_gain": 0.01740596347485191,
+  "configs": [
+    [
+      6,
+      0.05,
+      10
+    ],
+    [
+      4,
+      0.05,
+      5
+    ]
+  ],
+  "use_residual": false,
+  "projected_seconds": 847.1822430002794,
+  "go": true,
+  "seed": 320001
+}

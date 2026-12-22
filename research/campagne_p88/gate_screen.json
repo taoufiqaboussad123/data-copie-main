@@ -1,0 +1,48 @@
+{
+  "84471613": {
+    "reference_T4_mae": 2.9448050820739473,
+    "km_missing_gate_mae": 2.9341415084442635,
+    "gain": 0.010663573629683941,
+    "gain_ci95_seller_cluster_bootstrap": [
+      -0.004800409626458292,
+      0.02543645951583491
+    ],
+    "fold_gains": [
+      0.030832542231584954,
+      0.0001780857046380957,
+      0.005701421295843833,
+      -0.01659324705562689,
+      0.033199065971979705
+    ],
+    "km_missing_n": 816,
+    "gain_on_km_missing": 0.06534052469169081,
+    "gain_on_km_present": 0.0,
+    "old_negotiable_km_missing_gain": 0.12105721385983258,
+    "old_negotiable_km_missing_n": 492,
+    "gate_uses_only_test_available_km_missing_flag": true,
+    "selection_status": "exploratory; rule was motivated by observed P83 segment results, so intervals are conditional and not confirmatory"
+  },
+  "84471614": {
+    "reference_T4_mae": 2.9544458644922162,
+    "km_missing_gate_mae": 2.9511117315304816,
+    "gain": 0.0033341329617349673,
+    "gain_ci95_seller_cluster_bootstrap": [
+      -0.011811560899065817,
+      0.018486462415207485
+    ],
+    "fold_gains": [
+      0.0021962416788143687,
+      0.008386215254672372,
+      0.005616178770217914,
+      0.0063655043613192585,
+      -0.005893475256349078
+    ],
+    "km_missing_n": 816,
+    "gain_on_km_missing": 0.020429736285140748,
+    "gain_on_km_present": 0.0,
+    "old_negotiable_km_missing_gain": 0.024527076887038424,
+    "old_negotiable_km_missing_n": 492,
+    "gate_uses_only_test_available_km_missing_flag": true,
+    "selection_status": "exploratory; rule was motivated by observed P83 segment results, so intervals are conditional and not confirmatory"
+  }
+}

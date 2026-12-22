@@ -1,0 +1,14 @@
+{
+  "firm_n": 1206,
+  "firm_zero": 1015,
+  "firm_positive": 191,
+  "firm_above_03": 181,
+  "firm_positive_median": 11.5,
+  "top50_firm": 33,
+  "top50_prediction_zero": 29,
+  "version_nonmissing": 3332,
+  "version_unique": 2971,
+  "version_max_frequency": 5,
+  "version_rows_frequency_below_10": 3332,
+  "top50_mae_contribution": 0.25121487718200003
+}

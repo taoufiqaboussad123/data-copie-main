@@ -1,0 +1,9 @@
+{
+  "screen_seed": 424242,
+  "fold": 1,
+  "frozen_comparator": "temoin.compare(dec.ridge, dec.arms)['decote_net']",
+  "max_abs_prediction_difference": 0.0,
+  "elapsed_seconds": 46.507740300003206,
+  "external_targets_masked": true,
+  "reserved_seeds_used": []
+}

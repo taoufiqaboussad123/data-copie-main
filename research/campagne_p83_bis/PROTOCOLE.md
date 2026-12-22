@@ -1,0 +1,7 @@
+# P83-bis — Pilote fixé avant calcul
+
+Pli externe 1 de la graine 220319, 1 000 annonces. Les graines réservées ne sont pas utilisées. P22 brut externe est repris de P28 après contrôle de parité avec P22. Trois sous-plis 220319 + 830000 dans le seul train externe reconstruisent les distributions P22 et les PIT randomisés (graine 830830). Quantiles P22 aux neuf niveaux historiques, interpolation monotone par morceaux, masses exactes en 0 et 0,3. La queue est une approximation de CDF.
+
+T0 S11 historique, T1 médiane P22 partagé, T2 quantile P22 au niveau médian des PIT internes négociables, T3 même règle avec rétrécissement local. Voisins de même ville, autre vendeur, rayon 0,04°, au plus 20, poids locaux unitaires et poids global total 5. Repli global si aucun voisin. T4 = 50 % S11 + 50 % T3, prédictions bornées. Les prix fermes restent S11 dans T2/T3/T4, tandis que T1 reste P22 partagé historique. Les comparaisons géographiques additionnelles utilisent aussi les seuls négociables.
+
+Contrôle négatif de 99 permutations des coordonnées internes dans chaque ville, sans ajustement sur le pli externe. Mesurer MAE, différences appariées, gains par segment et intervalles bootstrap vendeur à 2 000 tirages. Comparer T3 à T2 et T4 à S11 ainsi qu’au mélange 50/50 S11/T2. Aucun réglage sur le pli externe. Budget 1 200 s, arrêt forcé du processus de calcul après 1 100 s, affinité CPU au plus 50 %. Aucune extension aux autres plis.

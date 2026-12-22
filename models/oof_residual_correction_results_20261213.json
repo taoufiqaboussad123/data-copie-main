@@ -1,0 +1,128 @@
+[
+  {
+    "protocol": "KFold_42",
+    "models": {
+      "base": {
+        "protocol": "KFold_42",
+        "mae": 3.319562266560315,
+        "fold_mae": [
+          3.055,
+          3.327,
+          3.4357,
+          3.4583,
+          3.3217
+        ],
+        "fold_std": 0.16031357699421392
+      },
+      "base_plus_oof_median": {
+        "protocol": "KFold_42",
+        "mae": 3.3125889064175493,
+        "fold_mae": [
+          3.0483,
+          3.321,
+          3.4217,
+          3.4504,
+          3.3216
+        ],
+        "fold_std": 0.15879095720362124
+      },
+      "base_plus_oof_hgb": {
+        "protocol": "KFold_42",
+        "mae": 3.2836492589847803,
+        "fold_mae": [
+          3.0339,
+          3.2681,
+          3.3903,
+          3.4102,
+          3.3157
+        ],
+        "fold_std": 0.15087571509067987
+      }
+    },
+    "seconds": 150.89
+  },
+  {
+    "protocol": "KFold_2025",
+    "models": {
+      "base": {
+        "protocol": "KFold_2025",
+        "mae": 3.3401656955765255,
+        "fold_mae": [
+          3.4917,
+          3.1378,
+          3.2105,
+          3.5623,
+          3.2986
+        ],
+        "fold_std": 0.18153794669347398
+      },
+      "base_plus_oof_median": {
+        "protocol": "KFold_2025",
+        "mae": 3.3330779102665002,
+        "fold_mae": [
+          3.4873,
+          3.1288,
+          3.2034,
+          3.5644,
+          3.2814
+        ],
+        "fold_std": 0.18608113127472029
+      },
+      "base_plus_oof_hgb": {
+        "protocol": "KFold_2025",
+        "mae": 3.301765703194881,
+        "fold_mae": [
+          3.4669,
+          3.0972,
+          3.1486,
+          3.5541,
+          3.242
+        ],
+        "fold_std": 0.19991411843012308
+      }
+    },
+    "seconds": 162.88
+  },
+  {
+    "protocol": "GroupKFold_seller",
+    "models": {
+      "base": {
+        "protocol": "GroupKFold_seller",
+        "mae": 3.329318706227299,
+        "fold_mae": [
+          3.4757,
+          3.1484,
+          3.3478,
+          3.1854,
+          3.4894
+        ],
+        "fold_std": 0.15880454123594792
+      },
+      "base_plus_oof_median": {
+        "protocol": "GroupKFold_seller",
+        "mae": 3.324250609084691,
+        "fold_mae": [
+          3.468,
+          3.1504,
+          3.3421,
+          3.181,
+          3.4797
+        ],
+        "fold_std": 0.15482253528929063
+      },
+      "base_plus_oof_hgb": {
+        "protocol": "GroupKFold_seller",
+        "mae": 3.2959979912518946,
+        "fold_mae": [
+          3.4549,
+          3.1376,
+          3.3086,
+          3.1715,
+          3.4074
+        ],
+        "fold_std": 0.13999033586325818
+      }
+    },
+    "seconds": 146.62
+  }
+]

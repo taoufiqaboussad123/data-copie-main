@@ -1,0 +1,709 @@
+{
+  "n_train": 5000,
+  "n_test": 3000,
+  "target_missing_test_by_design": true,
+  "missingness_by_feature": [
+    {
+      "feature": "make",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "model",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "version",
+      "train_missing_rate": 0.3336,
+      "test_missing_rate_or_absent": 0.34933333333333333,
+      "train_test_rate_delta": 0.01573333333333332,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 1295,
+      "flexible_missing_rate": 0.3413284132841328,
+      "discount_median_when_missing": 4.1,
+      "discount_median_when_present": 4.3,
+      "median_discount_difference": -0.20000000000000018,
+      "zero_discount_rate_when_missing": 0.2030888030888031,
+      "zero_discount_rate_when_present": 0.2036814725890356,
+      "missing_rate_price_firm_0": 0.3413284132841328,
+      "missing_rate_price_firm_1": 0.3092868988391376
+    },
+    {
+      "feature": "reg_year",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "km",
+      "train_missing_rate": 0.1632,
+      "test_missing_rate_or_absent": 0.154,
+      "train_test_rate_delta": -0.009200000000000014,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 634,
+      "flexible_missing_rate": 0.16710595677385345,
+      "discount_median_when_missing": 9.25,
+      "discount_median_when_present": 3.6500000000000004,
+      "median_discount_difference": 5.6,
+      "zero_discount_rate_when_missing": 0.19558359621451105,
+      "zero_discount_rate_when_present": 0.20506329113924052,
+      "missing_rate_price_firm_0": 0.16710595677385345,
+      "missing_rate_price_firm_1": 0.15091210613598674
+    },
+    {
+      "feature": "engine_l",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "fiscal_power",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "gearbox",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0006666666666666666,
+      "train_test_rate_delta": 0.0006666666666666666,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "fuel",
+      "train_missing_rate": 0.0016,
+      "test_missing_rate_or_absent": 0.002,
+      "train_test_rate_delta": 0.00039999999999999996,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 7,
+      "flexible_missing_rate": 0.0018450184501845018,
+      "discount_median_when_missing": 9.7,
+      "discount_median_when_present": 4.2,
+      "median_discount_difference": 5.499999999999999,
+      "zero_discount_rate_when_missing": 0.0,
+      "zero_discount_rate_when_present": 0.20385529442830735,
+      "missing_rate_price_firm_0": 0.0018450184501845018,
+      "missing_rate_price_firm_1": 0.0008291873963515755
+    },
+    {
+      "feature": "body_type",
+      "train_missing_rate": 0.101,
+      "test_missing_rate_or_absent": 0.10133333333333333,
+      "train_test_rate_delta": 0.0003333333333333244,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 379,
+      "flexible_missing_rate": 0.09989457037427517,
+      "discount_median_when_missing": 3.7,
+      "discount_median_when_present": 4.3,
+      "median_discount_difference": -0.5999999999999996,
+      "zero_discount_rate_when_missing": 0.21372031662269128,
+      "zero_discount_rate_when_present": 0.20234260614934113,
+      "missing_rate_price_firm_0": 0.09989457037427517,
+      "missing_rate_price_firm_1": 0.1044776119402985
+    },
+    {
+      "feature": "color",
+      "train_missing_rate": 0.2094,
+      "test_missing_rate_or_absent": 0.23466666666666666,
+      "train_test_rate_delta": 0.02526666666666666,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 795,
+      "flexible_missing_rate": 0.209541381128097,
+      "discount_median_when_missing": 4.7,
+      "discount_median_when_present": 4.1,
+      "median_discount_difference": 0.6000000000000005,
+      "zero_discount_rate_when_missing": 0.2,
+      "zero_discount_rate_when_present": 0.20440146715571858,
+      "missing_rate_price_firm_0": 0.209541381128097,
+      "missing_rate_price_firm_1": 0.208955223880597
+    },
+    {
+      "feature": "seats",
+      "train_missing_rate": 0.1176,
+      "test_missing_rate_or_absent": 0.125,
+      "train_test_rate_delta": 0.007400000000000004,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 432,
+      "flexible_missing_rate": 0.11386399578281498,
+      "discount_median_when_missing": 3.6,
+      "discount_median_when_present": 4.3,
+      "median_discount_difference": -0.6999999999999997,
+      "zero_discount_rate_when_missing": 0.21296296296296297,
+      "zero_discount_rate_when_present": 0.20226055919095776,
+      "missing_rate_price_firm_0": 0.11386399578281498,
+      "missing_rate_price_firm_1": 0.12935323383084577
+    },
+    {
+      "feature": "doors",
+      "train_missing_rate": 0.1182,
+      "test_missing_rate_or_absent": 0.11366666666666667,
+      "train_test_rate_delta": -0.004533333333333334,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 444,
+      "flexible_missing_rate": 0.11702688455455983,
+      "discount_median_when_missing": 4.45,
+      "discount_median_when_present": 4.2,
+      "median_discount_difference": 0.25,
+      "zero_discount_rate_when_missing": 0.19594594594594594,
+      "zero_discount_rate_when_present": 0.2044776119402985,
+      "missing_rate_price_firm_0": 0.11702688455455983,
+      "missing_rate_price_firm_1": 0.12189054726368159
+    },
+    {
+      "feature": "price_mad",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "price_firm",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "origin",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "first_owner",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "service_history",
+      "train_missing_rate": 0.3436,
+      "test_missing_rate_or_absent": 0.35533333333333333,
+      "train_test_rate_delta": 0.011733333333333318,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 1281,
+      "flexible_missing_rate": 0.3376383763837638,
+      "discount_median_when_missing": 5.4,
+      "discount_median_when_present": 3.8,
+      "median_discount_difference": 1.6000000000000005,
+      "zero_discount_rate_when_missing": 0.1717408274785324,
+      "zero_discount_rate_when_present": 0.21965777954635893,
+      "missing_rate_price_firm_0": 0.3376383763837638,
+      "missing_rate_price_firm_1": 0.3623548922056385
+    },
+    {
+      "feature": "city",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "lat",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "lon",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "post_month",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "ad_weekday",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "ad_hour",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "seller_type",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "seller_id",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "seller_n_ads",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "seller_since_months",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "phone_verified",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "n_photos",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "title_length",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "desc_length",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_vitres_electriques",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_bluetooth",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_jantes_alu",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_climatisation",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_airbags",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_verrouillage_central",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_camera_recul",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_abs",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_sieges_cuir",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_limiteur_vitesse",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_regulateur_vitesse",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_radar_recul",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_ordinateur_bord",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_esp",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_gps",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "opt_toit_ouvrant",
+      "train_missing_rate": 0.0,
+      "test_missing_rate_or_absent": 0.0,
+      "train_test_rate_delta": 0.0,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 0,
+      "flexible_missing_rate": 0.0
+    },
+    {
+      "feature": "n_messages",
+      "train_missing_rate": 0.1028,
+      "test_missing_rate_or_absent": 1.0,
+      "train_test_rate_delta": 0.8972,
+      "column_absent_from_test": false,
+      "flexible_missing_n": 414,
+      "flexible_missing_rate": 0.10911966262519768,
+      "discount_median_when_missing": 4.1,
+      "discount_median_when_present": 4.3,
+      "median_discount_difference": -0.20000000000000018,
+      "zero_discount_rate_when_missing": 0.2463768115942029,
+      "zero_discount_rate_when_present": 0.19822485207100593,
+      "missing_rate_price_firm_0": 0.10911966262519768,
+      "missing_rate_price_firm_1": 0.08291873963515754
+    }
+  ],
+  "top_missingness_cooccurrences": [
+    {
+      "feature_a": "fuel",
+      "feature_b": "doors",
+      "n_both_missing": 8,
+      "jaccard": 0.01353637901861252,
+      "lift_vs_independence": 8.460236886632826
+    },
+    {
+      "feature_a": "fuel",
+      "feature_b": "seats",
+      "n_both_missing": 3,
+      "jaccard": 0.00505902192242833,
+      "lift_vs_independence": 3.188775510204081
+    },
+    {
+      "feature_a": "fuel",
+      "feature_b": "color",
+      "n_both_missing": 3,
+      "jaccard": 0.0028517110266159697,
+      "lift_vs_independence": 1.7908309455587388
+    },
+    {
+      "feature_a": "seats",
+      "feature_b": "n_messages",
+      "n_both_missing": 75,
+      "jaccard": 0.0730282375851996,
+      "lift_vs_independence": 1.2407686810132614
+    },
+    {
+      "feature_a": "fuel",
+      "feature_b": "body_type",
+      "n_both_missing": 1,
+      "jaccard": 0.001953125,
+      "lift_vs_independence": 1.2376237623762374
+    },
+    {
+      "feature_a": "fuel",
+      "feature_b": "n_messages",
+      "n_both_missing": 1,
+      "jaccard": 0.0019193857965451055,
+      "lift_vs_independence": 1.215953307392996
+    },
+    {
+      "feature_a": "seats",
+      "feature_b": "doors",
+      "n_both_missing": 84,
+      "jaccard": 0.07671232876712329,
+      "lift_vs_independence": 1.208605269518975
+    },
+    {
+      "feature_a": "doors",
+      "feature_b": "n_messages",
+      "n_both_missing": 72,
+      "jaccard": 0.0696999031945789,
+      "lift_vs_independence": 1.1850915483221078
+    },
+    {
+      "feature_a": "body_type",
+      "feature_b": "seats",
+      "n_both_missing": 66,
+      "jaccard": 0.06426484907497566,
+      "lift_vs_independence": 1.111335623358254
+    },
+    {
+      "feature_a": "service_history",
+      "feature_b": "n_messages",
+      "n_both_missing": 195,
+      "jaccard": 0.09572901325478646,
+      "lift_vs_independence": 1.1041252383778077
+    },
+    {
+      "feature_a": "version",
+      "feature_b": "seats",
+      "n_both_missing": 216,
+      "jaccard": 0.10588235294117647,
+      "lift_vs_independence": 1.101159888415798
+    },
+    {
+      "feature_a": "body_type",
+      "feature_b": "doors",
+      "n_both_missing": 65,
+      "jaccard": 0.06304558680892337,
+      "lift_vs_independence": 1.0889413814477893
+    },
+    {
+      "feature_a": "color",
+      "feature_b": "seats",
+      "n_both_missing": 133,
+      "jaccard": 0.08854860186418109,
+      "lift_vs_independence": 1.0801837449401919
+    },
+    {
+      "feature_a": "km",
+      "feature_b": "n_messages",
+      "n_both_missing": 89,
+      "jaccard": 0.0717163577759871,
+      "lift_vs_independence": 1.060978866254673
+    },
+    {
+      "feature_a": "version",
+      "feature_b": "body_type",
+      "n_both_missing": 178,
+      "jaccard": 0.08922305764411027,
+      "lift_vs_independence": 1.0565804781917039
+    },
+    {
+      "feature_a": "body_type",
+      "feature_b": "n_messages",
+      "n_both_missing": 54,
+      "jaccard": 0.05595854922279793,
+      "lift_vs_independence": 1.0401818391955926
+    },
+    {
+      "feature_a": "version",
+      "feature_b": "km",
+      "n_both_missing": 279,
+      "jaccard": 0.12653061224489795,
+      "lift_vs_independence": 1.0249153618281845
+    },
+    {
+      "feature_a": "doors",
+      "feature_b": "service_history",
+      "n_both_missing": 207,
+      "jaccard": 0.09847764034253093,
+      "lift_vs_independence": 1.0193649799377154
+    },
+    {
+      "feature_a": "km",
+      "feature_b": "body_type",
+      "n_both_missing": 84,
+      "jaccard": 0.06790622473726758,
+      "lift_vs_independence": 1.0192195690157249
+    },
+    {
+      "feature_a": "km",
+      "feature_b": "service_history",
+      "n_both_missing": 283,
+      "jaccard": 0.1257219013771657,
+      "lift_vs_independence": 1.0093531009609897
+    }
+  ],
+  "discount_by_number_of_missing_predictors_flexible_ads": [
+    {
+      "missing_count": 0,
+      "n": 720,
+      "median_discount": 2.9,
+      "mean_discount": 5.084027777777778,
+      "zero_rate": 0.21666666666666667
+    },
+    {
+      "missing_count": 1,
+      "n": 1311,
+      "median_discount": 4.0,
+      "mean_discount": 5.889397406559878,
+      "zero_rate": 0.2112890922959573
+    },
+    {
+      "missing_count": 2,
+      "n": 1095,
+      "median_discount": 4.7,
+      "mean_discount": 6.676438356164383,
+      "zero_rate": 0.1863013698630137
+    },
+    {
+      "missing_count": 3,
+      "n": 514,
+      "median_discount": 5.65,
+      "mean_discount": 7.380544747081712,
+      "zero_rate": 0.19844357976653695
+    },
+    {
+      "missing_count": 4,
+      "n": 134,
+      "median_discount": 7.1,
+      "mean_discount": 7.927611940298507,
+      "zero_rate": 0.21641791044776118
+    },
+    {
+      "missing_count": 5,
+      "n": 18,
+      "median_discount": 10.25,
+      "mean_discount": 9.972222222222221,
+      "zero_rate": 0.16666666666666666
+    },
+    {
+      "missing_count": 6,
+      "n": 2,
+      "median_discount": 8.95,
+      "mean_discount": 8.95,
+      "zero_rate": 0.5
+    }
+  ],
+  "interpretation_note": "Associations describe this sample and are not causal. n_messages is deliberately excluded from predictors because it is absent from test; its train/test missingness is shown.",
+  "target_missingness_metrics": {
+    "n_messages_train_missing_rate": 0.1028,
+    "n_messages_test_missing_or_absent_rate": 1.0
+  }
+}

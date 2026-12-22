@@ -1,0 +1,15 @@
+{
+  "rows": 5000,
+  "zero": 1787,
+  "strict_0_03": 0,
+  "minimal_0_03": 542,
+  "exact_03": 542,
+  "minimal_values": [
+    0.3
+  ],
+  "seller_type_counts": {
+    "private": 2957,
+    "dealer": 2043
+  },
+  "historical_error": "research_features.py compares seller_type to nonexistent professional; actual dealer"
+}

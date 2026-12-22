@@ -1,0 +1,13 @@
+{
+  "passed": false,
+  "projected_seconds": 33.928269519924655,
+  "threshold_gain": 0.03,
+  "mae": {
+    "A0": 3.7753,
+    "A1": 3.6533999999999995,
+    "Asep": 3.5326,
+    "A2": 3.7037,
+    "s11": 3.2097552893830614
+  },
+  "reason": "A2 must beat S11 by .03 and A0/A1"
+}

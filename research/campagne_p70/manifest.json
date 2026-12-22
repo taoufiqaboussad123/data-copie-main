@@ -1,0 +1,37 @@
+{
+  "files": {
+    "AMENDEMENT.md": "d1437fcf27e1ede1fa808ba235c00244451f543c865342e22409c4e748b8fb20",
+    "analyse.py": "b4b2c2a7baa969456e98e3553c16a5f082ce7638d8edd1309454bdafeb6e89f8",
+    "analyse_v2.py": "cdc8da70fe0d2e429c866091a58657a02e9077701b6fecd98576d448ec24f6fd",
+    "BILAN.md": "8ef7bfa99fbd8648da8cac821cb63f6abac753959545b9385a7d62823777ce23",
+    "diagnostics.py": "78def3d874cd15602eacd12681967eca59ac4e34c86b67022ad517966c27d48f",
+    "models.py": "ab90ae6f8ce2b82692281c5da7422c9294d158a8da5f1f856e0748bf490c5b5c",
+    "PROTOCOLE.md": "457e6ddc12e63bbd9de2f68b69112bef06bf5da193ec596e68fd82c7db46c77e",
+    "run.py": "51da35689c70ca2c6f8c9bce55d9d1149b4890530f5f42abbc9c6af3693d6365",
+    "run1\\analysis.json": "f60963d20fdc3519bc6dd4205e38d28b8245ccf568cec1ee8643bc695f049da5",
+    "run1\\fold_1.npz": "c7596c977c291e46f6dcf5a71c255b552f718ff6d4365cb11acee3ca813810d3",
+    "run1\\fold_1_fit.json": "58c28d54cc25ddc15f91ef6c9cdbbd9a187c2208488187517e2b6846e78352ea",
+    "run1\\gate.json": "4a03e3ccb5b90648f6e984157d38e2c5f27aa41732c21811ad70359b29c5c108",
+    "run1\\progress.json": "d993322d272e91370041ad98816df14f50350e4a9d338e95b5321db531f40caf",
+    "run1\\status.json": "d09f2991e4c7793e1c6970e55e3f9bbc450cd7d59ae154a84f8e23163d8b9da7",
+    "run2\\analysis.json": "cae158d833e01983ff16fb79f0c1bd5205a812502733eaa44c7f8cfc15e70ae1",
+    "run2\\diagnostics.json": "582338faf5c36f408e76e7b1b0f3f0982b034e475a55c5280e35aa918fddbfeb",
+    "run2\\fold_1.npz": "b1f3f1612b9e39160939ae99f87fa46809d3a4d8f6afeb3604d43dcf56cdb47c",
+    "run2\\fold_1_fit.json": "bd2cada5ab12f70c30e50630c9aa8684d89d60a457b4c3106f6b3b7444b5166c",
+    "run2\\gate.json": "d263db37122c840214ba5f364ae58adde4e3a35c5477730a41d3bee7f26556d0",
+    "run2\\progress.json": "deda0c5075bad99a48928879164a6127bf68cd0ea7119f45557227ad3b1097b7",
+    "run2\\status.json": "95bea37f4457b198dd3b94695c54e64f52f56867bce9331c38551ebb2e0d2d33",
+    "run_v2.py": "c9d8fcddd77b5fa67284ff840ce265d4b4f27c204d5021bde443257195da8c5c"
+  },
+  "inputs": {
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research/campagne_p45/oof_aligned.npz": "22fcde6244e6816b4c668fc636c65220674396d5a37ba2a3ea1cc6fd1f2e78bc"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "threadpoolctl": "3.8.0"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": "incomplete_one_outer_fold",
+  "python": "3.13.15",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0"
+  },
+  "outer_seed": 220319,
+  "reserved_seeds_used": [],
+  "completed_outer_folds": [
+    1
+  ],
+  "historical_code": "run_executed.py",
+  "corrected_code": "run.py",
+  "sha256": {
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research/campagne_p28/.gitignore": "34c9589da04e1159022a53bf2a4e31b5d2c97f7e1ee7e36d4efe6795811360b6",
+    "research/campagne_p28/analyse_brute.json": "04cdedb0cc3740cf22e98c554a9b0788e6f6a7cfdb6af18c1c217b0f642c0ae8",
+    "research/campagne_p28/analyse_partielle.json": "6e7f96c65c55dd1aaa627f8f1311c3ad6d219340a99ee701d44755c55c2fe821",
+    "research/campagne_p28/analyse_partielle.py": "a4bf75b6bc00a35b854853e6974937752129a826d0381a802bd71ef987b088af",
+    "research/campagne_p28/BILAN.md": "73e026e54fdc41768c1247bf5ace6631e859923ece3c3cce763fe1921158b3c9",
+    "research/campagne_p28/fold_1.npz": "1cb8be63207ad528f508c401e8df34d3e677064fd8df10dc77f508357a67b8b4",
+    "research/campagne_p28/manifest.py": "25c8327738edfca3c7620dfa507fbbc9d7bca141ac326228dfc54af054aa76f4",
+    "research/campagne_p28/mesures_brutes.csv": "ba460752f3c73474fb2c1ec6e804d853eb2e2253c2a20f1ac18497174e758441",
+    "research/campagne_p28/mesures_partielles.csv": "89de66966ca65ba5a41a1344bde6f8c989ee102c0d73bc316905e785aa599876",
+    "research/campagne_p28/phase0.json": "f880576e39beb35bc93b755dc5e504bfc9646ee3cde703b7f8e82c7a00170e4f",
+    "research/campagne_p28/phase0.py": "6273b989a578c76ea5869656e4643ddc5b5618a34cb1ceaaf4f405cdc4e13d2f",
+    "research/campagne_p28/progress.json": "07bb735570a3d1dcbac99ad03d5169453a2beeacdcd352c3363313813b71c70b",
+    "research/campagne_p28/PROTOCOLE.md": "4b10e5e09fc360c35d6fe6a654fbcf36156d3972a2b6c46a7b21a6cffb45e770",
+    "research/campagne_p28/run.py": "e6e7fee0b77820f3b62d1444736a71b3ef07282629c7be93d68289901f430669",
+    "research/campagne_p28/run_executed.py": "332a18931a9017fe293d10dca17359629a78a2d717de48a9a333b3c56b0bbf17",
+    "research/campagne_p28/SYNTHESE.md": "1ba4bf1ec6175d8dbd59edc54b6799e59d0e901c510173759642dd479210cda5",
+    "research/submission9/manifest.json": "47e9347437134ba18d7db1b49a3458b698063deee12042e213ecc2dd122c7ab1",
+    "submissions/submission9_blend_p26.csv": "391decc7f006f5fdc766e65a2b95bd3c1cc3cd4f7e79eaab5b6f3fbca0f0f162",
+    "uv.lock": "4e96f329d956804ae0bd5f9ed56c8d58d964738c6c8e8401e7e1abf11daeba50"
+  }
+}

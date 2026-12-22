@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "s8": {
+      "mae": 3.1225931172046826,
+      "fold_mae": [
+        3.340518978580071,
+        3.0994616347405155,
+        3.0451715031286914,
+        2.947977326501089,
+        3.1798361430730453
+      ],
+      "residual_corr_s8": 1.0,
+      "opposite_sign_s8": 0.0,
+      "mean_abs_prediction_change": 0.0
+    },
+    "selected": {
+      "mae": 3.113041412465825,
+      "fold_mae": [
+        3.289015304281426,
+        3.083821176173521,
+        3.064557112300043,
+        2.947977326501089,
+        3.1798361430730453
+      ],
+      "residual_corr_s8": 0.9915290608443241,
+      "opposite_sign_s8": 0.0266,
+      "mean_abs_prediction_change": 0.31771424981327284
+    }
+  },
+  "contrasts": {
+    "selected": {
+      "gain": 0.00955170473885763,
+      "fold_gains": [
+        0.05150367429864574,
+        0.015640458566994173,
+        -0.01938560917135176,
+        0.0,
+        0.0
+      ],
+      "ci95_corrected": [
+        -0.008701011342519072,
+        0.027804420820234335
+      ],
+      "fraction_lower_absolute_error": 0.2214,
+      "selected": false
+    }
+  },
+  "residual_correlations": {
+    "s8": {
+      "s8": 1.0,
+      "selected": 0.991529060844324
+    },
+    "selected": {
+      "s8": 0.9915290608443241,
+      "selected": 0.9999999999999998
+    }
+  },
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 250320,
+    "clusters": 3086,
+    "critical": 1.959963984540054,
+    "method": "seller cluster bootstrap SE, Bonferroni normal"
+  },
+  "first_fold_fixed_alpha_mae": {
+    "0.5": 3.3399701050712456,
+    "1.5": 3.3405189785800715,
+    "5": 3.326458869563441,
+    "15": 3.289015304281426
+  },
+  "auxiliary_mean": {
+    "1.5": {
+      "log_net_mae": 0.15627043668897808,
+      "A_mean_abs_change": 0.0,
+      "B_mean_abs_change": 0.0
+    },
+    "0.5": {
+      "log_net_mae": 0.15451006029954337,
+      "A_mean_abs_change": 0.028463307113901694,
+      "B_mean_abs_change": 0.00697351949171351
+    },
+    "5.0": {
+      "log_net_mae": 0.1634950775882412,
+      "A_mean_abs_change": 0.034920067782772866,
+      "B_mean_abs_change": 0.006857811019899002
+    },
+    "15.0": {
+      "log_net_mae": 0.17471137060125477,
+      "A_mean_abs_change": 0.06746786427776981,
+      "B_mean_abs_change": 0.01183909026009371
+    }
+  }
+}

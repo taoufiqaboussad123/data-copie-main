@@ -1,0 +1,31 @@
+{
+  "files": {
+    "analyse.py": "29b0086e2c7cd7928c243cd8591e80f2fd51b9c4955f2ba9c9f1d989638765ca",
+    "BILAN.md": "a7138b426f4100336512130f35b6c653aabc24dbc15e4e48fd9886bc86e59276",
+    "fold_730001_1.npz": "dc4354dae2ace99cbb183fd1670135dbd7ce1afb842be900fc676a10595cf046",
+    "fold_730001_2.npz": "5d945959c620594226af7be7555efbab5f39988c609c9ebcf0b311332370d973",
+    "fold_730001_3.npz": "4dda5a041e34ee03b5e8afb7da0a21ba91908dc02ce69aab592e1ce372efc8ec",
+    "fold_730001_4.npz": "994cf74a464fee66302807622f07fb35f266fcfe181bbed2aa30056aaaea77c4",
+    "fold_730001_5.npz": "f6dc46b4a76e918565e89bcaf6dda35582adda5d6631e1584bea2a8472fdd8d2",
+    "fold_730002_1.npz": "271cd37585ec1103e1c9ee756ac818cf4b031490c278fa381a6b4b16c410f230",
+    "fold_730002_2.npz": "70acd2a299c32cc693e33eac3aade37b5f725ace1598ad4677d7f98562223cca",
+    "fold_730002_3.npz": "5bb3730af7ac7f1460576aba09b0d1b8958f161bcf268e53ce2723b5c598d654",
+    "fold_730002_4.npz": "4322cd24efbe60adf72df03d2c51160b02f6a6d1ab1ba49d09105fc617ccee01",
+    "fold_730002_5.npz": "f7bdccd9833e4fc284bc81b3cbdec2aa257aca42e0b8751426302c37dc28115c",
+    "launch.py": "fdd845defb77f269fe73e8800ecc428fcc998b05dd7f42e70508ade7e2109309",
+    "oof_aligned.npz": "2845d5c79661b27e460c11da8749b30b22dabbb7351d4bbea2f676e43d071d98",
+    "PROTOCOLE.md": "c208a6aa81b05588b56729d579e832367c311f9903b96fc9e4ab7f08e6fa082e",
+    "results.json": "7fb2593fe3abfad89e873d2c132b04b18f7ec8df22b2404e645611d7949e7477",
+    "status.json": "68ddc7e6e29fa3ec579af25acd10f201334633b66f12462f948be1bb7b08e74c",
+    "worker.py": "97af69e85f78b0400e805a78758d6e3624a49ac3cf6e8d101b3417a4c0339d90",
+    "workers.log": "cfd75af9e64e07877ecda2d5315df2c5efb8beda89fd282775b413026e843ff4"
+  },
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "lightgbm": "4.7.0"
+  }
+}

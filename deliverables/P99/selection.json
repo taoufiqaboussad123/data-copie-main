@@ -1,0 +1,1 @@
+{"rules":[["except_private_flex_missing","hedcal::resid_proxy_relative_1.0",0.35],["private_flex_known","geofield::raw_3_0.02",0.40],["dealer_flex","risk::full_tail_small_proxy_0.06",0.50],["firm","gen::gmm_0.5_sqrt",0.25],["private_flex_missing","risk::compact_rel_large_proxy_0.15",0.25]]}

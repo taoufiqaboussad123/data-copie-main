@@ -1,0 +1,40 @@
+{
+  "external_fold": 1,
+  "n_eval": 1000,
+  "seed": 220319,
+  "internal": 790001,
+  "bootstrap": 790079,
+  "CPU": [
+    22,
+    11
+  ],
+  "eval_seconds": 0.9689999999827705,
+  "sha256": {
+    "research/campagne_p79/PROTOCOLE.md": "698192a998b4838b00f98dfd04e008f56b36f146707ca350d21711e926f46826",
+    "research/campagne_p79/nested.py": "8aab7ea198286ef69af89d6a7b8874711c16f5022f011aabb9dcb07f1ae57490",
+    "research/campagne_p79/fit.py": "db7f46be43a380b4bc5cabaff13c212681d834369262572b3d525667db79229e",
+    "research/campagne_p79/evaluate.py": "30a148ec843867edf7440d8a0f381e54498fe42bc4402fdf7f71492adb32f47b",
+    "research/campagne_p79/predictions.npz": "034e04fd17134e7a71b1acc77d266b148d8698d545c22342a4b11fc773d20bd7",
+    "research/campagne_p79/fit.json": "12e3b3a607f4d020a0c64df9b7bb1cae514d4c74d93ac47c780e3a1379f7404f",
+    "research/campagne_p79/inner_1.npz": "e500a4b928196486407417a89c848f083c4c236370c6fc7dc9c5b4090ffa4886",
+    "research/campagne_p79/inner_2.npz": "ae3152f4706fb9ef76c2cd7f66b171b2cf7d25eed4d4d08c04ae6e281e20af96",
+    "research/campagne_p79/inner_3.npz": "26a3394d9c81efb66055cf95ca917e6529133eaf308eec12ddd9000cc9af4aab",
+    "research/campagne_p79/scores.csv": "56172e2dae70f503065af36a1cc26a3280e88aaf3c9a766637770c35ca404cac",
+    "research/campagne_p79/comparaisons.csv": "70bab3b7947c82efd9733b21d3adfb5aa234bef3c22611e7dcf6252f0f3b1af6",
+    "research/campagne_p79/villes.csv": "826d090a3e3d67c98b9ab5691558ee8d817fc65c470e6d351df62103f1ee1398",
+    "research/campagne_p79/deplacements.csv": "16c88e09a0a93efa0b1bffa525ad2ae6f36a27a6a583ddbf77e1d9e9ab3dd547",
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research/campagne_p45/oof_aligned.npz": "22fcde6244e6816b4c668fc636c65220674396d5a37ba2a3ea1cc6fd1f2e78bc",
+    "research/campagne_p22/fold_1.npz": "d11ceed1dbf6c624f2ee52c1f4330e42a5ba62d22c7b2e698da24b690adadb91",
+    "research/campagne_p53/run.py": "85b6505e751cbaa92e2032a3219dc3875e224ae11ff572c9198a0346287138c4",
+    "research/campagne_p46/run.py": "cb974440d0eb9727fcdd831626a1aea5af6f5c292404ce5a3e495788e2fef6aa",
+    "research/campagne_p44/run.py": "94ab50cab52adb24c1d0d1e1516dea89a5376f8ac8c9f3eb6a47fb3cee228414",
+    "research/submission8/prepare.py": "9fcc715167f3e770f795bd7cff244be3f5c34b63b252a460aaea1616212ea9f6",
+    "research/campagne_p22/run.py": "6bc827aa450befd4b7fc47a1bb501ba6265f1bdeda80754dccef67ddffe6b2d9",
+    "research/campagne_p20/run_p20a.py": "d2de11e3c7bcc8e62da68b709394dbc9c868452efd3667363aa3d2d0af5b32a2",
+    "research/campagne_p20/run_p20d.py": "b162c834d253daeed23dfc4642fbf7f9f0f66517916eca7e9e1f72c816a74015",
+    "research/campagne_p9/run_lambda_screen.py": "669e45c5e907386914e9ae6d748d2ed80418b30035d8ccf0dc39c2969b3e9cf1",
+    "research/campagne_01/validation.py": "f9ef1155ea51ccf74aa63f44eabc26232a5482e14d45628f9e247f7c9f187ab4",
+    "research/campagne_01/decote.py": "c6d3fa8fbbad105dddd909bdd7600363c842d047cf41aaf0d8f6cdfd6f5f4ed2"
+  }
+}

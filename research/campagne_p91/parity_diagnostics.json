@@ -1,0 +1,52 @@
+{
+  "parity": {
+    "seed": 84471613,
+    "fold": 1,
+    "rows": 1000,
+    "mean_abs": 0.1541617395349419,
+    "max_abs": 1.4486975273353533,
+    "discrepancies": 535,
+    "tolerance": 1e-08,
+    "atoms": {
+      "0.0": {
+        "archived": 354,
+        "reconstructed": 354,
+        "assignment_disagreements": 0
+      },
+      "0.3": {
+        "archived": 97,
+        "reconstructed": 97,
+        "assignment_disagreements": 0
+      }
+    },
+    "gate_passed": false
+  },
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10"
+  },
+  "retry": {
+    "seed": 84471613,
+    "fold": 1,
+    "n": 1000,
+    "parity_max": 1.4486975273353533,
+    "parity_mean": 0.1541617395349419,
+    "discrepancies": 535,
+    "historical_n_jobs": 4,
+    "difference_from_first_cdf": {
+      "p0": 0.0,
+      "pm": 0.0,
+      "q": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "amount": 0.0
+    },
+    "passed": false
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "n": 5000,
+  "price_normalized": 63,
+  "target_max_tenth_error": 0.0,
+  "counts": {
+    "zero": 1787,
+    "atom03": 542,
+    "tail": 2671
+  },
+  "price_multiple_counts": {
+    "100": 5000,
+    "500": 5000,
+    "1000": 2485,
+    "5000": 533
+  },
+  "exact_price_movable": 1059,
+  "tail_grid": {
+    "D:100": {
+      "mean_fraction_ticks_kept": 0.7906951855191182,
+      "median_fraction_ticks_kept": 1.0,
+      "observed_coverage": 0.7865967802321228
+    },
+    "D:500": {
+      "mean_fraction_ticks_kept": 0.29807280320932844,
+      "median_fraction_ticks_kept": 0.2226680040120361,
+      "observed_coverage": 0.30924747285660803
+    },
+    "D:1000": {
+      "mean_fraction_ticks_kept": 0.1575032097415421,
+      "median_fraction_ticks_kept": 0.11133400200601805,
+      "observed_coverage": 0.16585548483713966
+    },
+    "D:5000": {
+      "mean_fraction_ticks_kept": 0.03160173143916963,
+      "median_fraction_ticks_kept": 0.022066198595787363,
+      "observed_coverage": 0.03369524522650692
+    },
+    "Pnet:100": {
+      "mean_fraction_ticks_kept": 0.7906951855191182,
+      "median_fraction_ticks_kept": 1.0,
+      "observed_coverage": 0.7865967802321228
+    },
+    "Pnet:500": {
+      "mean_fraction_ticks_kept": 0.29807280320932844,
+      "median_fraction_ticks_kept": 0.2226680040120361,
+      "observed_coverage": 0.30924747285660803
+    },
+    "Pnet:1000": {
+      "mean_fraction_ticks_kept": 0.15785957648309962,
+      "median_fraction_ticks_kept": 0.1123370110330993,
+      "observed_coverage": 0.1654810932235118
+    },
+    "Pnet:5000": {
+      "mean_fraction_ticks_kept": 0.032434255217918824,
+      "median_fraction_ticks_kept": 0.023069207622868605,
+      "observed_coverage": 0.03481842006739049
+    }
+  },
+  "seconds": 3.6935206999769434
+}

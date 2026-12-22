@@ -1,0 +1,342 @@
+{
+  "actions": [
+    "base",
+    "base+0.25*surrogate",
+    "base+0.5*surrogate",
+    "base+0.75*surrogate",
+    "base+1*surrogate",
+    "base+0.25*dist",
+    "base+0.5*dist",
+    "base+0.75*dist",
+    "base+1*dist",
+    "base+0.25*direct",
+    "base+0.5*direct",
+    "base+0.75*direct",
+    "base+1*direct",
+    "base+0.25*ordinal",
+    "base+0.5*ordinal",
+    "base+0.75*ordinal",
+    "base+1*ordinal",
+    "base+0.25*ordinal_focus",
+    "base+0.5*ordinal_focus",
+    "base+0.75*ordinal_focus",
+    "base+1*ordinal_focus",
+    "base+0.25*param",
+    "base+0.5*param",
+    "base+0.75*param",
+    "base+1*param",
+    "base+0.25*param_missing",
+    "base+0.5*param_missing",
+    "base+0.75*param_missing",
+    "base+1*param_missing",
+    "base+0.25*hurdle",
+    "base+0.5*hurdle",
+    "base+0.75*hurdle",
+    "base+1*hurdle",
+    "base+0.25*domain_lad",
+    "base+0.5*domain_lad",
+    "base+0.75*domain_lad",
+    "base+1*domain_lad",
+    "base+0.25*geo_kernel",
+    "base+0.5*geo_kernel",
+    "base+0.75*geo_kernel",
+    "base+1*geo_kernel",
+    "base+0.25*zero",
+    "base+0.5*zero",
+    "base+0.75*zero",
+    "base+1*zero",
+    "base+0.25*atom",
+    "base+0.5*atom",
+    "base+0.75*atom",
+    "base+1*atom",
+    "surrogate+dist",
+    "surrogate+direct",
+    "surrogate+ordinal",
+    "surrogate+ordinal_focus",
+    "surrogate+param",
+    "surrogate+param_missing",
+    "surrogate+hurdle",
+    "surrogate+domain_lad",
+    "surrogate+geo_kernel",
+    "dist+direct",
+    "dist+ordinal",
+    "dist+ordinal_focus",
+    "dist+param",
+    "dist+param_missing",
+    "dist+hurdle",
+    "dist+domain_lad",
+    "dist+geo_kernel",
+    "direct+ordinal",
+    "direct+ordinal_focus",
+    "direct+param",
+    "direct+param_missing",
+    "direct+hurdle",
+    "direct+domain_lad",
+    "direct+geo_kernel",
+    "ordinal+ordinal_focus",
+    "ordinal+param",
+    "ordinal+param_missing",
+    "ordinal+hurdle",
+    "ordinal+domain_lad",
+    "ordinal+geo_kernel",
+    "ordinal_focus+param",
+    "ordinal_focus+param_missing",
+    "ordinal_focus+hurdle",
+    "ordinal_focus+domain_lad",
+    "ordinal_focus+geo_kernel",
+    "param+param_missing",
+    "param+hurdle",
+    "param+domain_lad",
+    "param+geo_kernel",
+    "param_missing+hurdle",
+    "param_missing+domain_lad",
+    "param_missing+geo_kernel",
+    "hurdle+domain_lad",
+    "hurdle+geo_kernel",
+    "domain_lad+geo_kernel"
+  ],
+  "variants": {
+    "d0_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 92,
+        "leaf": true,
+        "mean_loss": 3.0311452163478063
+      },
+      "actions": {
+        "hurdle+geo_kernel": 1000
+      }
+    },
+    "d1_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 92,
+        "leaf": false,
+        "mean_loss": 3.0311452163478063,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.06995154448734116,
+        "left": {
+          "n": 3076,
+          "action": 92,
+          "leaf": true,
+          "mean_loss": 3.363594876826369
+        },
+        "right": {
+          "n": 924,
+          "action": 8,
+          "leaf": true,
+          "mean_loss": 1.8195080871046085
+        }
+      },
+      "actions": {
+        "base+1*dist": 282,
+        "hurdle+geo_kernel": 718
+      }
+    },
+    "d2_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 92,
+        "leaf": false,
+        "mean_loss": 3.0311452163478063,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.06995154448734116,
+        "left": {
+          "n": 3076,
+          "action": 92,
+          "leaf": false,
+          "mean_loss": 3.363594876826369,
+          "feature": "missing_km",
+          "threshold": 0.0,
+          "gain": 0.01882753080976022,
+          "left": {
+            "n": 2553,
+            "action": 92,
+            "leaf": true,
+            "mean_loss": 2.788214157455237
+          },
+          "right": {
+            "n": 523,
+            "action": 80,
+            "leaf": true,
+            "mean_loss": 5.930373040328774
+          }
+        },
+        "right": {
+          "n": 924,
+          "action": 8,
+          "leaf": false,
+          "mean_loss": 1.8195080871046085,
+          "feature": "surrogate",
+          "threshold": 2.39702676632198e-05,
+          "gain": 0.008973944563578726,
+          "left": {
+            "n": 577,
+            "action": 40,
+            "leaf": true,
+            "mean_loss": 1.3636871580176675
+          },
+          "right": {
+            "n": 347,
+            "action": 8,
+            "leaf": true,
+            "mean_loss": 2.5225517939039146
+          }
+        }
+      },
+      "actions": {
+        "base+1*dist": 86,
+        "base+1*geo_kernel": 196,
+        "ordinal_focus+param_missing": 111,
+        "hurdle+geo_kernel": 607
+      }
+    },
+    "d2_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 92,
+        "leaf": false,
+        "mean_loss": 3.0311452163478063,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.06995154448734116,
+        "left": {
+          "n": 3076,
+          "action": 92,
+          "leaf": false,
+          "mean_loss": 3.363594876826369,
+          "feature": "missing_km",
+          "threshold": 0.0,
+          "gain": 0.01882753080976022,
+          "left": {
+            "n": 2553,
+            "action": 92,
+            "leaf": true,
+            "mean_loss": 2.788214157455237
+          },
+          "right": {
+            "n": 523,
+            "action": 80,
+            "leaf": true,
+            "mean_loss": 5.930373040328774
+          }
+        },
+        "right": {
+          "n": 924,
+          "action": 8,
+          "leaf": true,
+          "mean_loss": 1.8195080871046085
+        }
+      },
+      "actions": {
+        "base+1*dist": 282,
+        "ordinal_focus+param_missing": 111,
+        "hurdle+geo_kernel": 607
+      }
+    },
+    "d3_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 92,
+        "leaf": false,
+        "mean_loss": 3.0311452163478063,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.06995154448734116,
+        "left": {
+          "n": 3076,
+          "action": 92,
+          "leaf": false,
+          "mean_loss": 3.363594876826369,
+          "feature": "missing_km",
+          "threshold": 0.0,
+          "gain": 0.01882753080976022,
+          "left": {
+            "n": 2553,
+            "action": 92,
+            "leaf": true,
+            "mean_loss": 2.788214157455237
+          },
+          "right": {
+            "n": 523,
+            "action": 80,
+            "leaf": true,
+            "mean_loss": 5.930373040328774
+          }
+        },
+        "right": {
+          "n": 924,
+          "action": 8,
+          "leaf": false,
+          "mean_loss": 1.8195080871046085,
+          "feature": "surrogate",
+          "threshold": 2.39702676632198e-05,
+          "gain": 0.008973944563578726,
+          "left": {
+            "n": 577,
+            "action": 40,
+            "leaf": true,
+            "mean_loss": 1.3636871580176675
+          },
+          "right": {
+            "n": 347,
+            "action": 8,
+            "leaf": true,
+            "mean_loss": 2.5225517939039146
+          }
+        }
+      },
+      "actions": {
+        "base+1*dist": 86,
+        "base+1*geo_kernel": 196,
+        "ordinal_focus+param_missing": 111,
+        "hurdle+geo_kernel": 607
+      }
+    },
+    "d3_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 92,
+        "leaf": false,
+        "mean_loss": 3.0311452163478063,
+        "feature": "firm",
+        "threshold": 0.0,
+        "gain": 0.06995154448734116,
+        "left": {
+          "n": 3076,
+          "action": 92,
+          "leaf": false,
+          "mean_loss": 3.363594876826369,
+          "feature": "missing_km",
+          "threshold": 0.0,
+          "gain": 0.01882753080976022,
+          "left": {
+            "n": 2553,
+            "action": 92,
+            "leaf": true,
+            "mean_loss": 2.788214157455237
+          },
+          "right": {
+            "n": 523,
+            "action": 80,
+            "leaf": true,
+            "mean_loss": 5.930373040328774
+          }
+        },
+        "right": {
+          "n": 924,
+          "action": 8,
+          "leaf": true,
+          "mean_loss": 1.8195080871046085
+        }
+      },
+      "actions": {
+        "base+1*dist": 282,
+        "ordinal_focus+param_missing": 111,
+        "hurdle+geo_kernel": 607
+      }
+    }
+  }
+}

@@ -1,0 +1,530 @@
+{
+  "strong_type_0.5_0.005": {
+    "0": "zero@0.40",
+    "1": "param@0.25",
+    "2": "geo_kernel@0.40",
+    "3": "param@0.40"
+  },
+  "strong_type_0.5_0.02": {
+    "0": "P96",
+    "1": "param@0.25",
+    "2": "geo_kernel@0.40",
+    "3": "param@0.40"
+  },
+  "strong_type_1.0_0.005": {
+    "0": "P96",
+    "1": "param@0.25",
+    "2": "geo_kernel@0.40",
+    "3": "param@0.40"
+  },
+  "strong_type_1.0_0.02": {
+    "0": "P96",
+    "1": "param@0.25",
+    "2": "geo_kernel@0.40",
+    "3": "param@0.40"
+  },
+  "strong_type_km_0.5_0.005": {
+    "0": "geo_kernel@0.40",
+    "1": "domain_lad@0.15",
+    "2": "param@0.40",
+    "3": "param@0.25",
+    "4": "zero@0.40",
+    "5": "P96",
+    "6": "P96",
+    "7": "P96"
+  },
+  "strong_type_km_0.5_0.02": {
+    "0": "geo_kernel@0.40",
+    "1": "P96",
+    "2": "param@0.40",
+    "3": "param@0.25",
+    "4": "zero@0.40",
+    "5": "P96",
+    "6": "P96",
+    "7": "P96"
+  },
+  "strong_type_km_1.0_0.005": {
+    "0": "geo_kernel@0.40",
+    "1": "P96",
+    "2": "param@0.40",
+    "3": "param@0.25",
+    "4": "zero@0.40",
+    "5": "P96",
+    "6": "P96",
+    "7": "P96"
+  },
+  "strong_type_km_1.0_0.02": {
+    "0": "geo_kernel@0.40",
+    "1": "P96",
+    "2": "param@0.40",
+    "3": "param@0.25",
+    "4": "P96",
+    "5": "P96",
+    "6": "P96",
+    "7": "P96"
+  },
+  "strong_private_flex_0.5_0.005": {
+    "0": "param@0.40",
+    "1": "geo_kernel@0.40"
+  },
+  "strong_private_flex_0.5_0.02": {
+    "0": "param@0.40",
+    "1": "geo_kernel@0.40"
+  },
+  "strong_private_flex_1.0_0.005": {
+    "0": "param@0.25",
+    "1": "geo_kernel@0.40"
+  },
+  "strong_private_flex_1.0_0.02": {
+    "0": "P96",
+    "1": "geo_kernel@0.40"
+  },
+  "strong_tree0_300": {
+    "tree": {
+      "n": 4000,
+      "action": 0,
+      "leaf": true,
+      "mean_loss": 3.006464726146083
+    },
+    "actions": {
+      "P96": 1000
+    }
+  },
+  "strong_tree0_500": {
+    "tree": {
+      "n": 4000,
+      "action": 0,
+      "leaf": true,
+      "mean_loss": 3.006464726146083
+    },
+    "actions": {
+      "P96": 1000
+    }
+  },
+  "strong_tree1_300": {
+    "tree": {
+      "n": 4000,
+      "action": 0,
+      "leaf": false,
+      "mean_loss": 3.006464726146083,
+      "feature": "missing_km",
+      "threshold": 0.0,
+      "gain": 0.007621383718650691,
+      "left": {
+        "n": 3351,
+        "action": 14,
+        "leaf": true,
+        "mean_loss": 2.530993122571173
+      },
+      "right": {
+        "n": 649,
+        "action": 0,
+        "leaf": true,
+        "mean_loss": 5.294531229238974
+      }
+    },
+    "actions": {
+      "P96": 167,
+      "geo_kernel@0.25": 833
+    }
+  },
+  "strong_tree1_500": {
+    "tree": {
+      "n": 4000,
+      "action": 0,
+      "leaf": false,
+      "mean_loss": 3.006464726146083,
+      "feature": "missing_km",
+      "threshold": 0.0,
+      "gain": 0.007621383718650691,
+      "left": {
+        "n": 3351,
+        "action": 14,
+        "leaf": true,
+        "mean_loss": 2.530993122571173
+      },
+      "right": {
+        "n": 649,
+        "action": 0,
+        "leaf": true,
+        "mean_loss": 5.294531229238974
+      }
+    },
+    "actions": {
+      "P96": 167,
+      "geo_kernel@0.25": 833
+    }
+  },
+  "strong_tree2_300": {
+    "tree": {
+      "n": 4000,
+      "action": 0,
+      "leaf": false,
+      "mean_loss": 3.006464726146083,
+      "feature": "missing_km",
+      "threshold": 0.0,
+      "gain": 0.007621383718650691,
+      "left": {
+        "n": 3351,
+        "action": 14,
+        "leaf": true,
+        "mean_loss": 2.530993122571173
+      },
+      "right": {
+        "n": 649,
+        "action": 0,
+        "leaf": true,
+        "mean_loss": 5.294531229238974
+      }
+    },
+    "actions": {
+      "P96": 167,
+      "geo_kernel@0.25": 833
+    }
+  },
+  "strong_tree2_500": {
+    "tree": {
+      "n": 4000,
+      "action": 0,
+      "leaf": false,
+      "mean_loss": 3.006464726146083,
+      "feature": "missing_km",
+      "threshold": 0.0,
+      "gain": 0.007621383718650691,
+      "left": {
+        "n": 3351,
+        "action": 14,
+        "leaf": true,
+        "mean_loss": 2.530993122571173
+      },
+      "right": {
+        "n": 649,
+        "action": 0,
+        "leaf": true,
+        "mean_loss": 5.294531229238974
+      }
+    },
+    "actions": {
+      "P96": 167,
+      "geo_kernel@0.25": 833
+    }
+  },
+  "strong_tree3_300": {
+    "tree": {
+      "n": 4000,
+      "action": 0,
+      "leaf": false,
+      "mean_loss": 3.006464726146083,
+      "feature": "missing_km",
+      "threshold": 0.0,
+      "gain": 0.007621383718650691,
+      "left": {
+        "n": 3351,
+        "action": 14,
+        "leaf": true,
+        "mean_loss": 2.530993122571173
+      },
+      "right": {
+        "n": 649,
+        "action": 0,
+        "leaf": true,
+        "mean_loss": 5.294531229238974
+      }
+    },
+    "actions": {
+      "P96": 167,
+      "geo_kernel@0.25": 833
+    }
+  },
+  "strong_tree3_500": {
+    "tree": {
+      "n": 4000,
+      "action": 0,
+      "leaf": false,
+      "mean_loss": 3.006464726146083,
+      "feature": "missing_km",
+      "threshold": 0.0,
+      "gain": 0.007621383718650691,
+      "left": {
+        "n": 3351,
+        "action": 14,
+        "leaf": true,
+        "mean_loss": 2.530993122571173
+      },
+      "right": {
+        "n": 649,
+        "action": 0,
+        "leaf": true,
+        "mean_loss": 5.294531229238974
+      }
+    },
+    "actions": {
+      "P96": 167,
+      "geo_kernel@0.25": 833
+    }
+  },
+  "base_type_0.5_0.005": {
+    "0": "param_missing@0.40",
+    "1": "param@0.40",
+    "2": "geo_kernel@0.40",
+    "3": "param@0.40"
+  },
+  "base_type_0.5_0.02": {
+    "0": "P96",
+    "1": "param@0.40",
+    "2": "geo_kernel@0.40",
+    "3": "param@0.40"
+  },
+  "base_type_1.0_0.005": {
+    "0": "zero@0.25",
+    "1": "param@0.40",
+    "2": "geo_kernel@0.40",
+    "3": "param@0.40"
+  },
+  "base_type_1.0_0.02": {
+    "0": "P96",
+    "1": "param@0.40",
+    "2": "geo_kernel@0.40",
+    "3": "param@0.40"
+  },
+  "base_type_km_0.5_0.005": {
+    "0": "geo_kernel@0.40",
+    "1": "param@0.25",
+    "2": "param@0.40",
+    "3": "param@0.40",
+    "4": "zero@0.40",
+    "5": "P96",
+    "6": "P96",
+    "7": "P96"
+  },
+  "base_type_km_0.5_0.02": {
+    "0": "geo_kernel@0.40",
+    "1": "param@0.25",
+    "2": "param@0.40",
+    "3": "param@0.40",
+    "4": "zero@0.40",
+    "5": "P96",
+    "6": "P96",
+    "7": "P96"
+  },
+  "base_type_km_1.0_0.005": {
+    "0": "geo_kernel@0.40",
+    "1": "param@0.15",
+    "2": "param@0.40",
+    "3": "param@0.40",
+    "4": "zero@0.40",
+    "5": "P96",
+    "6": "P96",
+    "7": "P96"
+  },
+  "base_type_km_1.0_0.02": {
+    "0": "geo_kernel@0.40",
+    "1": "P96",
+    "2": "param@0.40",
+    "3": "param@0.40",
+    "4": "zero@0.40",
+    "5": "P96",
+    "6": "P96",
+    "7": "P96"
+  },
+  "base_private_flex_0.5_0.005": {
+    "0": "param@0.40",
+    "1": "geo_kernel@0.40"
+  },
+  "base_private_flex_0.5_0.02": {
+    "0": "param@0.40",
+    "1": "geo_kernel@0.40"
+  },
+  "base_private_flex_1.0_0.005": {
+    "0": "param@0.40",
+    "1": "geo_kernel@0.40"
+  },
+  "base_private_flex_1.0_0.02": {
+    "0": "param@0.40",
+    "1": "geo_kernel@0.40"
+  },
+  "base_tree0_300": {
+    "tree": {
+      "n": 4000,
+      "action": 5,
+      "leaf": true,
+      "mean_loss": 3.0160892967014505
+    },
+    "actions": {
+      "param@0.25": 1000
+    }
+  },
+  "base_tree0_500": {
+    "tree": {
+      "n": 4000,
+      "action": 5,
+      "leaf": true,
+      "mean_loss": 3.0160892967014505
+    },
+    "actions": {
+      "param@0.25": 1000
+    }
+  },
+  "base_tree1_300": {
+    "tree": {
+      "n": 4000,
+      "action": 5,
+      "leaf": false,
+      "mean_loss": 3.0160892967014505,
+      "feature": "p0",
+      "threshold": 0.6984762948357048,
+      "gain": 0.006039254159560699,
+      "left": {
+        "n": 3000,
+        "action": 6,
+        "leaf": true,
+        "mean_loss": 3.508241893493671
+      },
+      "right": {
+        "n": 1000,
+        "action": 15,
+        "leaf": true,
+        "mean_loss": 1.4325307477700444
+      }
+    },
+    "actions": {
+      "param@0.40": 758,
+      "geo_kernel@0.40": 242
+    }
+  },
+  "base_tree1_500": {
+    "tree": {
+      "n": 4000,
+      "action": 5,
+      "leaf": false,
+      "mean_loss": 3.0160892967014505,
+      "feature": "p0",
+      "threshold": 0.6984762948357048,
+      "gain": 0.006039254159560699,
+      "left": {
+        "n": 3000,
+        "action": 6,
+        "leaf": true,
+        "mean_loss": 3.508241893493671
+      },
+      "right": {
+        "n": 1000,
+        "action": 15,
+        "leaf": true,
+        "mean_loss": 1.4325307477700444
+      }
+    },
+    "actions": {
+      "param@0.40": 758,
+      "geo_kernel@0.40": 242
+    }
+  },
+  "base_tree2_300": {
+    "tree": {
+      "n": 4000,
+      "action": 5,
+      "leaf": false,
+      "mean_loss": 3.0160892967014505,
+      "feature": "p0",
+      "threshold": 0.6984762948357048,
+      "gain": 0.006039254159560699,
+      "left": {
+        "n": 3000,
+        "action": 6,
+        "leaf": true,
+        "mean_loss": 3.508241893493671
+      },
+      "right": {
+        "n": 1000,
+        "action": 15,
+        "leaf": true,
+        "mean_loss": 1.4325307477700444
+      }
+    },
+    "actions": {
+      "param@0.40": 758,
+      "geo_kernel@0.40": 242
+    }
+  },
+  "base_tree2_500": {
+    "tree": {
+      "n": 4000,
+      "action": 5,
+      "leaf": false,
+      "mean_loss": 3.0160892967014505,
+      "feature": "p0",
+      "threshold": 0.6984762948357048,
+      "gain": 0.006039254159560699,
+      "left": {
+        "n": 3000,
+        "action": 6,
+        "leaf": true,
+        "mean_loss": 3.508241893493671
+      },
+      "right": {
+        "n": 1000,
+        "action": 15,
+        "leaf": true,
+        "mean_loss": 1.4325307477700444
+      }
+    },
+    "actions": {
+      "param@0.40": 758,
+      "geo_kernel@0.40": 242
+    }
+  },
+  "base_tree3_300": {
+    "tree": {
+      "n": 4000,
+      "action": 5,
+      "leaf": false,
+      "mean_loss": 3.0160892967014505,
+      "feature": "p0",
+      "threshold": 0.6984762948357048,
+      "gain": 0.006039254159560699,
+      "left": {
+        "n": 3000,
+        "action": 6,
+        "leaf": true,
+        "mean_loss": 3.508241893493671
+      },
+      "right": {
+        "n": 1000,
+        "action": 15,
+        "leaf": true,
+        "mean_loss": 1.4325307477700444
+      }
+    },
+    "actions": {
+      "param@0.40": 758,
+      "geo_kernel@0.40": 242
+    }
+  },
+  "base_tree3_500": {
+    "tree": {
+      "n": 4000,
+      "action": 5,
+      "leaf": false,
+      "mean_loss": 3.0160892967014505,
+      "feature": "p0",
+      "threshold": 0.6984762948357048,
+      "gain": 0.006039254159560699,
+      "left": {
+        "n": 3000,
+        "action": 6,
+        "leaf": true,
+        "mean_loss": 3.508241893493671
+      },
+      "right": {
+        "n": 1000,
+        "action": 15,
+        "leaf": true,
+        "mean_loss": 1.4325307477700444
+      }
+    },
+    "actions": {
+      "param@0.40": 758,
+      "geo_kernel@0.40": 242
+    }
+  }
+}

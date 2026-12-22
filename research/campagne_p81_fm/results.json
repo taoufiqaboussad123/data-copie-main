@@ -1,0 +1,281 @@
+{
+  "n": 5000,
+  "features": {
+    "make": {
+      "levels": 54,
+      "missing": 0,
+      "singleton_levels": 8,
+      "rows_in_levels_under_5": 19
+    },
+    "model": {
+      "levels": 488,
+      "missing": 0,
+      "singleton_levels": 97,
+      "rows_in_levels_under_5": 436
+    },
+    "version": {
+      "levels": 2972,
+      "missing": 1668,
+      "singleton_levels": 2666,
+      "rows_in_levels_under_5": 3317
+    },
+    "city": {
+      "levels": 10,
+      "missing": 0,
+      "singleton_levels": 0,
+      "rows_in_levels_under_5": 0
+    },
+    "seller_type": {
+      "levels": 2,
+      "missing": 0,
+      "singleton_levels": 0,
+      "rows_in_levels_under_5": 0
+    },
+    "seller_id": {
+      "levels": 3086,
+      "missing": 0,
+      "singleton_levels": 2957,
+      "rows_in_levels_under_5": 3009
+    },
+    "year_band": {
+      "levels": 6,
+      "missing": 0,
+      "singleton_levels": 0,
+      "rows_in_levels_under_5": 3
+    },
+    "km_missing": {
+      "levels": 2,
+      "missing": 0,
+      "singleton_levels": 0,
+      "rows_in_levels_under_5": 0
+    },
+    "equipment_band": {
+      "levels": 6,
+      "missing": 0,
+      "singleton_levels": 0,
+      "rows_in_levels_under_5": 0
+    }
+  },
+  "pooling": {
+    "make": {
+      "5": {
+        "rare_rows": 19,
+        "levels_after_pool": 43
+      },
+      "10": {
+        "rare_rows": 36,
+        "levels_after_pool": 41
+      }
+    },
+    "model": {
+      "5": {
+        "rare_rows": 436,
+        "levels_after_pool": 273
+      },
+      "10": {
+        "rare_rows": 1111,
+        "levels_after_pool": 171
+      }
+    },
+    "version": {
+      "5": {
+        "rare_rows": 3317,
+        "levels_after_pool": 5
+      },
+      "10": {
+        "rare_rows": 3332,
+        "levels_after_pool": 2
+      }
+    },
+    "city": {
+      "5": {
+        "rare_rows": 0,
+        "levels_after_pool": 10
+      },
+      "10": {
+        "rare_rows": 0,
+        "levels_after_pool": 10
+      }
+    },
+    "seller_type": {
+      "5": {
+        "rare_rows": 0,
+        "levels_after_pool": 2
+      },
+      "10": {
+        "rare_rows": 0,
+        "levels_after_pool": 2
+      }
+    },
+    "seller_id": {
+      "5": {
+        "rare_rows": 3009,
+        "levels_after_pool": 115
+      },
+      "10": {
+        "rare_rows": 3395,
+        "levels_after_pool": 58
+      }
+    },
+    "year_band": {
+      "5": {
+        "rare_rows": 3,
+        "levels_after_pool": 6
+      },
+      "10": {
+        "rare_rows": 3,
+        "levels_after_pool": 6
+      }
+    },
+    "km_missing": {
+      "5": {
+        "rare_rows": 0,
+        "levels_after_pool": 2
+      },
+      "10": {
+        "rare_rows": 0,
+        "levels_after_pool": 2
+      }
+    },
+    "equipment_band": {
+      "5": {
+        "rare_rows": 0,
+        "levels_after_pool": 6
+      },
+      "10": {
+        "rare_rows": 0,
+        "levels_after_pool": 6
+      }
+    }
+  },
+  "equipment_columns": 16,
+  "equipment_patterns": 1442,
+  "pairs": [
+    {
+      "pair": "make × model",
+      "levels": 489,
+      "singleton_rows": 98,
+      "rows_under_5": 437,
+      "oof_unseen": 112,
+      "oof_seen_under_5": 648
+    },
+    {
+      "pair": "model × version",
+      "levels": 3352,
+      "singleton_rows": 2797,
+      "rows_under_5": 3793,
+      "oof_unseen": 2903,
+      "oof_seen_under_5": 1193
+    },
+    {
+      "pair": "make × city",
+      "levels": 396,
+      "singleton_rows": 74,
+      "rows_under_5": 289,
+      "oof_unseen": 93,
+      "oof_seen_under_5": 427
+    },
+    {
+      "pair": "model × city",
+      "levels": 2158,
+      "singleton_rows": 1106,
+      "rows_under_5": 3208,
+      "oof_unseen": 1362,
+      "oof_seen_under_5": 2541
+    },
+    {
+      "pair": "model × year_band",
+      "levels": 1040,
+      "singleton_rows": 280,
+      "rows_under_5": 1327,
+      "oof_unseen": 339,
+      "oof_seen_under_5": 1828
+    },
+    {
+      "pair": "model × seller_type",
+      "levels": 839,
+      "singleton_rows": 227,
+      "rows_under_5": 937,
+      "oof_unseen": 269,
+      "oof_seen_under_5": 1273
+    },
+    {
+      "pair": "city × seller_type",
+      "levels": 20,
+      "singleton_rows": 0,
+      "rows_under_5": 0,
+      "oof_unseen": 0,
+      "oof_seen_under_5": 0
+    },
+    {
+      "pair": "model × km_missing",
+      "levels": 707,
+      "singleton_rows": 186,
+      "rows_under_5": 812,
+      "oof_unseen": 229,
+      "oof_seen_under_5": 1023
+    },
+    {
+      "pair": "year_band × km_missing",
+      "levels": 11,
+      "singleton_rows": 0,
+      "rows_under_5": 3,
+      "oof_unseen": 0,
+      "oof_seen_under_5": 3
+    },
+    {
+      "pair": "seller_type × km_missing",
+      "levels": 4,
+      "singleton_rows": 0,
+      "rows_under_5": 0,
+      "oof_unseen": 0,
+      "oof_seen_under_5": 0
+    },
+    {
+      "pair": "model × equipment_band",
+      "levels": 1609,
+      "singleton_rows": 688,
+      "rows_under_5": 2318,
+      "oof_unseen": 848,
+      "oof_seen_under_5": 2199
+    },
+    {
+      "pair": "city × year_band",
+      "levels": 53,
+      "singleton_rows": 3,
+      "rows_under_5": 3,
+      "oof_unseen": 3,
+      "oof_seen_under_5": 8
+    },
+    {
+      "pair": "seller_id × model",
+      "levels": 4794,
+      "singleton_rows": 4635,
+      "rows_under_5": 4990,
+      "oof_unseen": 4698,
+      "oof_seen_under_5": 302
+    }
+  ],
+  "development_seed": 220319,
+  "complementarity_existing": {
+    "all": {
+      "n": 5000,
+      "s11_mae": 2.990841562384679,
+      "s12_mae": 2.950649025129005,
+      "residual_correlation": 0.9822545639967097,
+      "opposite_sign_fraction": 0.0398,
+      "mean_abs_prediction_difference": 0.5662653723539964
+    },
+    "old_flexible_no_km": {
+      "n": 492,
+      "s11_mae": 6.355956317818591,
+      "s12_mae": 6.32843516755205,
+      "residual_correlation": 0.9786472205516918,
+      "opposite_sign_fraction": 0.03861788617886179,
+      "mean_abs_prediction_difference": 1.238478723826477
+    }
+  },
+  "seconds": 0.17876280000200495,
+  "no_training": true,
+  "reserved_seeds_used": []
+}

@@ -1,0 +1,343 @@
+{
+  "protocol_results": [
+    {
+      "protocol": "KFold_42",
+      "models": {
+        "reference_current_oof_residual_candidate": {
+          "mae": 3.2836492589847803,
+          "fold_mae": [
+            3.0339,
+            3.2681,
+            3.3903,
+            3.4102,
+            3.3157
+          ],
+          "fold_std": 0.15087571509067987,
+          "error_correlation_with_reference": 1.0
+        },
+        "pooled_old_recent_x_missingkm": {
+          "mae": 3.3169789225968036,
+          "fold_mae": [
+            3.0588,
+            3.3179,
+            3.4208,
+            3.4459,
+            3.3415
+          ],
+          "fold_std": 0.15381753464319795,
+          "error_correlation_with_reference": 0.9921458420509048
+        },
+        "pooled_listing_completeness_residual": {
+          "mae": 3.3135381443730614,
+          "fold_mae": [
+            3.0481,
+            3.3218,
+            3.4262,
+            3.4495,
+            3.322
+          ],
+          "fold_std": 0.15950541444408428,
+          "error_correlation_with_reference": 0.9918082594832779
+        },
+        "mlp_direct": {
+          "mae": 3.6304985178541815,
+          "fold_mae": [
+            3.3407,
+            3.6418,
+            3.8073,
+            3.7837,
+            3.579
+          ],
+          "fold_std": 0.18808765250118423,
+          "error_correlation_with_reference": 0.857414402826086
+        },
+        "mlp_distilled_alpha_0.25": {
+          "mae": 3.6258362626290674,
+          "fold_mae": [
+            3.2816,
+            3.7097,
+            3.7965,
+            3.7387,
+            3.6027
+          ],
+          "fold_std": 0.2048771372223518,
+          "error_correlation_with_reference": 0.8628485172886375
+        },
+        "mlp_distilled_alpha_0.5": {
+          "mae": 3.6611323213841374,
+          "fold_mae": [
+            3.3096,
+            3.7153,
+            3.7253,
+            3.8654,
+            3.69
+          ],
+          "fold_std": 0.20807572347200975,
+          "error_correlation_with_reference": 0.8641877729530623
+        },
+        "mlp_distilled_alpha_1": {
+          "mae": 3.6390277228205115,
+          "fold_mae": [
+            3.3104,
+            3.6392,
+            3.7207,
+            3.8472,
+            3.6776
+          ],
+          "fold_std": 0.19967722964521586,
+          "error_correlation_with_reference": 0.8626666549555118
+        }
+      },
+      "mlp_iterations_by_outer_fold": [
+        34,
+        31,
+        35,
+        33,
+        33
+      ],
+      "seconds": 214.77
+    },
+    {
+      "protocol": "KFold_2025",
+      "models": {
+        "reference_current_oof_residual_candidate": {
+          "mae": 3.301765703194881,
+          "fold_mae": [
+            3.4669,
+            3.0972,
+            3.1486,
+            3.5541,
+            3.242
+          ],
+          "fold_std": 0.19991411843012308,
+          "error_correlation_with_reference": 1.0
+        },
+        "pooled_old_recent_x_missingkm": {
+          "mae": 3.3335740635939057,
+          "fold_mae": [
+            3.4927,
+            3.1317,
+            3.2037,
+            3.5603,
+            3.2795
+          ],
+          "fold_std": 0.1852550280512779,
+          "error_correlation_with_reference": 0.9937301191446283
+        },
+        "pooled_listing_completeness_residual": {
+          "mae": 3.3336550599122785,
+          "fold_mae": [
+            3.4855,
+            3.1317,
+            3.2034,
+            3.5636,
+            3.2841
+          ],
+          "fold_std": 0.1844620946092735,
+          "error_correlation_with_reference": 0.9934028526883798
+        },
+        "mlp_direct": {
+          "mae": 3.637510016957037,
+          "fold_mae": [
+            3.888,
+            3.4781,
+            3.4902,
+            3.7271,
+            3.6041
+          ],
+          "fold_std": 0.17249919111309464,
+          "error_correlation_with_reference": 0.8649237792760427
+        },
+        "mlp_distilled_alpha_0.25": {
+          "mae": 3.5873839228970885,
+          "fold_mae": [
+            3.87,
+            3.3799,
+            3.4471,
+            3.7443,
+            3.4957
+          ],
+          "fold_std": 0.2095447707586459,
+          "error_correlation_with_reference": 0.8708988593547753
+        },
+        "mlp_distilled_alpha_0.5": {
+          "mae": 3.5755568275517553,
+          "fold_mae": [
+            3.8236,
+            3.3759,
+            3.4369,
+            3.7206,
+            3.5208
+          ],
+          "fold_std": 0.19015498518059804,
+          "error_correlation_with_reference": 0.87399588438347
+        },
+        "mlp_distilled_alpha_1": {
+          "mae": 3.656560796828091,
+          "fold_mae": [
+            3.8262,
+            3.4821,
+            3.5335,
+            3.7722,
+            3.6688
+          ],
+          "fold_std": 0.14821769452543315,
+          "error_correlation_with_reference": 0.8729776658455826
+        }
+      },
+      "mlp_iterations_by_outer_fold": [
+        34,
+        32,
+        30,
+        36,
+        30
+      ],
+      "seconds": 214.46
+    },
+    {
+      "protocol": "GroupKFold_seller",
+      "models": {
+        "reference_current_oof_residual_candidate": {
+          "mae": 3.2959979912518946,
+          "fold_mae": [
+            3.4549,
+            3.1376,
+            3.3086,
+            3.1715,
+            3.4074
+          ],
+          "fold_std": 0.13999033586325818,
+          "error_correlation_with_reference": 1.0
+        },
+        "pooled_old_recent_x_missingkm": {
+          "mae": 3.3216277172779067,
+          "fold_mae": [
+            3.46,
+            3.1476,
+            3.3359,
+            3.1806,
+            3.4841
+          ],
+          "fold_std": 0.1548510837148988,
+          "error_correlation_with_reference": 0.9929793731832178
+        },
+        "pooled_listing_completeness_residual": {
+          "mae": 3.3247726888224287,
+          "fold_mae": [
+            3.4692,
+            3.1498,
+            3.3434,
+            3.1822,
+            3.4792
+          ],
+          "fold_std": 0.15493872847929685,
+          "error_correlation_with_reference": 0.9926678370361824
+        },
+        "mlp_direct": {
+          "mae": 3.680608658925045,
+          "fold_mae": [
+            3.9251,
+            3.5047,
+            3.6959,
+            3.501,
+            3.7764
+          ],
+          "fold_std": 0.18192023020168888,
+          "error_correlation_with_reference": 0.860990918726156
+        },
+        "mlp_distilled_alpha_0.25": {
+          "mae": 3.625810690652538,
+          "fold_mae": [
+            3.7425,
+            3.4663,
+            3.7323,
+            3.4603,
+            3.7276
+          ],
+          "fold_std": 0.1484610110451378,
+          "error_correlation_with_reference": 0.8685205575334424
+        },
+        "mlp_distilled_alpha_0.5": {
+          "mae": 3.6778134759915613,
+          "fold_mae": [
+            3.7898,
+            3.5277,
+            3.771,
+            3.5066,
+            3.794
+          ],
+          "fold_std": 0.1471293900141156,
+          "error_correlation_with_reference": 0.8703027298357825
+        },
+        "mlp_distilled_alpha_1": {
+          "mae": 3.6407963639585796,
+          "fold_mae": [
+            3.902,
+            3.3951,
+            3.7242,
+            3.4538,
+            3.7289
+          ],
+          "fold_std": 0.21112660113956205,
+          "error_correlation_with_reference": 0.8747416517569302
+        }
+      },
+      "mlp_iterations_by_outer_fold": [
+        29,
+        29,
+        38,
+        31,
+        35
+      ],
+      "seconds": 137.44
+    }
+  ],
+  "family_blend_selected_on_KFold42": {
+    "model": "mlp_direct",
+    "weight": 0.1,
+    "confirmations": [
+      {
+        "protocol": "KFold_42",
+        "other_model": "mlp_direct",
+        "other_weight_selected_on_KFold42": 0.1,
+        "mae": 3.2827765393403,
+        "fold_mae": [
+          3.0252,
+          3.2712,
+          3.3932,
+          3.4103,
+          3.3139
+        ],
+        "fold_std": 0.1548325268692566
+      },
+      {
+        "protocol": "KFold_2025",
+        "other_model": "mlp_direct",
+        "other_weight_selected_on_KFold42": 0.1,
+        "mae": 3.2986126274005643,
+        "fold_mae": [
+          3.4763,
+          3.0879,
+          3.1485,
+          3.54,
+          3.2404
+        ],
+        "fold_std": 0.20010879557188493
+      },
+      {
+        "protocol": "GroupKFold_seller",
+        "other_model": "mlp_direct",
+        "other_weight_selected_on_KFold42": 0.1,
+        "mae": 3.2975892957890762,
+        "fold_mae": [
+          3.4656,
+          3.1395,
+          3.3087,
+          3.1657,
+          3.4084
+        ],
+        "fold_std": 0.14406142119398926
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "S11": {"public_mae": 2.90427, "submission_ref": 59984238, "file": "submissions/submission11_adaptive_geo.csv"},
+  "S12": {"public_mae": 2.90427, "submission_ref": 60078612, "file": "submissions/submission12_pit_geo_blend.csv"},
+  "source": "Score S12 communiqué par l’utilisateur et statut COMPLETE affiché par la commande Kaggle lors de l’envoi. Scores affichés à cinq décimales.",
+  "new_kaggle_query": false
+}

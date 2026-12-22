@@ -1,0 +1,48 @@
+{
+  "market": {
+    "n_flexible": 3794,
+    "n_at_least_5": 267,
+    "n_eligible": 267,
+    "n_used": 246,
+    "hhi_median": 0.16666666666666669,
+    "raw_rho": 0.062269371155747336,
+    "conditional_rho": 0.05548012673711493,
+    "ci95_fixed_ranks": [
+      -0.07063585934599625,
+      0.17808995969174718
+    ],
+    "fold_rho": [
+      0.111135857491614,
+      0.04897917607296727,
+      -0.09512199397975016,
+      -0.1045060550851934,
+      0.19850303661065843
+    ],
+    "count_rho": -0.010978828141419952,
+    "high_hhi": 0,
+    "low_hhi": 263
+  },
+  "batch": {
+    "time": {
+      "same_pairs": 1,
+      "sellers": 1,
+      "contrast": -4.54442329435527,
+      "null_mean": -4.54442329435527,
+      "null_ci95": [
+        -4.54442329435527,
+        -4.54442329435527
+      ],
+      "permutation_p": 1.0
+    },
+    "time_and_format": {
+      "same_pairs": 0,
+      "sellers": 0,
+      "contrast": null,
+      "null_mean": null,
+      "null_ci95": null,
+      "permutation_p": null
+    },
+    "total_pairs": 151
+  },
+  "seconds": 4.458596500044223
+}

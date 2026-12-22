@@ -1,0 +1,31 @@
+{
+  "S8": {
+    "raw_mae": 3.153445666118987,
+    "control_mae": 3.1546939137968337,
+    "photo_mae": 3.1546939137968337,
+    "photo_gain_vs_control": -2.3592239273284575e-20,
+    "photo_gain_vs_raw": -0.0012482476778459708,
+    "fold_gains_vs_control": [
+      0.0,
+      -1.179611963664229e-19,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "P12": {
+    "raw_mae": 3.1590342974982013,
+    "control_mae": 3.1590342974982013,
+    "photo_mae": 3.1590342974982013,
+    "photo_gain_vs_control": 0.0,
+    "photo_gain_vs_raw": 0.0,
+    "fold_gains_vs_control": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "scope": "Exploratory only; base OOF predictions are not nested for this calibration."
+}

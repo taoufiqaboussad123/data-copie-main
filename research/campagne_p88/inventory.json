@@ -1,0 +1,331 @@
+{
+  "root": "C:\\Users\\TAOUFIQ\\Desktop\\data-copie-main",
+  "expected": {
+    "data/train.csv": true,
+    "data/test.csv": true
+  },
+  "candidate_data_and_prediction_artifacts": [
+    {
+      "path": "data/sample_submission.csv",
+      "bytes": 39012,
+      "suffix": ".csv"
+    },
+    {
+      "path": "data/test.csv",
+      "bytes": 641981,
+      "suffix": ".csv"
+    },
+    {
+      "path": "data/train.csv",
+      "bytes": 1102422,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p31/oof_aligned.npz",
+      "bytes": 347423,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p36/oof_aligned.npz",
+      "bytes": 358740,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p45/oof_aligned.npz",
+      "bytes": 165821,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471613_1.npz",
+      "bytes": 63559,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471613_2.npz",
+      "bytes": 64667,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471613_3.npz",
+      "bytes": 64618,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471613_4.npz",
+      "bytes": 64950,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471613_5.npz",
+      "bytes": 64631,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471614_1.npz",
+      "bytes": 64441,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471614_2.npz",
+      "bytes": 64089,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471614_3.npz",
+      "bytes": 65044,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471614_4.npz",
+      "bytes": 64354,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_quater_reprise/fold_84471614_5.npz",
+      "bytes": 63990,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_ter/fold_1.npz",
+      "bytes": 81589,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_ter/fold_2.npz",
+      "bytes": 80268,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_ter/fold_3.npz",
+      "bytes": 81521,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_ter/fold_4.npz",
+      "bytes": 80898,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p83_ter/fold_5.npz",
+      "bytes": 82460,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p84/observations.csv",
+      "bytes": 2105,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p84/permutations.csv",
+      "bytes": 4457,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p84/stabilite.csv",
+      "bytes": 20886,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p85/features_oof.npz",
+      "bytes": 168561,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p86_bis/pilot.npz",
+      "bytes": 133276,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/campagne_p88/ABLATION_RESULTS.csv",
+      "bytes": 61,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/EXPERIMENT_RESULTS.csv",
+      "bytes": 1802,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/error_segments_p83_84471613.csv",
+      "bytes": 4767,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/error_segments_p83_84471614.csv",
+      "bytes": 4752,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oof_matrix_legacy_220319.csv",
+      "bytes": 2091362,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oof_matrix_p83_84471613.csv",
+      "bytes": 385165,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oof_matrix_p83_84471614.csv",
+      "bytes": 384562,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oracle_legacy_220319/per_observation.csv",
+      "bytes": 4235240,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oracle_legacy_220319/residual_correlation.csv",
+      "bytes": 15174,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oracle_model_metrics.csv",
+      "bytes": 4015,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oracle_p83_84471613/per_observation.csv",
+      "bytes": 723598,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oracle_p83_84471613/residual_correlation.csv",
+      "bytes": 151,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oracle_p83_84471614/per_observation.csv",
+      "bytes": 721735,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oracle_p83_84471614/residual_correlation.csv",
+      "bytes": 151,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/oracle_segment_metrics.csv",
+      "bytes": 16295,
+      "suffix": ".csv"
+    },
+    {
+      "path": "research/campagne_p88/ordinal_shared_cdf_oof.npz",
+      "bytes": 1080117,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/submission12/run1.npz",
+      "bytes": 406899,
+      "suffix": ".npz"
+    },
+    {
+      "path": "research/submission12/run2.npz",
+      "bytes": 406899,
+      "suffix": ".npz"
+    },
+    {
+      "path": "submissions/submission11_adaptive_geo.csv",
+      "bytes": 71737,
+      "suffix": ".csv"
+    },
+    {
+      "path": "submissions/submission12_pit_geo_blend.csv",
+      "bytes": 73377,
+      "suffix": ".csv"
+    }
+  ],
+  "artifact_count": 46,
+  "campaign_dirs": [
+    "campagne_p10",
+    "campagne_p11",
+    "campagne_p12",
+    "campagne_p13",
+    "campagne_p14",
+    "campagne_p15",
+    "campagne_p16",
+    "campagne_p17",
+    "campagne_p18",
+    "campagne_p19",
+    "campagne_p20",
+    "campagne_p21",
+    "campagne_p22",
+    "campagne_p23",
+    "campagne_p24",
+    "campagne_p25",
+    "campagne_p25bis",
+    "campagne_p26",
+    "campagne_p27_audit_astra",
+    "campagne_p28",
+    "campagne_p29",
+    "campagne_p30",
+    "campagne_p31",
+    "campagne_p32",
+    "campagne_p33",
+    "campagne_p34",
+    "campagne_p35_audit_fondamental_astra",
+    "campagne_p36",
+    "campagne_p37_simplicite",
+    "campagne_p38",
+    "campagne_p39_validation",
+    "campagne_p4",
+    "campagne_p40",
+    "campagne_p41_vendeurs",
+    "campagne_p42",
+    "campagne_p43_geographie",
+    "campagne_p44",
+    "campagne_p45",
+    "campagne_p46",
+    "campagne_p47",
+    "campagne_p48",
+    "campagne_p49",
+    "campagne_p50",
+    "campagne_p51",
+    "campagne_p53",
+    "campagne_p54",
+    "campagne_p55",
+    "campagne_p57",
+    "campagne_p58",
+    "campagne_p5_exploration",
+    "campagne_p6",
+    "campagne_p60",
+    "campagne_p61",
+    "campagne_p62",
+    "campagne_p63",
+    "campagne_p63_a",
+    "campagne_p64",
+    "campagne_p65",
+    "campagne_p66",
+    "campagne_p67",
+    "campagne_p68",
+    "campagne_p69",
+    "campagne_p7",
+    "campagne_p70",
+    "campagne_p71",
+    "campagne_p72",
+    "campagne_p73",
+    "campagne_p75",
+    "campagne_p76",
+    "campagne_p77",
+    "campagne_p78",
+    "campagne_p79",
+    "campagne_p8",
+    "campagne_p80",
+    "campagne_p81_bis",
+    "campagne_p81_fm",
+    "campagne_p82",
+    "campagne_p83_bis",
+    "campagne_p83_pit",
+    "campagne_p83_quater",
+    "campagne_p83_quater_reprise",
+    "campagne_p83_ter",
+    "campagne_p84",
+    "campagne_p85",
+    "campagne_p86",
+    "campagne_p86_bis",
+    "campagne_p87",
+    "campagne_p88",
+    "campagne_p9"
+  ]
+}

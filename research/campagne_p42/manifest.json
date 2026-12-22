@@ -1,0 +1,29 @@
+{
+  "artifacts": {
+    "analyze.py": "8d71d8c99c7859815d728dfef06ca9922a39e80ad954c00010c8d1c710aa581c",
+    "BILAN.md": "ad3dfa35bc066c542c8097db7581fc95bade6ee138ee23c4986b8004812dedba",
+    "fold_1.npz": "17b967af7ae2c8c2de139a880dd93dde779e7265a5e4f8532c08c3c50e3ab324",
+    "fold_2.npz": "863d35dea1e2ed3785cd40969c43283168194a130cd2a579698ec2068bb7ab24",
+    "fold_3.npz": "aeac957615f1b96e60308c17f69796d29eaa3c769c88ad9d4bc8704ad784b65f",
+    "fold_4.npz": "0206d1a90bbc9a8bec612cd89847b49355259a00b16831d1def41ea953938bdd",
+    "fold_5.npz": "7f62331cedf173f05bda775ce32ed098e30072463def419905f12ff6055172b7",
+    "manifest.py": "649d978256e6b504554d102967f77a36197dd638c798ba95d5a48bc706f54b19",
+    "model.py": "39c3a45aa90bed8c7c452accc1588545d0e9f4d7146491332978ace0ea47b167",
+    "oof_aligned.npz": "0ab8be1409f7a292ad3af32b4cdae719843f84fd2c323e7ec06f58e0de2370dc",
+    "pilot.json": "12c305b9691109515d6d8656320b095725ab53acd815d1b94e123e1871d2f090",
+    "progress.json": "e18ed1644511473b10d32dfe9e6eb20c3c6e6300399f950a4cdf29240facc106",
+    "PROTOCOLE.md": "e53b1a6e6032035867fb2edc3533ea4ee9dc87c8b0d17ce74686edf4ef159556",
+    "results.json": "508958727df30c3368995608e91f9d793f09fbc2f5353edc672ea0a46a4e5996",
+    "run.py": "ab925809e5f1360ed649d3be29e38a7646689e58b33db939c5068ab3812ecc6e",
+    "run_info.json": "a6777393d15b1bd84b07d74ab4b58faa04d0166af93865e7932de7c522a77222",
+    "segments.csv": "0f458ffcc237e6ab5b80bed4c240a345f2f1ec838b0161c1aadd828817a4b5f5",
+    "SYNTHESE.md": "3c2e23c523f45ab98f8b1bc84dd9d34b0727d7a04745c15ab4558b4c7eb14c00"
+  },
+  "sources": {
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "research/campagne_p31/oof_aligned.npz": "8e6eceb972d6f15ab01858295da125e616ccbc62cf80b7cda1b88e2dc125b724",
+    "research/campagne_p36/model.py": "818c5980d3fc913e5168a9c6c6ff2f9d7468c182367a0fb406d6598e62c5c186",
+    "research/campagne_p20/run_p20a.py": "d2de11e3c7bcc8e62da68b709394dbc9c868452efd3667363aa3d2d0af5b32a2"
+  },
+  "reserved_seeds_used": []
+}

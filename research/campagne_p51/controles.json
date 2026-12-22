@@ -1,0 +1,198 @@
+{
+  "inventory": {
+    "dealer_flexible_eligible": 1279,
+    "low": 332,
+    "high": 364,
+    "low_median_r": 0.0,
+    "high_median_r": 0.0,
+    "high_minus_low": [
+      {
+        "fold": 1,
+        "covered": 0,
+        "weight": 0.0,
+        "median_difference": null,
+        "mae_difference": null
+      },
+      {
+        "fold": 2,
+        "covered": 0,
+        "weight": 0.0,
+        "median_difference": null,
+        "mae_difference": null
+      },
+      {
+        "fold": 3,
+        "covered": 0,
+        "weight": 0.0,
+        "median_difference": null,
+        "mae_difference": null
+      },
+      {
+        "fold": 4,
+        "covered": 0,
+        "weight": 0.0,
+        "median_difference": null,
+        "mae_difference": null
+      },
+      {
+        "fold": 5,
+        "covered": 0,
+        "weight": 0.0,
+        "median_difference": null,
+        "mae_difference": null
+      }
+    ]
+  },
+  "color_missing": [
+    {
+      "fold": 1,
+      "covered": 283,
+      "weight": 72.0,
+      "median_difference": 0.1996720507983697,
+      "mae_difference": 0.054742733741544605
+    },
+    {
+      "fold": 2,
+      "covered": 313,
+      "weight": 85.0,
+      "median_difference": 0.19910266331359106,
+      "mae_difference": -0.2736128896395657
+    },
+    {
+      "fold": 3,
+      "covered": 298,
+      "weight": 73.0,
+      "median_difference": 0.5555116396757633,
+      "mae_difference": 0.15291650450918123
+    },
+    {
+      "fold": 4,
+      "covered": 262,
+      "weight": 84.0,
+      "median_difference": 0.7941811156229415,
+      "mae_difference": -0.27547673844447296
+    },
+    {
+      "fold": 5,
+      "covered": 309,
+      "weight": 77.0,
+      "median_difference": 0.2094558113680535,
+      "mae_difference": 0.42703591369357796
+    }
+  ],
+  "color_missing_by_km": {
+    "False": [
+      {
+        "fold": 1,
+        "covered": 283,
+        "weight": 72.0,
+        "median_difference": 0.1996720507983697,
+        "mae_difference": 0.054742733741544605
+      },
+      {
+        "fold": 2,
+        "covered": 294,
+        "weight": 80.0,
+        "median_difference": 0.42575837591731014,
+        "mae_difference": -0.11980855199284661
+      },
+      {
+        "fold": 3,
+        "covered": 289,
+        "weight": 69.0,
+        "median_difference": 0.28554622001794466,
+        "mae_difference": 0.369522450176059
+      },
+      {
+        "fold": 4,
+        "covered": 249,
+        "weight": 81.0,
+        "median_difference": 0.6448582445629661,
+        "mae_difference": -0.2526219290302523
+      },
+      {
+        "fold": 5,
+        "covered": 296,
+        "weight": 74.0,
+        "median_difference": 0.41647100149139643,
+        "mae_difference": 0.17023238575453722
+      }
+    ],
+    "True": [
+      {
+        "fold": 1,
+        "covered": 0,
+        "weight": 0.0,
+        "median_difference": null,
+        "mae_difference": null
+      },
+      {
+        "fold": 2,
+        "covered": 19,
+        "weight": 5.0,
+        "median_difference": -3.427388738345917,
+        "mae_difference": -2.734482291987071
+      },
+      {
+        "fold": 3,
+        "covered": 9,
+        "weight": 4.0,
+        "median_difference": 5.212415128773136,
+        "mae_difference": -3.5835360582444604
+      },
+      {
+        "fold": 4,
+        "covered": 13,
+        "weight": 3.0,
+        "median_difference": 4.825898634242275,
+        "mae_difference": -0.8925565926284325
+      },
+      {
+        "fold": 5,
+        "covered": 13,
+        "weight": 3.0,
+        "median_difference": -4.896918878341075,
+        "mae_difference": 6.761522936189916
+      }
+    ]
+  },
+  "inventory_rank_coverage_by_fold": [
+    252,
+    256,
+    261,
+    255,
+    255
+  ],
+  "matched_close_pairs": [
+    {
+      "fold": 1,
+      "pairs": 82,
+      "s9_corr": 0.21855725296840398,
+      "s11_corr": 0.13728891959548117
+    },
+    {
+      "fold": 2,
+      "pairs": 64,
+      "s9_corr": 0.32204322769442695,
+      "s11_corr": 0.25984599362128674
+    },
+    {
+      "fold": 3,
+      "pairs": 67,
+      "s9_corr": 0.10173450290131075,
+      "s11_corr": 0.03484547733648974
+    },
+    {
+      "fold": 4,
+      "pairs": 83,
+      "s9_corr": 0.45353258149916614,
+      "s11_corr": 0.3650841223989458
+    },
+    {
+      "fold": 5,
+      "pairs": 88,
+      "s9_corr": 0.2727606423684757,
+      "s11_corr": 0.16476396479876515
+    }
+  ]
+}

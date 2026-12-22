@@ -1,0 +1,78 @@
+{
+  "n_train": 5000,
+  "n_test": 3000,
+  "duplicate_train_ids": 0,
+  "train_test_id_overlap": 0,
+  "duplicate_predictor_rows_excluding_seller": 0,
+  "repeated_feature_signatures_excluding_seller": 0,
+  "max_same_feature_signature": 1,
+  "vehicle_signature_repeats": 303,
+  "rows_in_repeated_vehicle_signatures": 701,
+  "p83_seller_fold_overlap": {
+    "84471613": [
+      {
+        "fold": 1,
+        "valid_rows": 1000,
+        "seller_overlap_count": 107,
+        "validation_sellers_seen_train_fraction": 0.41
+      },
+      {
+        "fold": 2,
+        "valid_rows": 1000,
+        "seller_overlap_count": 112,
+        "validation_sellers_seen_train_fraction": 0.407
+      },
+      {
+        "fold": 3,
+        "valid_rows": 1000,
+        "seller_overlap_count": 111,
+        "validation_sellers_seen_train_fraction": 0.411
+      },
+      {
+        "fold": 4,
+        "valid_rows": 1000,
+        "seller_overlap_count": 110,
+        "validation_sellers_seen_train_fraction": 0.409
+      },
+      {
+        "fold": 5,
+        "valid_rows": 1000,
+        "seller_overlap_count": 108,
+        "validation_sellers_seen_train_fraction": 0.406
+      }
+    ],
+    "84471614": [
+      {
+        "fold": 1,
+        "valid_rows": 1000,
+        "seller_overlap_count": 112,
+        "validation_sellers_seen_train_fraction": 0.422
+      },
+      {
+        "fold": 2,
+        "valid_rows": 1000,
+        "seller_overlap_count": 110,
+        "validation_sellers_seen_train_fraction": 0.424
+      },
+      {
+        "fold": 3,
+        "valid_rows": 1000,
+        "seller_overlap_count": 108,
+        "validation_sellers_seen_train_fraction": 0.403
+      },
+      {
+        "fold": 4,
+        "valid_rows": 1000,
+        "seller_overlap_count": 103,
+        "validation_sellers_seen_train_fraction": 0.404
+      },
+      {
+        "fold": 5,
+        "valid_rows": 1000,
+        "seller_overlap_count": 100,
+        "validation_sellers_seen_train_fraction": 0.39
+      }
+    ]
+  },
+  "metric_policy": "id, seller_id and n_messages excluded from metric coordinates; seller_id used only for grouped inner folds, neighbor leave-seller-out masking and cluster bootstrap."
+}

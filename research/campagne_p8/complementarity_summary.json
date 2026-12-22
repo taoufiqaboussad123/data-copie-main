@@ -1,0 +1,91 @@
+{
+  "fold_scores": [
+    {
+      "fold": 1,
+      "model": "decote_net",
+      "mae": 3.1398362625720995,
+      "bias_diagnostic_only": 1.0759287106105135
+    },
+    {
+      "fold": 1,
+      "model": "qrf",
+      "mae": 3.7713999999999994,
+      "bias_diagnostic_only": 1.6142
+    },
+    {
+      "fold": 1,
+      "model": "economic_log_ratio",
+      "mae": 3.979908646782845,
+      "bias_diagnostic_only": 1.5023558098512564
+    },
+    {
+      "fold": 2,
+      "model": "decote_net",
+      "mae": 3.008828898751257,
+      "bias_diagnostic_only": 0.7373836167604167
+    },
+    {
+      "fold": 2,
+      "model": "qrf",
+      "mae": 3.3413999999999997,
+      "bias_diagnostic_only": 1.2341999999999997
+    },
+    {
+      "fold": 2,
+      "model": "economic_log_ratio",
+      "mae": 3.5347060064328533,
+      "bias_diagnostic_only": 1.1276430670388526
+    }
+  ],
+  "error_complementarity": [
+    {
+      "model_a": "decote_net",
+      "model_b": "qrf",
+      "signed_error_correlation": 0.8608324394091362,
+      "absolute_error_correlation": 0.8307721148446954,
+      "same_direction_error_share": 0.81
+    },
+    {
+      "model_a": "decote_net",
+      "model_b": "economic_log_ratio",
+      "signed_error_correlation": 0.8207338443728418,
+      "absolute_error_correlation": 0.7887157654862539,
+      "same_direction_error_share": 0.8095
+    },
+    {
+      "model_a": "qrf",
+      "model_b": "economic_log_ratio",
+      "signed_error_correlation": 0.9440422171937383,
+      "absolute_error_correlation": 0.924035605092055,
+      "same_direction_error_share": 0.8835
+    }
+  ],
+  "crossfit_ensemble": [
+    {
+      "tuning_fold": 2,
+      "evaluation_fold": 1,
+      "weight_decote_net": 0.9,
+      "weight_qrf": 0.1,
+      "weight_economic_ratio": 0.0,
+      "tuning_mae": 2.997287265478124,
+      "evaluation_mae": 3.1627685551583737,
+      "evaluation_baseline_mae": 3.1398362625720995,
+      "evaluation_gain": -0.022932292586274272
+    },
+    {
+      "tuning_fold": 1,
+      "evaluation_fold": 2,
+      "weight_decote_net": 1.0,
+      "weight_qrf": 0.0,
+      "weight_economic_ratio": 0.0,
+      "tuning_mae": 3.1398362625720995,
+      "evaluation_mae": 3.008828898751257,
+      "evaluation_baseline_mae": 3.008828898751257,
+      "evaluation_gain": 0.0
+    }
+  ],
+  "mean_crossfit_ensemble_mae": 3.085798726954815,
+  "mean_reference_mae": 3.074332580661678,
+  "reserved_splits_used": [],
+  "weight_selection_disjoint_from_evaluation": true
+}

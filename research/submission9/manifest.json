@@ -1,0 +1,67 @@
+{
+  "recipe": "0.5*S8 + 0.25*P22_shared + 0.25*P25bis_selected",
+  "full_fit_fold_convention": 1,
+  "weights": [
+    0.5,
+    0.25,
+    0.25
+  ],
+  "p25bis_alpha": 1.5,
+  "p25bis_inner_mae": {
+    "1.5": 3.320457972988841,
+    "0.5": 3.341860550916757,
+    "5.0": 3.3447567851467594,
+    "15.0": 3.3635650003770876
+  },
+  "p25bis_inner_seed": 251001,
+  "p25bis_alpha_candidates": [
+    1.5,
+    0.5,
+    5.0,
+    15.0
+  ],
+  "s8_full_parity_max": 3.552713678800501e-15,
+  "p22_ridge_identity_error": 6.156939708956699e-05,
+  "p22_params": {
+    "n_estimators": 150,
+    "num_leaves": 15,
+    "learning_rate": 0.04,
+    "min_child_samples": 40,
+    "reg_lambda": 5.0,
+    "n_jobs": 4,
+    "verbosity": -1,
+    "force_col_wise": true
+  },
+  "p22_levels": [
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "s8_manifest": "research/submission8/manifest.json",
+  "train_rows": 5000,
+  "test_rows": 3000,
+  "seconds": 138.84791889999178,
+  "reserved_seeds_used": [],
+  "external_data": false,
+  "pretrained": false,
+  "sha256": {
+    "submissions/submission9_blend_p26.csv": "391decc7f006f5fdc766e65a2b95bd3c1cc3cd4f7e79eaab5b6f3fbca0f0f162",
+    "research/submission9/prepare.py": "631aa11664a37627282911d34203061e0e1b801ac50e1b8786bf40d2607d9ae6",
+    "research/submission9/predictions.npz": "1e1d762dc505f01931104e969cd264bedafcf95f1619d0b180f92e5fd7282eb3",
+    "research/submission8/manifest.json": "967a265ca453322e0537bddcc5ddfdb179a69e51f157c1ee3baf840ddc86ac00",
+    "research/campagne_p22/run.py": "6bc827aa450befd4b7fc47a1bb501ba6265f1bdeda80754dccef67ddffe6b2d9",
+    "research/campagne_p25bis/resume.py": "96ff070b0448f2ecfcba986f1a0dd3058a9292a60fb0e9de9c00c9fa9c2c08d6",
+    "research/campagne_p25/run.py": "faede1a4390350810e0f169d2f35ba4c50dbe45ddf43c62708697e1b79bdff3d",
+    "research/campagne_p25/ridge_stage.py": "d5788b12400d9c8254c6433f886a41537791ee1000b84cd1cdaf60e8204fb32c",
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "data/test.csv": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "data/sample_submission.csv": "ff8f7951d7c974096689546c681e0b3654352368c758a03e23ddf967230370c0",
+    "kit/check_submission.py": "e65932bb1bc16cba6857e5b21ceac15c33da3e6c690a38f495089f07584ffb0c"
+  }
+}

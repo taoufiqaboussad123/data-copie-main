@@ -1,0 +1,48 @@
+# data and credentials: never in git
+data/
+kaggle.json
+**/kaggle.json
+.kaggle/
+submissions/*.csv
+**/*submission*.csv
+
+# local credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# environments and caches
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# generated model and fold artifacts (recreate from source)
+*.joblib
+*.npz
+*.pkl
+*.pickle
+*.log
+*.zip
+research/campagne_01/bilan/segments_plis.csv
+research/campagne_p7/market_support_oof.csv
+.uv-cache/
+.venv*/
+*.pt
+*.whl
+.uv-cache/
+.venv*/
+*.pt
+*.whl
+*.csv
+*.tmp
+*.ipynb

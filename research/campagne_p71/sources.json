@@ -1,0 +1,875 @@
+[
+  {
+    "campaign": "P0",
+    "documents": [
+      {
+        "path": "research/campagne_01/RAPPORT.md",
+        "sha256": "3b17588c2d2ee3eef7c4f35448777db30c837e9a64a54b36b00af1dc814d71f9"
+      },
+      {
+        "path": "research/campagne_01/bilan/TABLEAUX.md",
+        "sha256": "b3c6f6050f59fb6c503b001ad83eecd68d1e776520bcd612561949b7d080c97e"
+      }
+    ]
+  },
+  {
+    "campaign": "P1",
+    "documents": [
+      {
+        "path": "research/campagne_01/RAPPORT.md",
+        "sha256": "3b17588c2d2ee3eef7c4f35448777db30c837e9a64a54b36b00af1dc814d71f9"
+      },
+      {
+        "path": "research/campagne_01/bilan/TABLEAUX.md",
+        "sha256": "b3c6f6050f59fb6c503b001ad83eecd68d1e776520bcd612561949b7d080c97e"
+      }
+    ]
+  },
+  {
+    "campaign": "P2",
+    "documents": [
+      {
+        "path": "research/campagne_01/RAPPORT.md",
+        "sha256": "3b17588c2d2ee3eef7c4f35448777db30c837e9a64a54b36b00af1dc814d71f9"
+      },
+      {
+        "path": "research/campagne_01/bilan/TABLEAUX.md",
+        "sha256": "b3c6f6050f59fb6c503b001ad83eecd68d1e776520bcd612561949b7d080c97e"
+      }
+    ]
+  },
+  {
+    "campaign": "P3",
+    "documents": [
+      {
+        "path": "research/campagne_01/RAPPORT.md",
+        "sha256": "3b17588c2d2ee3eef7c4f35448777db30c837e9a64a54b36b00af1dc814d71f9"
+      },
+      {
+        "path": "research/campagne_01/bilan/TABLEAUX.md",
+        "sha256": "b3c6f6050f59fb6c503b001ad83eecd68d1e776520bcd612561949b7d080c97e"
+      },
+      {
+        "path": "research/confirmation_p3/BILAN.md",
+        "sha256": "961fa69d154bb787ff1dba3171c7e925bdf8e97999d3765e1c0371093508af69"
+      }
+    ]
+  },
+  {
+    "campaign": "P4",
+    "documents": [
+      {
+        "path": "research/campagne_p4/BILAN.md",
+        "sha256": "994fdc42a5cc9f0563570b365ed68e6e111dbfc9ddf69b205ea308daba185b3f"
+      }
+    ]
+  },
+  {
+    "campaign": "P5",
+    "documents": [
+      {
+        "path": "research/campagne_p5_exploration/BILAN.md",
+        "sha256": "1f2c6d05c9f0c7619565eb921b9b8d410e4e41d29e658a62244f6516d66e708d"
+      }
+    ]
+  },
+  {
+    "campaign": "P6",
+    "documents": [
+      {
+        "path": "research/campagne_p6/BILAN.md",
+        "sha256": "ed005e3d8b67d448274fa93219fcc61fff1bd5d27423da9a3f99794993bef890"
+      }
+    ]
+  },
+  {
+    "campaign": "P7",
+    "documents": [
+      {
+        "path": "research/campagne_p7/BILAN.md",
+        "sha256": "79e4aa8bc4f880c27d7e783b90e2dea7298f63ff81b10097b7f5032cac11bc05"
+      },
+      {
+        "path": "research/campagne_p7/PLAN.md",
+        "sha256": "61f209f4d3faf16522951b7131f623ad71eaf68fc9e626f00422d81562e7422b"
+      }
+    ]
+  },
+  {
+    "campaign": "P8",
+    "documents": [
+      {
+        "path": "research/campagne_p8/BILAN.md",
+        "sha256": "7274d86c74231341e4bd183ac7c5f992c7bd26022c5995b833a78f37cbcca955"
+      }
+    ]
+  },
+  {
+    "campaign": "P9",
+    "documents": [
+      {
+        "path": "research/campagne_p9/BILAN.md",
+        "sha256": "f0b74a7d30003db06e8119bee71c9fc45f6d992c3db82a2a025f1de2ac4343ec"
+      }
+    ]
+  },
+  {
+    "campaign": "P10",
+    "documents": [
+      {
+        "path": "research/campagne_p10/BILAN.md",
+        "sha256": "be89dd2f3618b3e148d7dfd47c04d0bef494e0f1fc3a09e3861e588a70a9885e"
+      }
+    ]
+  },
+  {
+    "campaign": "P11",
+    "documents": [
+      {
+        "path": "research/campagne_p11/BILAN.md",
+        "sha256": "38c761a452ce93cc7010754cccc660f66920fa9a90d05d1476e57dcfc5a17ca0"
+      }
+    ]
+  },
+  {
+    "campaign": "P12",
+    "documents": [
+      {
+        "path": "research/campagne_p12/BILAN.md",
+        "sha256": "556c195aa3e060d76cf8ff6e5199e5ee92b2f7d24ce230b26e64027f07774f39"
+      },
+      {
+        "path": "research/campagne_p12/PLAN.md",
+        "sha256": "4e736b4cc8fa34cb959d6fbc4435c56664cdc92d35a4a26ed8d69ba328979a9a"
+      }
+    ]
+  },
+  {
+    "campaign": "P13",
+    "documents": [
+      {
+        "path": "research/campagne_p13/CLOTURE.md",
+        "sha256": "73d90ac0774eb52deed21c7229d77b79e2c0489e73ac36743f702aa8455b507c"
+      }
+    ]
+  },
+  {
+    "campaign": "P14",
+    "documents": [
+      {
+        "path": "research/campagne_p14/BILAN.md",
+        "sha256": "e23aabe5bfe2dabeeefa25ec31b215c43cc77a6851f7bd99ae0dc455bc3ec492"
+      }
+    ]
+  },
+  {
+    "campaign": "P15",
+    "documents": [
+      {
+        "path": "research/campagne_p15/BILAN.md",
+        "sha256": "803ed463dbddbb3734b0eec8fa27d0599ef846783ca662f2eaef9ecfe6f9cc20"
+      }
+    ]
+  },
+  {
+    "campaign": "P16",
+    "documents": []
+  },
+  {
+    "campaign": "P17",
+    "documents": [
+      {
+        "path": "research/campagne_p17/BILAN.md",
+        "sha256": "71d6960af2cb3b5ca668e54c1abb86213540442e62c1a82eb5e0cab150073262"
+      },
+      {
+        "path": "research/campagne_p17/PROTOCOLE.md",
+        "sha256": "efcb4ad0f9306cfede47d15c72aea8beb209e5e8a9cbbed185a012bf0ab2a902"
+      }
+    ]
+  },
+  {
+    "campaign": "P18",
+    "documents": [
+      {
+        "path": "research/campagne_p18/BILAN.md",
+        "sha256": "677d96a115a7decaaeedd00c21fcec44312dcbb73f290e68c50bcebdeca31d9a"
+      },
+      {
+        "path": "research/campagne_p18/PROTOCOLE.md",
+        "sha256": "f3d952df9ea11c0b6f75f1f47aa23a3c0aa838eb008a3db53d43562af3008ba8"
+      }
+    ]
+  },
+  {
+    "campaign": "P19",
+    "documents": [
+      {
+        "path": "research/campagne_p19/BILAN.md",
+        "sha256": "c86e918824ae96e849035b71bafabaf90029008c1c8ec039b50310e16c57226a"
+      },
+      {
+        "path": "research/campagne_p19/PROTOCOLE.md",
+        "sha256": "c200ab4a6831a9af403c60f451d8811836b820293d41764b1687abff0ef4d707"
+      }
+    ]
+  },
+  {
+    "campaign": "P20",
+    "documents": []
+  },
+  {
+    "campaign": "P21",
+    "documents": []
+  },
+  {
+    "campaign": "P22",
+    "documents": [
+      {
+        "path": "research/campagne_p22/BILAN.md",
+        "sha256": "296883d1f8e5013510804c3d1737cdebf25a4f26b6fad99678fe0990c5e28f8e"
+      },
+      {
+        "path": "research/campagne_p22/CLOTURE.md",
+        "sha256": "9fd4caa46c642da6fe3ca884388ca05ccf5bdedbf764f9939101801c07b5a686"
+      },
+      {
+        "path": "research/campagne_p22/PROTOCOLE.md",
+        "sha256": "da47edcd1cf777bd1380a18f039c8ab3f79cef2b184da156a652e61ca8e841c7"
+      }
+    ]
+  },
+  {
+    "campaign": "P23",
+    "documents": [
+      {
+        "path": "research/campagne_p23/BILAN.md",
+        "sha256": "b572bfedb81329ca1fd2741f24cb08ab82fa6155648e70b1387ec7b1d9f48c6c"
+      },
+      {
+        "path": "research/campagne_p23/CLOTURE.md",
+        "sha256": "2d34d98e0f0f901372e6fe0053070d00219b18c71a61fc93b3a5f787b1c7327a"
+      },
+      {
+        "path": "research/campagne_p23/PROTOCOLE.md",
+        "sha256": "11534694c9477048890376fa3e089bc13f492b4a55792a1d77dc6f9272179eda"
+      }
+    ]
+  },
+  {
+    "campaign": "P24",
+    "documents": [
+      {
+        "path": "research/campagne_p24/BILAN.md",
+        "sha256": "be6dfd67f0229f5420085bdd8177a32f4eabb6c2c52e29efdb2d9e279a7265aa"
+      },
+      {
+        "path": "research/campagne_p24/PROTOCOLE.md",
+        "sha256": "55de6ce0eb774cdee15bbfc508aeb9efdebcddf16d7b45cc96c1b8a3954f0a59"
+      }
+    ]
+  },
+  {
+    "campaign": "P25",
+    "documents": [
+      {
+        "path": "research/campagne_p25/BILAN.md",
+        "sha256": "78ad8b964a4dde52c2f0060fd9ac0ad8ccb7be1b995f57f5372157cfe9858fc8"
+      },
+      {
+        "path": "research/campagne_p25/CLOTURE.md",
+        "sha256": "3253bbd67f9fc2ce41673e33ddf1d697d89cccf35a7aee29f9e9ff9fd756eac8"
+      },
+      {
+        "path": "research/campagne_p25/PROTOCOLE.md",
+        "sha256": "d812b045e49ec509830918a53f96df13177cfbcf57922f6c66cc4867b59752d7"
+      },
+      {
+        "path": "research/campagne_p25bis/BILAN.md",
+        "sha256": "104fd9c50cbbe6015d923b0f948fc830fdacdc1a02dc173a343dbb1c1c6634ea"
+      },
+      {
+        "path": "research/campagne_p25bis/PROTOCOLE.md",
+        "sha256": "424364f60eb8aed3466278e854e9c1ddbdd115fe051039c61cc321316b0b42ff"
+      }
+    ]
+  },
+  {
+    "campaign": "P26",
+    "documents": [
+      {
+        "path": "research/campagne_p26/BILAN.md",
+        "sha256": "4bfbb3a79bd54bd9887d640209528916e90337085f9abdf08ddd683fad7ae4ab"
+      }
+    ]
+  },
+  {
+    "campaign": "P27",
+    "documents": [
+      {
+        "path": "research/campagne_p27_audit_astra/SYNTHESE.md",
+        "sha256": "552a1189005d54ef5ae3edc40f1f90d4d5e9054a258f64938bd26ed6088d1d81"
+      },
+      {
+        "path": "research/campagne_p27_audit_astra/PLAN.md",
+        "sha256": "dbde70729ca30c8ba3de66aec1b9d95720780542d1cc4b31d3235e5d667fe1d6"
+      }
+    ]
+  },
+  {
+    "campaign": "P28",
+    "documents": [
+      {
+        "path": "research/campagne_p28/BILAN.md",
+        "sha256": "73e026e54fdc41768c1247bf5ace6631e859923ece3c3cce763fe1921158b3c9"
+      },
+      {
+        "path": "research/campagne_p28/SYNTHESE.md",
+        "sha256": "1ba4bf1ec6175d8dbd59edc54b6799e59d0e901c510173759642dd479210cda5"
+      },
+      {
+        "path": "research/campagne_p28/PROTOCOLE.md",
+        "sha256": "4b10e5e09fc360c35d6fe6a654fbcf36156d3972a2b6c46a7b21a6cffb45e770"
+      }
+    ]
+  },
+  {
+    "campaign": "P29",
+    "documents": [
+      {
+        "path": "research/campagne_p29/BILAN.md",
+        "sha256": "a86c5489e04965be24472881a106c569fb421ba57bbe46162c2e50fd98cec737"
+      },
+      {
+        "path": "research/campagne_p29/SYNTHESE.md",
+        "sha256": "1c58a6b638018ae8d6ccc44bfe48f0720a3cd38dfbf5308cb9bab639cc1c66e0"
+      },
+      {
+        "path": "research/campagne_p29/PROTOCOLE.md",
+        "sha256": "23d1d1173c4476ee0abf6dfb98093b3b54534bae38850c0e45905442b4fdea87"
+      }
+    ]
+  },
+  {
+    "campaign": "P30",
+    "documents": [
+      {
+        "path": "research/campagne_p30/BILAN.md",
+        "sha256": "2a3f5e9ca1363d5ad1dbbaf99389c688bf2cda0f22adda3bf6d821edea3a4d53"
+      },
+      {
+        "path": "research/campagne_p30/SYNTHESE.md",
+        "sha256": "ec1dda29cac9219512a32b69fd4b8728b79474467fdee74f021450f294c4febb"
+      },
+      {
+        "path": "research/campagne_p30/PROTOCOLE.md",
+        "sha256": "fdc7339b228e0bf6dd4d951d6c52ee5e3de3960a173282b5867df51afa177a05"
+      }
+    ]
+  },
+  {
+    "campaign": "P31",
+    "documents": [
+      {
+        "path": "research/campagne_p31/BILAN.md",
+        "sha256": "9a4d1d445c26d49c221cf05899bc7c119ed4b629c20f8229be23a4b357250373"
+      },
+      {
+        "path": "research/campagne_p31/SYNTHESE.md",
+        "sha256": "e803a30e22fd70918d88472ab122546be3b33190a83b1345c1ec1b7fa21a4777"
+      },
+      {
+        "path": "research/campagne_p31/PROTOCOLE.md",
+        "sha256": "97bc26ce102a905ff94e0eec45ede7853016a4f3c3a04323bfc9b9abe50f29f4"
+      }
+    ]
+  },
+  {
+    "campaign": "P32",
+    "documents": [
+      {
+        "path": "research/campagne_p32/BILAN.md",
+        "sha256": "9e14ecf53631aaef8e41016e7a3faf6f129ff7e119a67924a82fd8c6365a673e"
+      },
+      {
+        "path": "research/campagne_p32/SYNTHESE.md",
+        "sha256": "29370448ddc16cf41c778307abc36304c342c9434038eb491a82e37bd55d2ac5"
+      },
+      {
+        "path": "research/campagne_p32/PROTOCOLE.md",
+        "sha256": "0eb722ffd76c79982e50ee0c1ec8aebb914454a78ea791ae577def59f72bd179"
+      }
+    ]
+  },
+  {
+    "campaign": "P33",
+    "documents": [
+      {
+        "path": "research/campagne_p33/BILAN.md",
+        "sha256": "0fa3d94fbccf9f8112090524eb7578145155c9985a837202b51db48ae42d7c15"
+      }
+    ]
+  },
+  {
+    "campaign": "P34",
+    "documents": [
+      {
+        "path": "research/campagne_p34/PROTOCOLE.md",
+        "sha256": "d368af22dd973c5f7a0ec94e7aa716bf6307fbed0c9ca8a34836d52e55626bf9"
+      }
+    ]
+  },
+  {
+    "campaign": "P35",
+    "documents": [
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/SYNTHESE.md",
+        "sha256": "4e3a318acec0d37f0184cee38bcdce9098be3c1bb3c25da7aa5b7607c7d3f34f"
+      },
+      {
+        "path": "research/campagne_p35_audit_fondamental_astra/PLAN.md",
+        "sha256": "afb9bb8829acd6d787d533bade1dfffd937f334746757da83126e6b23bbc9ce3"
+      }
+    ]
+  },
+  {
+    "campaign": "P36",
+    "documents": [
+      {
+        "path": "research/campagne_p36/BILAN.md",
+        "sha256": "6fcfcf284e6505fdfadb6e0661fd234f0406560dd39849a02014a095aa58bde4"
+      },
+      {
+        "path": "research/campagne_p36/SYNTHESE.md",
+        "sha256": "57f1e35cfd8364343df2b69677a581f1e6dd05eaac650ff28121796898fc878d"
+      },
+      {
+        "path": "research/campagne_p36/PROTOCOLE.md",
+        "sha256": "978243d4139c6477cf670c0832fcd8aefc3daba03c741888b7d2e645d4a3ded8"
+      }
+    ]
+  },
+  {
+    "campaign": "P37",
+    "documents": [
+      {
+        "path": "research/campagne_p37_simplicite/BILAN.md",
+        "sha256": "37e9842cb7308c0f38e56740a333cb98376ef8408b4060781d3abc510302b0b6"
+      },
+      {
+        "path": "research/campagne_p37_simplicite/SYNTHESE.md",
+        "sha256": "67a08250094d8da114064b66d4caae318326b5cd26caf0ad9a75832fd4f80420"
+      },
+      {
+        "path": "research/campagne_p37_simplicite/CLOTURE.md",
+        "sha256": "5755e948c39f8d70cfefe5c1c84c3e908afd0ba046bcff75d6feb2cdbe2e5696"
+      },
+      {
+        "path": "research/campagne_p37_simplicite/PLAN.md",
+        "sha256": "0bba5d504e69d021e60a0b12464596cc13f62261391a744ead69d2c49e8e8fe1"
+      }
+    ]
+  },
+  {
+    "campaign": "P38",
+    "documents": [
+      {
+        "path": "research/campagne_p38/BILAN.md",
+        "sha256": "ebe4c47a867ec6a07a3fcd45d800ac005087a757723bc6a8e9b9c4bbb930f6cc"
+      },
+      {
+        "path": "research/campagne_p38/SYNTHESE.md",
+        "sha256": "eb9d574ede49a7b7f722bb5ab16403783f13e43d789c531cd6aec2973946797b"
+      },
+      {
+        "path": "research/campagne_p38/PROTOCOLE.md",
+        "sha256": "4f78a6e7ebe862154f81a2b5bc2b15e04f06342db0e8aba312dd891f0321d1fd"
+      }
+    ]
+  },
+  {
+    "campaign": "P39",
+    "documents": [
+      {
+        "path": "research/campagne_p39_validation/SYNTHESE.md",
+        "sha256": "27b0f05979e2174144dce71bca82bb6d32cb079753795b7c0d12947e6d5a6fe3"
+      },
+      {
+        "path": "research/campagne_p39_validation/PLAN.md",
+        "sha256": "cec4121c364a8cc490cd8e8e0253098477d5933053fb48aa9a4514a3915c5d0d"
+      }
+    ]
+  },
+  {
+    "campaign": "P40",
+    "documents": [
+      {
+        "path": "research/campagne_p40/BILAN.md",
+        "sha256": "fa9aaf1a9e2ee306d1ba47769b9bca84ff7501f361cc21c424b2ab22d144ee13"
+      },
+      {
+        "path": "research/campagne_p40/PLAN.md",
+        "sha256": "0757048aa8bccd0804187b40978844cfe8dce6cbf549decc2bdf2bf7cb5bc4dc"
+      }
+    ]
+  },
+  {
+    "campaign": "P41",
+    "documents": [
+      {
+        "path": "research/campagne_p41_vendeurs/PLAN.md",
+        "sha256": "50488be4fee0ed400321d3076826584810b0037fadb32d547e457d8aacc4a22f"
+      }
+    ]
+  },
+  {
+    "campaign": "P42",
+    "documents": [
+      {
+        "path": "research/campagne_p42/BILAN.md",
+        "sha256": "ad3dfa35bc066c542c8097db7581fc95bade6ee138ee23c4986b8004812dedba"
+      },
+      {
+        "path": "research/campagne_p42/SYNTHESE.md",
+        "sha256": "3c2e23c523f45ab98f8b1bc84dd9d34b0727d7a04745c15ab4558b4c7eb14c00"
+      },
+      {
+        "path": "research/campagne_p42/PROTOCOLE.md",
+        "sha256": "e53b1a6e6032035867fb2edc3533ea4ee9dc87c8b0d17ce74686edf4ef159556"
+      }
+    ]
+  },
+  {
+    "campaign": "P43",
+    "documents": [
+      {
+        "path": "research/campagne_p43_geographie/BILAN.md",
+        "sha256": "f783b4e7593322c26626a0bc41dd739165aba81a54b19c16636041941e9aba81"
+      }
+    ]
+  },
+  {
+    "campaign": "P44",
+    "documents": [
+      {
+        "path": "research/campagne_p44/BILAN.md",
+        "sha256": "b1ffc015dcc9274cac16244c1de8c2496e160c9a3c25b5dcc1816f5f2104ac6f"
+      }
+    ]
+  },
+  {
+    "campaign": "P45",
+    "documents": [
+      {
+        "path": "research/campagne_p45/BILAN.md",
+        "sha256": "5dd5dee7d88a6997d137e4a31c4eb4660cd3b1d284a85cc427ac9b536b56e96f"
+      },
+      {
+        "path": "research/campagne_p45/PROTOCOLE.md",
+        "sha256": "4b93f2d095867afd6050cf698acb081b9370f08ca2ee263f21efa6c30b1de7a3"
+      }
+    ]
+  },
+  {
+    "campaign": "P46",
+    "documents": [
+      {
+        "path": "research/campagne_p46/BILAN.md",
+        "sha256": "988b39cbe4e7ed35324ab867abca780003f5b77f0bb63d142c4440b9fc79b9c5"
+      },
+      {
+        "path": "research/campagne_p46/PROTOCOLE.md",
+        "sha256": "f025ab52f7e5b321a526e6fd97d5196054a662ebb3dca7d8a54e9a7fc5fb9080"
+      }
+    ]
+  },
+  {
+    "campaign": "P47",
+    "documents": [
+      {
+        "path": "research/campagne_p47/BILAN.md",
+        "sha256": "c3f14113b212799e28dff14ff5cf93f165bc0689ff0645bbe125c309d9549da2"
+      },
+      {
+        "path": "research/campagne_p47/PROTOCOLE.md",
+        "sha256": "1e1e703ab841fca49ecba1671ceeab7b2d3d3b9c9419d7e0a4eaf4f7b1b73c1e"
+      }
+    ]
+  },
+  {
+    "campaign": "P48",
+    "documents": [
+      {
+        "path": "research/campagne_p48/BILAN.md",
+        "sha256": "0711d59ea11e4e8b9fa849ff24bdd2806fb65670e6e8d59b4cb614745a071153"
+      },
+      {
+        "path": "research/campagne_p48/PROTOCOLE.md",
+        "sha256": "b15eab415243f598c31ff0b86c93cbfa379928fd682c233ef9af8d47bf03f61f"
+      }
+    ]
+  },
+  {
+    "campaign": "P49",
+    "documents": [
+      {
+        "path": "research/campagne_p49/BILAN.md",
+        "sha256": "a4a827099cd5a1828f4562df451a87260973df89e2662da41a6176ac584c0a3e"
+      },
+      {
+        "path": "research/campagne_p49/PROTOCOLE.md",
+        "sha256": "032f27b736fac762221386ba9a516bc7e7bf7166a698d0d93220096082879acc"
+      }
+    ]
+  },
+  {
+    "campaign": "P50",
+    "documents": [
+      {
+        "path": "research/campagne_p50/BILAN.md",
+        "sha256": "a28dbb7e7b1e03723bf25ef496796bd85e09a04510581bfaa8e38453271785c2"
+      },
+      {
+        "path": "research/campagne_p50/PROTOCOLE.md",
+        "sha256": "286993509c9cef657584e23c76839f7a5aa53e1a6419eca547f27ca5fa20ed6c"
+      }
+    ]
+  },
+  {
+    "campaign": "P51",
+    "documents": [
+      {
+        "path": "research/campagne_p51/BILAN.md",
+        "sha256": "d1263b43fea93c1e5d2a8ff2a1d2546ee0e99f9f8638bc52430a018369828b3d"
+      }
+    ]
+  },
+  {
+    "campaign": "P52",
+    "documents": []
+  },
+  {
+    "campaign": "P53",
+    "documents": [
+      {
+        "path": "research/campagne_p53/BILAN.md",
+        "sha256": "ea8dfdb26952d8e211324bc6939afcaa8c5e5b5c4feb6d4ed5eae926e9a508bb"
+      },
+      {
+        "path": "research/campagne_p53/CLOTURE.md",
+        "sha256": "d22d6fcf814659d06fe63fe7dd19abc81bae38fd77103ec82e69fff724e997c7"
+      },
+      {
+        "path": "research/campagne_p53/PROTOCOLE.md",
+        "sha256": "30f7e1977e7d9ab016154700847f1209f42216a1c1326868fcafa5d7de832e86"
+      }
+    ]
+  },
+  {
+    "campaign": "P54",
+    "documents": [
+      {
+        "path": "research/campagne_p54/BILAN.md",
+        "sha256": "eb2e986b3032fdcea1f08b009739b21ab3acba8ab28da1c525b706445be37107"
+      },
+      {
+        "path": "research/campagne_p54/CLOTURE.md",
+        "sha256": "e53d001e615ad7d8cd09eec197dbd17c1bacb2312f1ae913920fa62f852fc4f2"
+      },
+      {
+        "path": "research/campagne_p54/PROTOCOLE.md",
+        "sha256": "5456fddcda0f66ea463c9b7cadd46068b3d30c6b77149be8ea55c338ccc05b42"
+      }
+    ]
+  },
+  {
+    "campaign": "P55",
+    "documents": [
+      {
+        "path": "research/campagne_p55/BILAN.md",
+        "sha256": "cc6269aeafc8a72fc2e669139dedaa2bf49bb375e9d1308da56b30f2ce0fba3b"
+      },
+      {
+        "path": "research/campagne_p55/PROTOCOLE.md",
+        "sha256": "37cff5936678233d4935350cfe3ceb9821fb0095a8b4560f771d9243dca57b68"
+      }
+    ]
+  },
+  {
+    "campaign": "P56",
+    "documents": []
+  },
+  {
+    "campaign": "P57",
+    "documents": [
+      {
+        "path": "research/campagne_p57/BILAN.md",
+        "sha256": "683c529391e18713e1d69e23bdcfe9614ddd7327e898dd9d15a0c143baa77a91"
+      },
+      {
+        "path": "research/campagne_p57/PROTOCOLE.md",
+        "sha256": "1d7c6025738a8767e32f799c0b9eebd87109e89147c55a7e7883d214a833b00a"
+      }
+    ]
+  },
+  {
+    "campaign": "P58",
+    "documents": [
+      {
+        "path": "research/campagne_p58/BILAN.md",
+        "sha256": "8245a3bb3fad5c267423a4238b39418c68de5156494753540e1dae02429a5e66"
+      },
+      {
+        "path": "research/campagne_p58/PROTOCOLE.md",
+        "sha256": "3925468ba9df214379ed5ce085ac3a5cb5cc4a2b052bf7962ebefbfe10792e15"
+      }
+    ]
+  },
+  {
+    "campaign": "P59",
+    "documents": []
+  },
+  {
+    "campaign": "P60",
+    "documents": [
+      {
+        "path": "research/campagne_p60/BILAN.md",
+        "sha256": "329f419fc4f4e3aa61bdbf86f109cadc46a6309f59ef1a30f527cabad1d9c448"
+      },
+      {
+        "path": "research/campagne_p60/CLOTURE.md",
+        "sha256": "d12c34039dafb2098c7762e6fc112f9891b2dc2ddbc45893c8d968f0ab76621d"
+      },
+      {
+        "path": "research/campagne_p60/PROTOCOLE.md",
+        "sha256": "1d44002104c5cc97611de8f5c779684269f15f780060db41677b27a6f7e4a625"
+      }
+    ]
+  },
+  {
+    "campaign": "P61",
+    "documents": [
+      {
+        "path": "research/campagne_p61/BILAN.md",
+        "sha256": "9a8cbfd1c9eb432d14a5c4ac948ba0c385fba53ed46241c96b6f580de22efe9b"
+      },
+      {
+        "path": "research/campagne_p61/CLOTURE.md",
+        "sha256": "dd2bdb65a7337eee8f57de186c25229ff6b6fa1dcc55fd427dc60a72ab0867c0"
+      },
+      {
+        "path": "research/campagne_p61/PROTOCOLE.md",
+        "sha256": "005c0b4fc1e1553d6b77200728265b583a3a3a442c989e33d438cefaaab37b55"
+      }
+    ]
+  },
+  {
+    "campaign": "P62",
+    "documents": [
+      {
+        "path": "research/campagne_p62/BILAN.md",
+        "sha256": "be430f534efb89b199e379d54fa9a85b359f3dbd186d3af6c6f8755d5188255d"
+      },
+      {
+        "path": "research/campagne_p62/PROTOCOLE.md",
+        "sha256": "d60cf4abd7d10ca26de0eddd4346e09cc426f5955736aefbe836aa817691e947"
+      }
+    ]
+  },
+  {
+    "campaign": "P63",
+    "documents": [
+      {
+        "path": "research/campagne_p63/PLAN.md",
+        "sha256": "1f16d77129bc1cfcfd7a27f16f3a1e91857baa2fc91eaa1bd0f288509ac23609"
+      },
+      {
+        "path": "research/campagne_p63_a/BILAN.md",
+        "sha256": "383dafcbba1987bdf1809db09c847b6921731be41aea083d2d58bbdeb55ff709"
+      },
+      {
+        "path": "research/campagne_p63_a/PROTOCOLE.md",
+        "sha256": "418f73dae9ea860cc2e92626ea7dfad34f4796e55b8a43f93626e43b88de67da"
+      }
+    ]
+  },
+  {
+    "campaign": "P64",
+    "documents": [
+      {
+        "path": "research/campagne_p64/BILAN.md",
+        "sha256": "52c20810caad2cf2904221e48108e45f099d4e9999c4b282f78d6dc5d05b237a"
+      },
+      {
+        "path": "research/campagne_p64/PROTOCOLE.md",
+        "sha256": "75681ac87e0ee8bef576eb111da3c2658d55eaf139d35f9b05b6214dbffeea6c"
+      }
+    ]
+  },
+  {
+    "campaign": "P65",
+    "documents": [
+      {
+        "path": "research/campagne_p65/BILAN.md",
+        "sha256": "7c937b2ed19ffa09cc780d78047adf43f93f3d3e533f9e0ac54786d43529f179"
+      }
+    ]
+  },
+  {
+    "campaign": "P66",
+    "documents": [
+      {
+        "path": "research/campagne_p66/BILAN.md",
+        "sha256": "8a49d27bc1436ddbb61eb50e5213d74a68f757fc94e6762150d8ec1cb3148a69"
+      }
+    ]
+  },
+  {
+    "campaign": "P67",
+    "documents": [
+      {
+        "path": "research/campagne_p67/BILAN.md",
+        "sha256": "4167c6c37afb3ddcbf0af343475bc3b4c4c0200912eef06e94662fb67290d94f"
+      }
+    ]
+  },
+  {
+    "campaign": "P68",
+    "documents": [
+      {
+        "path": "research/campagne_p68/RAPPORT.md",
+        "sha256": "b64a0778da7436a7e48bfd01791eee451be6c5af9fd7e1accd21182f84b9e744"
+      },
+      {
+        "path": "research/campagne_p68/PROPOSITIONS.md",
+        "sha256": "cd38e3ec4092aca0de2ab913c5fe20dd0c7ca81f5fd0998ad094ee8fa33f9f4a"
+      }
+    ]
+  },
+  {
+    "campaign": "P69",
+    "documents": [
+      {
+        "path": "research/campagne_p69/BILAN.md",
+        "sha256": "ba04c06939b042af2ae9cbfe042f984f2991b859d9f3cbb532b62d4fc259c46f"
+      },
+      {
+        "path": "research/campagne_p69/CLOTURE.md",
+        "sha256": "415b168dd36e47b08db5bae58be51d066afc210a957049471046205605dac860"
+      }
+    ]
+  },
+  {
+    "campaign": "P70",
+    "documents": [
+      {
+        "path": "research/campagne_p70/BILAN.md",
+        "sha256": "8ef7bfa99fbd8648da8cac821cb63f6abac753959545b9385a7d62823777ce23"
+      },
+      {
+        "path": "research/campagne_p70/AMENDEMENT.md",
+        "sha256": "d1437fcf27e1ede1fa808ba235c00244451f543c865342e22409c4e748b8fb20"
+      }
+    ]
+  }
+]

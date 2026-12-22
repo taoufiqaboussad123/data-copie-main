@@ -1,0 +1,102 @@
+[
+  {
+    "model": "T4",
+    "mae_seed_84471613": 2.9448050820739473,
+    "mae_seed_84471614": 2.9544458644922162,
+    "mae": 2.9496254732830822,
+    "gain_vs_P97": -0.22412169184712522,
+    "fold_wins": 0,
+    "bootstrap_paired_seller_low": null,
+    "bootstrap_paired_seller_high": null
+  },
+  {
+    "model": "P96",
+    "mae_seed_84471613": 2.720162170641915,
+    "mae_seed_84471614": 2.749777179692059,
+    "mae": 2.734969675166987,
+    "gain_vs_P97": -0.009465893731030274,
+    "fold_wins": 2,
+    "bootstrap_paired_seller_low": null,
+    "bootstrap_paired_seller_high": null
+  },
+  {
+    "model": "P97",
+    "mae_seed_84471613": 2.710194573931395,
+    "mae_seed_84471614": 2.740812988940519,
+    "mae": 2.7255037814359566,
+    "gain_vs_P97": 0.0,
+    "fold_wins": 0,
+    "bootstrap_paired_seller_low": null,
+    "bootstrap_paired_seller_high": null
+  },
+  {
+    "model": "residual_only",
+    "mae_seed_84471613": 2.702235633141129,
+    "mae_seed_84471614": 2.735761717474358,
+    "mae": 2.718998675307743,
+    "gain_vs_P97": 0.006505106128213438,
+    "fold_wins": 10,
+    "bootstrap_paired_seller_low": 0.0011167864445082408,
+    "bootstrap_paired_seller_high": 0.012429926930858358
+  },
+  {
+    "model": "transfer_only",
+    "mae_seed_84471613": 2.7056158435518913,
+    "mae_seed_84471614": 2.737761390797779,
+    "mae": 2.721688617174835,
+    "gain_vs_P97": 0.003815164261121757,
+    "fold_wins": 10,
+    "bootstrap_paired_seller_low": 8.340538997964754e-05,
+    "bootstrap_paired_seller_high": 0.007716477637601386
+  },
+  {
+    "model": "P98_nofirm",
+    "mae_seed_84471613": 2.6970543949671084,
+    "mae_seed_84471614": 2.7309311700159253,
+    "mae": 2.713992782491517,
+    "gain_vs_P97": 0.011510998944439636,
+    "fold_wins": 10,
+    "bootstrap_paired_seller_low": 0.0036065259413314617,
+    "bootstrap_paired_seller_high": 0.020106600749445157
+  },
+  {
+    "model": "P98_geo_nofirm",
+    "mae_seed_84471613": 2.6974781957087974,
+    "mae_seed_84471614": 2.7298621848369344,
+    "mae": 2.713670190272866,
+    "gain_vs_P97": 0.011833591163090821,
+    "fold_wins": 10,
+    "bootstrap_paired_seller_low": 0.00393564870783801,
+    "bootstrap_paired_seller_high": 0.020235739487329978
+  },
+  {
+    "model": "P98_no_snap",
+    "mae_seed_84471613": 2.693744074117563,
+    "mae_seed_84471614": 2.7311186747460967,
+    "mae": 2.7124313744318296,
+    "gain_vs_P97": 0.013072407004126933,
+    "fold_wins": 9,
+    "bootstrap_paired_seller_low": 0.0035469377001224596,
+    "bootstrap_paired_seller_high": 0.023373275514094294
+  },
+  {
+    "model": "P98",
+    "mae_seed_84471613": 2.692204011293408,
+    "mae_seed_84471614": 2.7284314096036617,
+    "mae": 2.7103177104485354,
+    "gain_vs_P97": 0.015186070987421888,
+    "fold_wins": 10,
+    "bootstrap_paired_seller_low": 0.005494342537926107,
+    "bootstrap_paired_seller_high": 0.025993543409993335
+  },
+  {
+    "model": "P98_aggressive",
+    "mae_seed_84471613": 2.6859613960004927,
+    "mae_seed_84471614": 2.729240079105817,
+    "mae": 2.707600737553155,
+    "gain_vs_P97": 0.01790304388280204,
+    "fold_wins": 8,
+    "bootstrap_paired_seller_low": 0.0021094804604780445,
+    "bootstrap_paired_seller_high": 0.03543620933196331
+  }
+]

@@ -1,0 +1,291 @@
+{
+  "seed": 84471613,
+  "folds": [
+    {
+      "fold": 1,
+      "n": 1000,
+      "alpha": 0.001,
+      "inner_mae": 4.98510475114431,
+      "symbolic_mae": 4.190194024873667,
+      "T4_mae": 3.02948730523182,
+      "gain_T4_minus_symbolic": -1.1607067196418468
+    },
+    {
+      "fold": 2,
+      "n": 1000,
+      "alpha": 0.001,
+      "inner_mae": 4.929266291811072,
+      "symbolic_mae": 4.111061885533956,
+      "T4_mae": 2.7297081474486418,
+      "gain_T4_minus_symbolic": -1.381353738085314
+    },
+    {
+      "fold": 3,
+      "n": 1000,
+      "alpha": 0.001,
+      "inner_mae": 4.93122027583074,
+      "symbolic_mae": 4.167730199830438,
+      "T4_mae": 2.881155059103606,
+      "gain_T4_minus_symbolic": -1.286575140726832
+    },
+    {
+      "fold": 4,
+      "n": 1000,
+      "alpha": 0.001,
+      "inner_mae": 4.870893339464632,
+      "symbolic_mae": 4.490945958118302,
+      "T4_mae": 3.1903892284085766,
+      "gain_T4_minus_symbolic": -1.3005567297097254
+    },
+    {
+      "fold": 5,
+      "n": 1000,
+      "alpha": 0.001,
+      "inner_mae": 4.9889825126305345,
+      "symbolic_mae": 4.186770321214752,
+      "T4_mae": 2.8932856701770926,
+      "gain_T4_minus_symbolic": -1.2934846510376592
+    }
+  ],
+  "overall": {
+    "symbolic_mae": 4.2293404779142225,
+    "T4_mae": 2.9448050820739473,
+    "gain_T4_minus_symbolic": -1.2845353958402752,
+    "seller_bootstrap_95_gain_ci": [
+      -1.3746432230382186,
+      -1.1951073928665472
+    ]
+  },
+  "formulas": [
+    {
+      "fold": 1,
+      "alpha": 0.001,
+      "intercept_standardized": 5.160040469299944,
+      "nonzero_terms": [
+        {
+          "term": "log_km_10k^2",
+          "coef_standardized": 4.121293079021418
+        },
+        {
+          "term": "log_km_10k",
+          "coef_standardized": -2.516239754439736
+        },
+        {
+          "term": "log_price*age",
+          "coef_standardized": 2.1179145264547867
+        },
+        {
+          "term": "log_price_kMAD^2",
+          "coef_standardized": 1.9774567834480021
+        },
+        {
+          "term": "log_price_kMAD",
+          "coef_standardized": -1.6365102955770645
+        },
+        {
+          "term": "km_missing",
+          "coef_standardized": 1.2403070115569232
+        },
+        {
+          "term": "age_decades_from_10y^2",
+          "coef_standardized": 1.0430492297407354
+        },
+        {
+          "term": "age*log_km",
+          "coef_standardized": -0.8548153630925173
+        },
+        {
+          "term": "price_per_age_plus1",
+          "coef_standardized": 0.39790193051181894
+        },
+        {
+          "term": "log_price*log_km",
+          "coef_standardized": -0.12716393494076958
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "alpha": 0.001,
+      "intercept_standardized": 4.822378502546343,
+      "nonzero_terms": [
+        {
+          "term": "log_km_10k",
+          "coef_standardized": -4.1783444790151165
+        },
+        {
+          "term": "log_km_10k^2",
+          "coef_standardized": 3.7160706464353663
+        },
+        {
+          "term": "log_price*age",
+          "coef_standardized": 2.1757985779483384
+        },
+        {
+          "term": "log_price_kMAD^2",
+          "coef_standardized": 1.6763469661041344
+        },
+        {
+          "term": "km_per_age_plus1",
+          "coef_standardized": 1.455130757323129
+        },
+        {
+          "term": "age_decades_from_10y^2",
+          "coef_standardized": 1.4498816570493078
+        },
+        {
+          "term": "km_missing",
+          "coef_standardized": 1.316818319959405
+        },
+        {
+          "term": "log_price_kMAD",
+          "coef_standardized": -1.0044170874257965
+        },
+        {
+          "term": "age*log_km",
+          "coef_standardized": -0.3328512874319805
+        },
+        {
+          "term": "age_decades_from_10y",
+          "coef_standardized": -0.12170358990766382
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "alpha": 0.001,
+      "intercept_standardized": 5.273688592702644,
+      "nonzero_terms": [
+        {
+          "term": "log_km_10k",
+          "coef_standardized": -3.9015311092937246
+        },
+        {
+          "term": "log_km_10k^2",
+          "coef_standardized": 3.599444753547854
+        },
+        {
+          "term": "log_price*age",
+          "coef_standardized": 2.2103875875962564
+        },
+        {
+          "term": "log_price_kMAD^2",
+          "coef_standardized": 1.6826342604244124
+        },
+        {
+          "term": "km_missing",
+          "coef_standardized": 1.343302046196321
+        },
+        {
+          "term": "age_decades_from_10y^2",
+          "coef_standardized": 1.331577429177589
+        },
+        {
+          "term": "km_per_age_plus1",
+          "coef_standardized": 1.150392938556345
+        },
+        {
+          "term": "log_price_kMAD",
+          "coef_standardized": -1.0108886728684183
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "alpha": 0.001,
+      "intercept_standardized": 5.008513962000033,
+      "nonzero_terms": [
+        {
+          "term": "log_km_10k^2",
+          "coef_standardized": 3.3438327084406705
+        },
+        {
+          "term": "log_price*age",
+          "coef_standardized": 2.437569725560352
+        },
+        {
+          "term": "log_km_10k",
+          "coef_standardized": -2.047777002532961
+        },
+        {
+          "term": "log_price_kMAD^2",
+          "coef_standardized": 1.611738306906606
+        },
+        {
+          "term": "age*log_km",
+          "coef_standardized": -1.4257532501724055
+        },
+        {
+          "term": "age_decades_from_10y^2",
+          "coef_standardized": 1.3121947620363188
+        },
+        {
+          "term": "log_price_kMAD",
+          "coef_standardized": -0.9601014744758816
+        },
+        {
+          "term": "km_missing",
+          "coef_standardized": 0.8362638395756876
+        }
+      ]
+    },
+    {
+      "fold": 5,
+      "alpha": 0.001,
+      "intercept_standardized": 5.091998806338555,
+      "nonzero_terms": [
+        {
+          "term": "log_km_10k^2",
+          "coef_standardized": 4.641479828181286
+        },
+        {
+          "term": "log_km_10k",
+          "coef_standardized": -3.003683868244549
+        },
+        {
+          "term": "log_price*age",
+          "coef_standardized": 2.386735416688807
+        },
+        {
+          "term": "log_price_kMAD^2",
+          "coef_standardized": 1.6637578772538117
+        },
+        {
+          "term": "age*log_km",
+          "coef_standardized": -1.5815751559686453
+        },
+        {
+          "term": "age_decades_from_10y^2",
+          "coef_standardized": 1.5560152008164112
+        },
+        {
+          "term": "km_missing",
+          "coef_standardized": 1.1969694843163188
+        },
+        {
+          "term": "log_price_kMAD",
+          "coef_standardized": -1.0064293972987413
+        },
+        {
+          "term": "age_decades_from_10y",
+          "coef_standardized": -0.5476650899045108
+        }
+      ]
+    }
+  ],
+  "feature_library": [
+    "log_price_kMAD",
+    "age_decades_from_10y",
+    "log_km_10k",
+    "km_missing",
+    "log_price_kMAD^2",
+    "age_decades_from_10y^2",
+    "log_km_10k^2",
+    "log_price*age",
+    "log_price*log_km",
+    "age*log_km",
+    "price_per_age_plus1",
+    "km_per_age_plus1"
+  ],
+  "protocol": "Single preregistered symbolic quantile family; same P83 outer folds; alpha selected only on 3-fold seller-grouped inner CV; price-firm rows fixed at zero; no target features, id, or n_messages."
+}

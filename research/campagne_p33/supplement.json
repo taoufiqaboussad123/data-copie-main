@@ -1,0 +1,320 @@
+{
+  "consistency": {
+    "engine": {
+      "comparable": 2769,
+      "mismatch": 35,
+      "mismatch_flex": {
+        "n": 28,
+        "mae": 4.3941481540820915,
+        "median_residual": -1.218801451560524
+      },
+      "match_flex": {
+        "n": 2038,
+        "mae": 3.4177838712582402,
+        "median_residual": -0.010414301647021606
+      },
+      "adjusted_mismatch_minus_match": {
+        "strata": 2,
+        "rows": 347,
+        "mae_difference": 0.8592640769555049
+      },
+      "folds": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "doors": {
+      "comparable": 2937,
+      "mismatch": 535,
+      "mismatch_flex": {
+        "n": 412,
+        "mae": 3.932883060373874,
+        "median_residual": -0.02006310926507266
+      },
+      "match_flex": {
+        "n": 1787,
+        "mae": 3.1679960130645592,
+        "median_residual": -0.022848164108053418
+      },
+      "adjusted_mismatch_minus_match": {
+        "strata": 17,
+        "rows": 2037,
+        "mae_difference": 0.3260695608314143
+      },
+      "folds": [
+        {
+          "strata": 9,
+          "rows": 333,
+          "mae_difference": 0.9220903396459807
+        },
+        {
+          "strata": 6,
+          "rows": 220,
+          "mae_difference": 0.387411621324444
+        },
+        {
+          "strata": 9,
+          "rows": 344,
+          "mae_difference": 0.4798088807332697
+        },
+        {
+          "strata": 7,
+          "rows": 249,
+          "mae_difference": -0.33969263804672845
+        },
+        {
+          "strata": 7,
+          "rows": 234,
+          "mae_difference": -0.31620677159863697
+        }
+      ]
+    },
+    "gear": {
+      "comparable": 1187,
+      "mismatch": 448,
+      "mismatch_flex": {
+        "n": 341,
+        "mae": 3.24370294247396,
+        "median_residual": -0.022632348898123676
+      },
+      "match_flex": {
+        "n": 556,
+        "mae": 2.9442877413708217,
+        "median_residual": -0.09302676891135334
+      },
+      "adjusted_mismatch_minus_match": {
+        "strata": 13,
+        "rows": 766,
+        "mae_difference": -0.129089627541479
+      },
+      "folds": [
+        {
+          "strata": 2,
+          "rows": 48,
+          "mae_difference": 1.4658178110102922
+        },
+        {
+          "strata": 3,
+          "rows": 57,
+          "mae_difference": 0.12748138057011432
+        },
+        {
+          "strata": 4,
+          "rows": 99,
+          "mae_difference": 0.07321601483206476
+        },
+        {
+          "strata": 3,
+          "rows": 92,
+          "mae_difference": -0.7155828312744688
+        },
+        {
+          "strata": 2,
+          "rows": 63,
+          "mae_difference": -0.06678238169299938
+        }
+      ]
+    },
+    "fuel": {
+      "comparable": 923,
+      "mismatch": 0,
+      "mismatch_flex": {
+        "n": 0,
+        "mae": null,
+        "median_residual": null
+      },
+      "match_flex": {
+        "n": 694,
+        "mae": 3.2502080777044915,
+        "median_residual": 0.0
+      },
+      "adjusted_mismatch_minus_match": null,
+      "folds": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "equipment_pairs": {
+    "opt_limiteur_vitesse+opt_regulateur_vitesse": {
+      "both": {
+        "n": 1167,
+        "mae": 3.4187640085349624,
+        "median_residual": -0.024279787998109315
+      },
+      "other": {
+        "n": 2627,
+        "mae": 3.4618187991615113,
+        "median_residual": -0.008992143916288806
+      },
+      "adjusted": {
+        "strata": 34,
+        "rows": 1554,
+        "median_residual_difference": -0.24706095953785853
+      },
+      "folds": [
+        {
+          "strata": 1,
+          "rows": 13,
+          "median_residual_difference": 1.1454435614548575
+        },
+        {
+          "strata": 1,
+          "rows": 27,
+          "median_residual_difference": -2.11454408431322
+        },
+        {
+          "strata": 3,
+          "rows": 67,
+          "median_residual_difference": -0.16858134850829162
+        },
+        {
+          "strata": 3,
+          "rows": 65,
+          "median_residual_difference": -0.30904002928233476
+        },
+        {
+          "strata": 3,
+          "rows": 55,
+          "median_residual_difference": 1.1096841932271602
+        }
+      ]
+    },
+    "opt_abs+opt_esp": {
+      "both": {
+        "n": 1049,
+        "mae": 3.5130028935038182,
+        "median_residual": -0.025026730865958916
+      },
+      "other": {
+        "n": 2745,
+        "mae": 3.4239546623213433,
+        "median_residual": -0.0075076419732461736
+      },
+      "adjusted": {
+        "strata": 33,
+        "rows": 1552,
+        "median_residual_difference": -0.004077831183693033
+      },
+      "folds": [
+        {
+          "strata": 1,
+          "rows": 13,
+          "median_residual_difference": 1.3298875879608012
+        },
+        {
+          "strata": 5,
+          "rows": 85,
+          "median_residual_difference": -0.17813347576900498
+        },
+        {
+          "strata": 3,
+          "rows": 60,
+          "median_residual_difference": 0.64254281394625
+        },
+        {
+          "strata": 4,
+          "rows": 54,
+          "median_residual_difference": -0.7084198354081067
+        },
+        {
+          "strata": 4,
+          "rows": 56,
+          "median_residual_difference": 1.671870852381266
+        }
+      ]
+    },
+    "opt_bluetooth+opt_gps": {
+      "both": {
+        "n": 928,
+        "mae": 3.51236202108532,
+        "median_residual": 0.0
+      },
+      "other": {
+        "n": 2866,
+        "mae": 3.427921712418148,
+        "median_residual": -0.023218814171804776
+      },
+      "adjusted": {
+        "strata": 27,
+        "rows": 1385,
+        "median_residual_difference": 0.002266823280450504
+      },
+      "folds": [
+        null,
+        {
+          "strata": 2,
+          "rows": 23,
+          "median_residual_difference": -0.45117078425501456
+        },
+        {
+          "strata": 5,
+          "rows": 65,
+          "median_residual_difference": 0.38996969119160685
+        },
+        {
+          "strata": 3,
+          "rows": 59,
+          "median_residual_difference": 2.6526683077215076
+        },
+        {
+          "strata": 4,
+          "rows": 59,
+          "median_residual_difference": -0.5954140168926814
+        }
+      ]
+    }
+  },
+  "technical_cells": {
+    "old=True,ratio_high=True,km_rate_high=True": {
+      "n": 19,
+      "mae": 4.99186931441388,
+      "median_residual": 2.0534472886464457
+    },
+    "old=True,ratio_high=True,km_rate_high=False": {
+      "n": 128,
+      "mae": 4.137183636003485,
+      "median_residual": 1.1692659522764322
+    },
+    "old=True,ratio_high=False,km_rate_high=True": {
+      "n": 113,
+      "mae": 3.929762080015818,
+      "median_residual": -0.008845740065478615
+    },
+    "old=True,ratio_high=False,km_rate_high=False": {
+      "n": 455,
+      "mae": 3.754393258341704,
+      "median_residual": -0.1891260026534971
+    },
+    "old=False,ratio_high=True,km_rate_high=True": {
+      "n": 227,
+      "mae": 2.7294188616081443,
+      "median_residual": 0.06609134802000227
+    },
+    "old=False,ratio_high=True,km_rate_high=False": {
+      "n": 1048,
+      "mae": 2.428233367812981,
+      "median_residual": 0.027090394595840284
+    },
+    "old=False,ratio_high=False,km_rate_high=True": {
+      "n": 167,
+      "mae": 2.84230681465723,
+      "median_residual": -0.03689792251808677
+    },
+    "old=False,ratio_high=False,km_rate_high=False": {
+      "n": 291,
+      "mae": 1.8472066217185696,
+      "median_residual": 0.0
+    }
+  },
+  "notes": [
+    "Groups descriptive, not fitted models. Price per litre relative to full-data make/model median for exploration only.",
+    "Annual km proxy = km/(2019-reg_year), not actual time since registration. Pair differences are weighted differences of median signed errors within count, age and seller strata with >=5 per side."
+  ]
+}

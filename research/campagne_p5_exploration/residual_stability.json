@@ -1,0 +1,9 @@
+{
+  "spearman_error_correlation": 0.9212780500815954,
+  "top_5pct_overlap": 208,
+  "top_5pct_jaccard": 0.7123287671232876,
+  "median_prediction_disagreement": 0.45796458663868844,
+  "p90_prediction_disagreement": 2.6582936487572164,
+  "mean_disagreement_top_5pct_error": 1.3831156022772684,
+  "mean_disagreement_other": 0.9519478651809307
+}

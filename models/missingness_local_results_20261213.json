@@ -1,0 +1,1744 @@
+{
+  "missingness_target_associations": [
+    {
+      "feature": "version",
+      "missing_n": 1295,
+      "missing_rate": 0.3413284132841328,
+      "discount_missing_median": 4.1,
+      "discount_present_median": 4.3,
+      "median_difference": -0.20000000000000018,
+      "discount_missing_mean": 6.175598455598456,
+      "discount_present_mean": 6.301760704281713
+    },
+    {
+      "feature": "km",
+      "missing_n": 634,
+      "missing_rate": 0.16710595677385345,
+      "discount_missing_median": 9.25,
+      "discount_present_median": 3.6500000000000004,
+      "median_difference": 5.6,
+      "discount_missing_mean": 10.484858044164037,
+      "discount_present_mean": 5.410791139240506
+    },
+    {
+      "feature": "fuel",
+      "missing_n": 7,
+      "missing_rate": 0.0018450184501845018,
+      "discount_missing_median": 9.7,
+      "discount_present_median": 4.2,
+      "median_difference": 5.499999999999999,
+      "discount_missing_mean": 12.5,
+      "discount_present_mean": 6.247161341431212
+    },
+    {
+      "feature": "body_type",
+      "missing_n": 379,
+      "missing_rate": 0.09989457037427517,
+      "discount_missing_median": 3.7,
+      "discount_present_median": 4.3,
+      "median_difference": -0.5999999999999996,
+      "discount_missing_mean": 5.910554089709763,
+      "discount_present_mean": 6.297335285505125
+    },
+    {
+      "feature": "color",
+      "missing_n": 795,
+      "missing_rate": 0.209541381128097,
+      "discount_missing_median": 4.7,
+      "discount_present_median": 4.1,
+      "median_difference": 0.6000000000000005,
+      "discount_missing_mean": 6.284654088050314,
+      "discount_present_mean": 6.251817272424142
+    },
+    {
+      "feature": "seats",
+      "missing_n": 432,
+      "missing_rate": 0.11386399578281498,
+      "discount_missing_median": 3.6,
+      "discount_present_median": 4.3,
+      "median_difference": -0.6999999999999997,
+      "discount_missing_mean": 6.257407407407407,
+      "discount_present_mean": 6.2588637715645445
+    },
+    {
+      "feature": "doors",
+      "missing_n": 444,
+      "missing_rate": 0.11702688455455983,
+      "discount_missing_median": 4.45,
+      "discount_present_median": 4.2,
+      "median_difference": 0.25,
+      "discount_missing_mean": 6.614864864864864,
+      "discount_present_mean": 6.211492537313433
+    },
+    {
+      "feature": "service_history",
+      "missing_n": 1281,
+      "missing_rate": 0.3376383763837638,
+      "discount_missing_median": 5.4,
+      "discount_present_median": 3.8,
+      "median_difference": 1.6000000000000005,
+      "discount_missing_mean": 6.804371584699453,
+      "discount_present_mean": 5.980541185833665
+    }
+  ],
+  "protocol_results": [
+    {
+      "protocol": "KFold_42",
+      "models": {
+        "reference_current_oof_correction": {
+          "mae": 3.2836492589847803,
+          "fold_mae": [
+            3.0339,
+            3.2681,
+            3.3903,
+            3.4102,
+            3.3157
+          ],
+          "fold_std": 0.15087571509067987,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.688441300717949,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.26833530234791,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.1708296560871285,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.229277318264936,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7437620756742613,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.722266351295627,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.763322150992786,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.565344488314926,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "reference_strict_nested_oof_correction": {
+          "mae": 3.2862838959649117,
+          "fold_mae": [
+            3.0209,
+            3.2909,
+            3.3771,
+            3.4069,
+            3.3357
+          ],
+          "fold_std": 0.1546796038569738,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.6919134106021505,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.269078059487447,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.1748493639587076,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.234698838890443,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7460390111158755,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.703086438446751,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.764485338820524,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.5726122407992627,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "explicit_missingness_interactions": {
+          "mae": 3.306654824241829,
+          "fold_mae": [
+            3.0442,
+            3.2903,
+            3.4288,
+            3.4334,
+            3.3366
+          ],
+          "fold_std": 0.1589163083444084,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.718759652400935,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.332632285808807,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.194330775951381,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.270386776779841,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7674644511448196,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.791413660426738,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.78451438625872,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.6106652850347216,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "specialist_km_missing": {
+          "mae": 3.3828925360885385,
+          "fold_mae": [
+            3.0518,
+            3.417,
+            3.4912,
+            3.5301,
+            3.4243
+          ],
+          "fold_std": 0.19097427058851682,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.819231070227383,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.8051829226398945,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.220150856800316,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.46129319675562,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.81249059979638,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.259644365948345,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.854181719823039,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.761775612111597,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "specialist_old_2011_or_earlier": {
+          "mae": 3.3522420289168395,
+          "fold_mae": [
+            3.058,
+            3.3838,
+            3.4889,
+            3.4589,
+            3.3716
+          ],
+          "fold_std": 0.1717669495986043,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.7788376764850287,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.259715680927283,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.2810918996444,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.40541101464542,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7815933084462183,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.704449646456039,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.842489005692504,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.674201101153718,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "specialist_three_segments": {
+          "mae": 3.4383645199905093,
+          "fold_mae": [
+            3.0658,
+            3.4673,
+            3.5556,
+            3.5829,
+            3.5202
+          ],
+          "fold_std": 0.21273393045560776,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.892335951489864,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.8051829226398945,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.307922983227485,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.580154175720101,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.8575426354439437,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.259644365948345,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.9326778856936238,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.8260177474573407,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "oof_km_imputation": {
+          "mae": 3.305459268588791,
+          "fold_mae": [
+            3.0369,
+            3.352,
+            3.4138,
+            3.405,
+            3.3196
+          ],
+          "fold_std": 0.15504935666832506,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.7171840650880226,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.3003000326117045,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.1989259880595373,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.274953435201362,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.762123082220916,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.775631209552858,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.788621757509829,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.5997474682775406,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "weighted_knn_k15": {
+          "mae": 4.19872,
+          "fold_mae": [
+            3.8858,
+            4.3401,
+            4.2926,
+            4.3315,
+            4.1436
+          ],
+          "fold_std": 0.1919566539612525,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 4.894385872430153,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 7.337223974763406,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 4.404272151898734,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 6.711581137309292,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 3.780272108843538,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.871544715447155,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 5.090165324289954,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 4.572543554006968,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "weighted_knn_k35": {
+          "mae": 4.0808,
+          "fold_mae": [
+            3.7271,
+            4.1566,
+            4.1751,
+            4.2143,
+            4.1309
+          ],
+          "fold_std": 0.20004629464201512,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 4.738982604111756,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 7.292429022082018,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 4.2266772151898735,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 6.53502080443828,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 3.6378401360544212,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.793089430894309,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 4.947647308181433,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 4.395958188153309,
+              "discount_median": 0.3
+            }
+          }
+        }
+      },
+      "segment_train_counts_by_fold": [
+        {
+          "missing_km": 531,
+          "observed_km_old": 773,
+          "observed_km_newer": 1739
+        },
+        {
+          "missing_km": 491,
+          "observed_km_old": 760,
+          "observed_km_newer": 1774
+        },
+        {
+          "missing_km": 520,
+          "observed_km_old": 748,
+          "observed_km_newer": 1758
+        },
+        {
+          "missing_km": 483,
+          "observed_km_old": 777,
+          "observed_km_newer": 1784
+        },
+        {
+          "missing_km": 511,
+          "observed_km_old": 742,
+          "observed_km_newer": 1785
+        }
+      ],
+      "km_imputer_oof_mae_mad": [
+        668.2620188953491,
+        672.942192369108,
+        651.0950735272347,
+        685.4200536605482,
+        699.865540129793
+      ],
+      "fold_seconds": [
+        94.87,
+        81.43,
+        88.62,
+        102.81,
+        93.97
+      ],
+      "total_seconds": 461.7
+    },
+    {
+      "protocol": "KFold_2025",
+      "models": {
+        "reference_current_oof_correction": {
+          "mae": 3.301765703194881,
+          "fold_mae": [
+            3.4669,
+            3.0972,
+            3.1486,
+            3.5541,
+            3.242
+          ],
+          "fold_std": 0.19991411843012308,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.7123164248746447,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.314073094673679,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.1903184094782553,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.326232426693426,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7228322094738444,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.766625715443003,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.7711915497834174,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.615531463439246,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "reference_strict_nested_oof_correction": {
+          "mae": 3.315281443042499,
+          "fold_mae": [
+            3.4543,
+            3.1165,
+            3.1851,
+            3.5774,
+            3.2432
+          ],
+          "fold_std": 0.19344390418938243,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.7301284172937517,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.334539020264995,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.2075979355583817,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.33284304456078,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.747511711290752,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.787208891691311,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.797250161635229,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.6197868180592256,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "explicit_missingness_interactions": {
+          "mae": 3.344484907662178,
+          "fold_mae": [
+            3.5016,
+            3.186,
+            3.2035,
+            3.5704,
+            3.261
+          ],
+          "fold_std": 0.17868517363007605,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.768614796602764,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.333889202282295,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.253936324070859,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.3664828640722035,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7889694933328113,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.787882323332186,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.833185352526225,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.662467102231027,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "specialist_km_missing": {
+          "mae": 3.3982017212603575,
+          "fold_mae": [
+            3.5824,
+            3.2339,
+            3.2828,
+            3.5671,
+            3.3248
+          ],
+          "fold_std": 0.1644101578514008,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.839406591012595,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.820309223544459,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.241339417270443,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.524526546335829,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.806267570784661,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.280262237651919,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.8708123449866334,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.7877785954552743,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "specialist_old_2011_or_earlier": {
+          "mae": 3.3753776726239173,
+          "fold_mae": [
+            3.5212,
+            3.1921,
+            3.2414,
+            3.5728,
+            3.3494
+          ],
+          "fold_std": 0.16768758779866116,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.809327454696781,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.408253040408757,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.287897447943176,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.491074211182212,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7782565266134513,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.883185725015027,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.865898159423135,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.7163307352198007,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "specialist_three_segments": {
+          "mae": 3.483408525590415,
+          "fold_mae": [
+            3.6257,
+            3.3406,
+            3.4031,
+            3.6367,
+            3.4109
+          ],
+          "fold_std": 0.1377254153011883,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.9516981096341786,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.820309223544459,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.376160310197749,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.69960504792647,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.8800646891335475,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.280262237651919,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.997722960853743,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.8760377444586034,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "oof_km_imputation": {
+          "mae": 3.3454626970885712,
+          "fold_mae": [
+            3.5236,
+            3.1648,
+            3.2138,
+            3.5436,
+            3.2816
+          ],
+          "fold_std": 0.17680594428562266,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.7699033962685444,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.36648266237194,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.2489441384490654,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.390935845717697,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.776056120713409,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.85911894887026,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.820259432626291,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.687122985280444,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "weighted_knn_k15": {
+          "mae": 4.1501,
+          "fold_mae": [
+            4.2725,
+            3.9252,
+            4.1069,
+            4.3208,
+            4.1251
+          ],
+          "fold_std": 0.15587775659150332,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 4.830311017395887,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 7.315299684542587,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 4.331740506329114,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 6.542857142857143,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 3.7803571428571425,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.710365853658536,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 5.030351844001696,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 4.501463414634146,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "weighted_knn_k35": {
+          "mae": 4.04556,
+          "fold_mae": [
+            4.1865,
+            3.8263,
+            4.0539,
+            4.1359,
+            4.0252
+          ],
+          "fold_std": 0.13836946194879826,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 4.692540853979969,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 7.223028391167192,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 4.1848417721518985,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 6.455825242718446,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 3.611479591836735,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.6886178861788625,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 4.876939381093684,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 4.389407665505226,
+              "discount_median": 0.3
+            }
+          }
+        }
+      },
+      "segment_train_counts_by_fold": [
+        {
+          "missing_km": 508,
+          "observed_km_old": 740,
+          "observed_km_newer": 1781
+        },
+        {
+          "missing_km": 509,
+          "observed_km_old": 764,
+          "observed_km_newer": 1759
+        },
+        {
+          "missing_km": 514,
+          "observed_km_old": 751,
+          "observed_km_newer": 1772
+        },
+        {
+          "missing_km": 507,
+          "observed_km_old": 763,
+          "observed_km_newer": 1759
+        },
+        {
+          "missing_km": 498,
+          "observed_km_old": 782,
+          "observed_km_newer": 1769
+        }
+      ],
+      "km_imputer_oof_mae_mad": [
+        668.3663660387735,
+        691.3473304240878,
+        620.5455176359478,
+        624.3324788617962,
+        692.2474903386876
+      ],
+      "fold_seconds": [
+        76.67,
+        87.26,
+        184.18,
+        90.97,
+        87.82
+      ],
+      "total_seconds": 526.9
+    },
+    {
+      "protocol": "GroupKFold_seller",
+      "models": {
+        "reference_current_oof_correction": {
+          "mae": 3.2959979912518946,
+          "fold_mae": [
+            3.4549,
+            3.1376,
+            3.3086,
+            3.1715,
+            3.4074
+          ],
+          "fold_std": 0.13999033586325818,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.7047153284816745,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.180470528933239,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.20799735472019,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.241827484982047,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.762319184912994,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.633259903343673,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.7564143198374724,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.619727230496778,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "reference_strict_nested_oof_correction": {
+          "mae": 3.2860028273822777,
+          "fold_mae": [
+            3.4212,
+            3.105,
+            3.2901,
+            3.1794,
+            3.4343
+          ],
+          "fold_std": 0.14526259211207732,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.691542998658774,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.169323601426527,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.1944186625338515,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.223802135723594,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7521222181964142,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.6288435922518065,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.738394000008237,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.6145245232696572,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "explicit_missingness_interactions": {
+          "mae": 3.3326818417437725,
+          "fold_mae": [
+            3.458,
+            3.148,
+            3.3719,
+            3.2133,
+            3.4722
+          ],
+          "fold_std": 0.14581394983709053,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.753059886325477,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.34537594399553,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.232955968425852,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.335911224004753,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7826212685816354,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.801954151883738,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.79103320712604,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.690635451643575,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "specialist_km_missing": {
+          "mae": 3.396614523529748,
+          "fold_mae": [
+            3.5331,
+            3.2384,
+            3.4075,
+            3.2258,
+            3.5783
+          ],
+          "fold_std": 0.16275693580775796,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.837314870228978,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.80862858343242,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.2411715492887936,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.49038692063183,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.823824267898657,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.267414217864662,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.854885310103177,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.808430781265049,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "specialist_old_2011_or_earlier": {
+          "mae": 3.3802714453502705,
+          "fold_mae": [
+            3.584,
+            3.1595,
+            3.3688,
+            3.2224,
+            3.5667
+          ],
+          "fold_std": 0.19370365266944295,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.815776812533303,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.448070015464861,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.287652163590705,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.4862361721346975,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.791626133730066,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.956714785899405,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.864917374091157,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.7349945235333184,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "specialist_three_segments": {
+          "mae": 3.440161590019007,
+          "fold_mae": [
+            3.5946,
+            3.248,
+            3.5229,
+            3.2334,
+            3.6019
+          ],
+          "fold_std": 0.18476136334394874,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.8947042567461874,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.80862858343242,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.310075135505974,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.573288296634259,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.865572375148143,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.267414217864662,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.941111961527674,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.8184145176663757,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "oof_km_imputation": {
+          "mae": 3.328975121899994,
+          "fold_mae": [
+            3.5085,
+            3.1094,
+            3.3511,
+            3.212,
+            3.4638
+          ],
+          "fold_std": 0.16794431763101017,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 3.7481749102530224,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 6.361797901246766,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 3.223796120287822,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 5.34666708489755,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 2.7681469698459606,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 6.84614643361888,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 3.784801670646325,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 3.68796408950891,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "weighted_knn_k15": {
+          "mae": 4.1956,
+          "fold_mae": [
+            4.4151,
+            3.9717,
+            4.3032,
+            4.0439,
+            4.2441
+          ],
+          "fold_std": 0.18388471932164427,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 4.890274117026884,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 7.421451104100946,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 4.38243670886076,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 6.710402219140081,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 3.774362244897959,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.936991869918698,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 5.096863077575244,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 4.550662020905924,
+              "discount_median": 0.3
+            }
+          }
+        },
+        "weighted_knn_k35": {
+          "mae": 4.06416,
+          "fold_mae": [
+            4.3155,
+            3.8144,
+            4.189,
+            3.8305,
+            4.1714
+          ],
+          "fold_std": 0.22761496655536542,
+          "subgroups": {
+            "all_flexible": {
+              "n": 3794,
+              "mae": 4.717053241960991,
+              "discount_median": 4.2
+            },
+            "km_missing": {
+              "n": 634,
+              "mae": 7.213249211356468,
+              "discount_median": 9.25
+            },
+            "km_observed": {
+              "n": 3160,
+              "mae": 4.216234177215189,
+              "discount_median": 3.6500000000000004
+            },
+            "old": {
+              "n": 1442,
+              "mae": 6.519278779472954,
+              "discount_median": 8.1
+            },
+            "newer": {
+              "n": 2352,
+              "mae": 3.612117346938776,
+              "discount_median": 2.8499999999999996
+            },
+            "old_and_km_missing": {
+              "n": 492,
+              "mae": 7.718699186991871,
+              "discount_median": 10.25
+            },
+            "seller_private": {
+              "n": 2359,
+              "mae": 4.918143281051294,
+              "discount_median": 6.1
+            },
+            "seller_dealer": {
+              "n": 1435,
+              "mae": 4.386480836236934,
+              "discount_median": 0.3
+            }
+          }
+        }
+      },
+      "segment_train_counts_by_fold": [
+        {
+          "missing_km": 498,
+          "observed_km_old": 750,
+          "observed_km_newer": 1774
+        },
+        {
+          "missing_km": 502,
+          "observed_km_old": 766,
+          "observed_km_newer": 1774
+        },
+        {
+          "missing_km": 511,
+          "observed_km_old": 751,
+          "observed_km_newer": 1758
+        },
+        {
+          "missing_km": 529,
+          "observed_km_old": 765,
+          "observed_km_newer": 1743
+        },
+        {
+          "missing_km": 496,
+          "observed_km_old": 768,
+          "observed_km_newer": 1791
+        }
+      ],
+      "km_imputer_oof_mae_mad": [
+        655.455148982911,
+        690.5789849247705,
+        649.9063527063972,
+        629.909637786438,
+        652.8890131161903
+      ],
+      "fold_seconds": [
+        102.2,
+        86.91,
+        100.41,
+        89.23,
+        88.73
+      ],
+      "total_seconds": 467.48
+    }
+  ],
+  "fixed_knn_blends_selected_on_seed42": [
+    {
+      "protocol": "KFold_42",
+      "knn_k": 15,
+      "knn_weight_selected_on_KFold42": 0.1,
+      "mae": 3.3006980331964924,
+      "fold_mae": [
+        3.038,
+        3.3017,
+        3.3997,
+        3.4337,
+        3.3304
+      ],
+      "fold_std": 0.1560371381239478
+    },
+    {
+      "protocol": "KFold_2025",
+      "knn_k": 15,
+      "knn_weight_selected_on_KFold42": 0.1,
+      "mae": 3.3183954517818472,
+      "fold_mae": [
+        3.4756,
+        3.1095,
+        3.1795,
+        3.5651,
+        3.2623
+      ],
+      "fold_std": 0.19470121386344819
+    },
+    {
+      "protocol": "GroupKFold_seller",
+      "knn_k": 15,
+      "knn_weight_selected_on_KFold42": 0.1,
+      "mae": 3.3200222806636464,
+      "fold_mae": [
+        3.4809,
+        3.1485,
+        3.3507,
+        3.1861,
+        3.4339
+      ],
+      "fold_std": 0.14762073488762648
+    },
+    {
+      "protocol": "KFold_42",
+      "knn_k": 35,
+      "knn_weight_selected_on_KFold42": 0.1,
+      "mae": 3.30139136967632,
+      "fold_mae": [
+        3.036,
+        3.2916,
+        3.4022,
+        3.436,
+        3.3411
+      ],
+      "fold_std": 0.15842524628063423
+    },
+    {
+      "protocol": "KFold_2025",
+      "knn_k": 35,
+      "knn_weight_selected_on_KFold42": 0.1,
+      "mae": 3.318827960871083,
+      "fold_mae": [
+        3.4852,
+        3.1075,
+        3.1795,
+        3.5555,
+        3.2665
+      ],
+      "fold_std": 0.19397934259033334
+    },
+    {
+      "protocol": "GroupKFold_seller",
+      "knn_k": 35,
+      "knn_weight_selected_on_KFold42": 0.1,
+      "mae": 3.3185714011398493,
+      "fold_mae": [
+        3.4829,
+        3.1469,
+        3.3512,
+        3.1747,
+        3.4371
+      ],
+      "fold_std": 0.151867288361095
+    }
+  ]
+}

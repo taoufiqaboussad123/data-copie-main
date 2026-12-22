@@ -1,0 +1,126 @@
+[
+  {
+    "validation": "KFold seed 2026",
+    "folds": [
+      {
+        "fold": 1,
+        "n": 1000,
+        "global_mae": 3.408967593638667,
+        "by_firm_mae": 3.3490152300755245,
+        "global_mae_firm0": 3.8573550754616193,
+        "expert_mae_firm0": 3.8348762794719633,
+        "global_mae_firm1": 1.9411692557054119,
+        "expert_mae_firm1": 1.7585470085470085
+      },
+      {
+        "fold": 2,
+        "n": 1000,
+        "global_mae": 3.4909405668671853,
+        "by_firm_mae": 3.3847813157992057,
+        "global_mae_firm0": 3.8136919662507966,
+        "expert_mae_firm0": 3.765014928494995,
+        "global_mae_firm1": 2.480008497723475,
+        "expert_mae_firm1": 2.193801652892562
+      },
+      {
+        "fold": 3,
+        "n": 1000,
+        "global_mae": 3.4654114510853993,
+        "by_firm_mae": 3.355100875327041,
+        "global_mae_firm0": 3.884674071506784,
+        "expert_mae_firm0": 3.8280434858823287,
+        "global_mae_firm1": 2.1663846435502894,
+        "expert_mae_firm1": 1.8897540983606558
+      },
+      {
+        "fold": 4,
+        "n": 1000,
+        "global_mae": 3.570130887118202,
+        "by_firm_mae": 3.4195320523470976,
+        "global_mae_firm0": 4.019622557232189,
+        "expert_mae_firm0": 3.942746016685267,
+        "global_mae_firm1": 2.2908084414091614,
+        "expert_mae_firm1": 1.9303846153846156
+      },
+      {
+        "fold": 5,
+        "n": 1000,
+        "global_mae": 3.73594452972412,
+        "by_firm_mae": 3.705349628535668,
+        "global_mae_firm0": 4.152884404785338,
+        "expert_mae_firm0": 4.116859985188201,
+        "global_mae_firm1": 2.3080177009746414,
+        "expert_mae_firm1": 2.296017699115044
+      }
+    ],
+    "global_oof_mae": 3.534279005686715,
+    "by_firm_oof_mae": 3.4427558204169078,
+    "global_fold_mean": 3.5342790056867144,
+    "global_fold_sd": 0.1267657794251011,
+    "expert_fold_mean": 3.4427558204169073,
+    "expert_fold_sd": 0.1494377649120188,
+    "seconds": 61.45
+  },
+  {
+    "validation": "GroupKFold by seller_id",
+    "folds": [
+      {
+        "fold": 1,
+        "n": 1000,
+        "global_mae": 3.7103155795094955,
+        "by_firm_mae": 3.590956553403738,
+        "global_mae_firm0": 4.220993917658,
+        "expert_mae_firm0": 4.123000716844221,
+        "global_mae_firm1": 1.9811766450768349,
+        "expert_mae_firm1": 1.7894736842105263
+      },
+      {
+        "fold": 2,
+        "n": 1000,
+        "global_mae": 3.4455105980045526,
+        "by_firm_mae": 3.268117397698245,
+        "global_mae_firm0": 3.8743662530110106,
+        "expert_mae_firm0": 3.8251561139604324,
+        "global_mae_firm1": 2.1451095795978774,
+        "expert_mae_firm1": 1.5790322580645162
+      },
+      {
+        "fold": 3,
+        "n": 1000,
+        "global_mae": 3.555868282589985,
+        "by_firm_mae": 3.4495707753006797,
+        "global_mae_firm0": 3.9123469806241604,
+        "expert_mae_firm0": 3.8019002264866666,
+        "global_mae_firm1": 2.3350076087915275,
+        "expert_mae_firm1": 2.242920353982301
+      },
+      {
+        "fold": 4,
+        "n": 1000,
+        "global_mae": 3.4192551280862027,
+        "by_firm_mae": 3.3184334202687484,
+        "global_mae_firm0": 3.792667334225933,
+        "expert_mae_firm0": 3.7575078206984784,
+        "global_mae_firm1": 2.2559915887949455,
+        "expert_mae_firm1": 1.9506172839506173
+      },
+      {
+        "fold": 5,
+        "n": 1000,
+        "global_mae": 3.6887786873443846,
+        "by_firm_mae": 3.6015102085941693,
+        "global_mae_firm0": 4.079618884025822,
+        "expert_mae_firm0": 4.002314220019174,
+        "global_mae_firm1": 2.5821468660892797,
+        "expert_mae_firm1": 2.4666666666666663
+      }
+    ],
+    "global_oof_mae": 3.563945655106924,
+    "by_firm_oof_mae": 3.445717671053116,
+    "global_fold_mean": 3.5639456551069237,
+    "global_fold_sd": 0.1341965871532943,
+    "expert_fold_mean": 3.4457176710531163,
+    "expert_fold_sd": 0.1525808242422222,
+    "seconds": 61.5
+  }
+]

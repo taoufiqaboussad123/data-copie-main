@@ -1,0 +1,686 @@
+{
+  "n": 5000,
+  "folds": {
+    "1": 1000,
+    "2": 1000,
+    "3": 1000,
+    "4": 1000,
+    "5": 1000
+  },
+  "fold_mae": {
+    "1": {
+      "S11": 3.060007623989068,
+      "T3": 3.0785254427062467,
+      "T4": 3.0294873052318243
+    },
+    "2": {
+      "S11": 2.801588098878073,
+      "T3": 2.7497352383271374,
+      "T4": 2.729708147448644
+    },
+    "3": {
+      "S11": 2.89914948173909,
+      "T3": 2.9332507410864133,
+      "T4": 2.881155059103605
+    },
+    "4": {
+      "S11": 3.319888743376561,
+      "T3": 3.182741259679225,
+      "T4": 3.1903892284085766
+    },
+    "5": {
+      "S11": 2.8969207679850113,
+      "T3": 2.99417118091331,
+      "T4": 2.8932856701770935
+    }
+  },
+  "models": {
+    "S11": 2.99551094319356,
+    "T3": 2.9876847725424653,
+    "T4": 2.9448050820739473
+  },
+  "residual_correlation_pearson": {
+    "S11": {
+      "S11": 1.0,
+      "T3": 0.9325705168368498,
+      "T4": 0.9826196372170771
+    },
+    "T3": {
+      "S11": 0.9325705168368498,
+      "T3": 1.0,
+      "T4": 0.9833724258313155
+    },
+    "T4": {
+      "S11": 0.9826196372170771,
+      "T3": 0.9833724258313155,
+      "T4": 1.0
+    }
+  },
+  "oracle_best_expert_by_observation": {
+    "mae": 2.4510184930541494,
+    "unattainable_diagnostic_only": true,
+    "selected_expert_counts": {
+      "S11": 3026,
+      "T3": 1774,
+      "T4": 200
+    }
+  },
+  "oracle_best_expert_per_segment": {
+    "all": {
+      "n": 5000,
+      "population_fraction": 1.0,
+      "reference_model": "T4",
+      "abs_error_sum": 14724.025410369646,
+      "abs_error_share": 0.9999999999999938,
+      "abs_error_sum_by_model": {
+        "S11": 14977.554715967712,
+        "T3": 14938.42386271226,
+        "T4": 14724.025410369646
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.999999999999994,
+        "T3": 0.9999999999999954,
+        "T4": 0.9999999999999938
+      },
+      "mae_by_model": {
+        "S11": 2.9955109431935423,
+        "T3": 2.987684772542452,
+        "T4": 2.944805082073929
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 2.944805082073929,
+      "best_expert_oracle_mae": 2.4510184930541494,
+      "oracle_selected_expert_counts": {
+        "S11": 3026,
+        "T3": 1774,
+        "T4": 200
+      }
+    },
+    "firm": {
+      "n": 1206,
+      "population_fraction": 0.2412,
+      "reference_model": "T4",
+      "abs_error_sum": 2409.8102361003644,
+      "abs_error_share": 0.16366517775792477,
+      "abs_error_sum_by_model": {
+        "S11": 2409.8102361003644,
+        "T3": 2409.8102361003644,
+        "T4": 2409.8102361003644
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.1608947709956438,
+        "T3": 0.16131623109955204,
+        "T4": 0.16366517775792477
+      },
+      "mae_by_model": {
+        "S11": 1.9981842753734365,
+        "T3": 1.9981842753734365,
+        "T4": 1.9981842753734365
+      },
+      "best_fixed_expert_by_segment": "S11",
+      "best_fixed_expert_segment_mae": 1.9981842753734365,
+      "best_expert_oracle_mae": 1.9981842753734371,
+      "oracle_selected_expert_counts": {
+        "S11": 1206,
+        "T3": 0,
+        "T4": 0
+      }
+    },
+    "negotiable": {
+      "n": 3794,
+      "population_fraction": 0.7588,
+      "reference_model": "T4",
+      "abs_error_sum": 12314.215174269313,
+      "abs_error_share": 0.8363348222420712,
+      "abs_error_sum_by_model": {
+        "S11": 12567.744479867393,
+        "T3": 12528.613626611917,
+        "T4": 12314.215174269313
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.8391052290043532,
+        "T3": 0.8386837689004449,
+        "T4": 0.8363348222420712
+      },
+      "mae_by_model": {
+        "S11": 3.3125314917942523,
+        "T3": 3.3022176137617074,
+        "T4": 3.245707742295549
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 3.245707742295549,
+      "best_expert_oracle_mae": 2.594961051441851,
+      "oracle_selected_expert_counts": {
+        "S11": 1820,
+        "T3": 1774,
+        "T4": 200
+      }
+    },
+    "km_missing": {
+      "n": 816,
+      "population_fraction": 0.1632,
+      "reference_model": "T4",
+      "abs_error_sum": 4531.003104338234,
+      "abs_error_share": 0.3077285577860501,
+      "abs_error_sum_by_model": {
+        "S11": 4477.685236189814,
+        "T3": 4671.3962640378095,
+        "T4": 4531.003104338234
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.29895969810185935,
+        "T3": 0.3127101163395184,
+        "T4": 0.3077285577860501
+      },
+      "mae_by_model": {
+        "S11": 5.487359358075752,
+        "T3": 5.724750323575747,
+        "T4": 5.552699882767444
+      },
+      "best_fixed_expert_by_segment": "S11",
+      "best_fixed_expert_segment_mae": 5.487359358075752,
+      "best_expert_oracle_mae": 4.7219753048288,
+      "oracle_selected_expert_counts": {
+        "S11": 513,
+        "T3": 276,
+        "T4": 27
+      }
+    },
+    "km_present": {
+      "n": 4184,
+      "population_fraction": 0.8368,
+      "reference_model": "T4",
+      "abs_error_sum": 10193.022306031455,
+      "abs_error_share": 0.6922714422139465,
+      "abs_error_sum_by_model": {
+        "S11": 10499.869479777977,
+        "T3": 10267.02759867451,
+        "T4": 10193.022306031455
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.7010403018981399,
+        "T3": 0.687289883660481,
+        "T4": 0.6922714422139465
+      },
+      "mae_by_model": {
+        "S11": 2.5095290343637613,
+        "T3": 2.453878489166948,
+        "T4": 2.436190799720711
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 2.436190799720711,
+      "best_expert_oracle_mae": 2.0081167821535484,
+      "oracle_selected_expert_counts": {
+        "S11": 2513,
+        "T3": 1498,
+        "T4": 173
+      }
+    },
+    "old_le_2011": {
+      "n": 1906,
+      "population_fraction": 0.3812,
+      "reference_model": "T4",
+      "abs_error_sum": 8125.252985839421,
+      "abs_error_share": 0.5518363870872582,
+      "abs_error_sum_by_model": {
+        "S11": 8173.456149534029,
+        "T3": 8261.463645409303,
+        "T4": 8125.252985839421
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.5457136565036335,
+        "T3": 0.5530344915457027,
+        "T4": 0.5518363870872582
+      },
+      "mae_by_model": {
+        "S11": 4.2882770983914105,
+        "T3": 4.334451020676444,
+        "T4": 4.2629868760962335
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 4.2629868760962335,
+      "best_expert_oracle_mae": 3.5871787696515063,
+      "oracle_selected_expert_counts": {
+        "S11": 1175,
+        "T3": 658,
+        "T4": 73
+      }
+    },
+    "recent_gt_2011": {
+      "n": 3094,
+      "population_fraction": 0.6188,
+      "reference_model": "T4",
+      "abs_error_sum": 6598.772424530311,
+      "abs_error_share": 0.44816361291274137,
+      "abs_error_sum_by_model": {
+        "S11": 6804.098566433807,
+        "T3": 6676.960217303032,
+        "T4": 6598.772424530311
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.4542863434963688,
+        "T3": 0.4469655084542979,
+        "T4": 0.44816361291274137
+      },
+      "mae_by_model": {
+        "S11": 2.1991268799075008,
+        "T3": 2.1580349765038886,
+        "T4": 2.132764196680773
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 2.132764196680773,
+      "best_expert_oracle_mae": 1.7511085101211945,
+      "oracle_selected_expert_counts": {
+        "S11": 1851,
+        "T3": 1116,
+        "T4": 127
+      }
+    },
+    "dealer": {
+      "n": 2043,
+      "population_fraction": 0.4086,
+      "reference_model": "T4",
+      "abs_error_sum": 4962.3500383354885,
+      "abs_error_share": 0.33702400668506305,
+      "abs_error_sum_by_model": {
+        "S11": 5035.751145549457,
+        "T3": 5062.235195905621,
+        "T4": 4962.3500383354885
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.3362198463665611,
+        "T3": 0.33887344758916793,
+        "T4": 0.33702400668506305
+      },
+      "mae_by_model": {
+        "S11": 2.464880639035466,
+        "T3": 2.4778439529640828,
+        "T4": 2.4289525395670526
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 2.4289525395670526,
+      "best_expert_oracle_mae": 1.91965139920643,
+      "oracle_selected_expert_counts": {
+        "S11": 1317,
+        "T3": 652,
+        "T4": 74
+      }
+    },
+    "private": {
+      "n": 2957,
+      "population_fraction": 0.5914,
+      "reference_model": "T4",
+      "abs_error_sum": 9761.675372034222,
+      "abs_error_share": 0.6629759933149352,
+      "abs_error_sum_by_model": {
+        "S11": 9941.80357041837,
+        "T3": 9876.188666806702,
+        "T4": 9761.675372034222
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.6637801536334406,
+        "T3": 0.6611265524108318,
+        "T4": 0.6629759933149352
+      },
+      "mae_by_model": {
+        "S11": 3.362124981541552,
+        "T3": 3.3399352948281034,
+        "T4": 3.3012091214184047
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 3.3012091214184047,
+      "best_expert_oracle_mae": 2.8181415815664557,
+      "oracle_selected_expert_counts": {
+        "S11": 1709,
+        "T3": 1122,
+        "T4": 126
+      }
+    },
+    "old_negotiable_km_missing": {
+      "n": 492,
+      "population_fraction": 0.0984,
+      "reference_model": "T4",
+      "abs_error_sum": 3154.758437169601,
+      "abs_error_share": 0.21425923612898612,
+      "abs_error_sum_by_model": {
+        "S11": 3095.1982879505645,
+        "T3": 3273.485619573207,
+        "T4": 3154.758437169601
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.20665578237886362,
+        "T3": 0.2191319278163024,
+        "T4": 0.21425923612898612
+      },
+      "mae_by_model": {
+        "S11": 6.291053430793831,
+        "T3": 6.653426056043103,
+        "T4": 6.412110644653661
+      },
+      "best_fixed_expert_by_segment": "S11",
+      "best_fixed_expert_segment_mae": 6.291053430793831,
+      "best_expert_oracle_mae": 5.306736579203152,
+      "oracle_selected_expert_counts": {
+        "S11": 264,
+        "T3": 205,
+        "T4": 23
+      }
+    }
+  },
+  "global_convex_mae_blend": {
+    "mae_in_same_data_optimistic_not_oof": 2.944625421324094,
+    "weights": {
+      "S11": 0.46567446363055176,
+      "T3": 0.5343255363694484,
+      "T4": 0.0
+    },
+    "warning": "Weights are fit and scored on this same OOF matrix; this is diagnostic only. Learn weights inside outer training folds for predictive estimates."
+  },
+  "potential_gain_vs_best_single_expert": 0.4937865890197979,
+  "complementarity_summary": {
+    "mean_pairwise_residual_correlation": 0.966187526628414,
+    "oracle_gain_vs_best_single": 0.4937865890197979
+  },
+  "segments": {
+    "all": {
+      "n": 5000,
+      "population_fraction": 1.0,
+      "reference_model": "T4",
+      "abs_error_sum": 14724.025410369646,
+      "abs_error_share": 0.9999999999999938,
+      "abs_error_sum_by_model": {
+        "S11": 14977.554715967712,
+        "T3": 14938.42386271226,
+        "T4": 14724.025410369646
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.999999999999994,
+        "T3": 0.9999999999999954,
+        "T4": 0.9999999999999938
+      },
+      "mae_by_model": {
+        "S11": 2.9955109431935423,
+        "T3": 2.987684772542452,
+        "T4": 2.944805082073929
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 2.944805082073929,
+      "best_expert_oracle_mae": 2.4510184930541494,
+      "oracle_selected_expert_counts": {
+        "S11": 3026,
+        "T3": 1774,
+        "T4": 200
+      }
+    },
+    "firm": {
+      "n": 1206,
+      "population_fraction": 0.2412,
+      "reference_model": "T4",
+      "abs_error_sum": 2409.8102361003644,
+      "abs_error_share": 0.16366517775792477,
+      "abs_error_sum_by_model": {
+        "S11": 2409.8102361003644,
+        "T3": 2409.8102361003644,
+        "T4": 2409.8102361003644
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.1608947709956438,
+        "T3": 0.16131623109955204,
+        "T4": 0.16366517775792477
+      },
+      "mae_by_model": {
+        "S11": 1.9981842753734365,
+        "T3": 1.9981842753734365,
+        "T4": 1.9981842753734365
+      },
+      "best_fixed_expert_by_segment": "S11",
+      "best_fixed_expert_segment_mae": 1.9981842753734365,
+      "best_expert_oracle_mae": 1.9981842753734371,
+      "oracle_selected_expert_counts": {
+        "S11": 1206,
+        "T3": 0,
+        "T4": 0
+      }
+    },
+    "negotiable": {
+      "n": 3794,
+      "population_fraction": 0.7588,
+      "reference_model": "T4",
+      "abs_error_sum": 12314.215174269313,
+      "abs_error_share": 0.8363348222420712,
+      "abs_error_sum_by_model": {
+        "S11": 12567.744479867393,
+        "T3": 12528.613626611917,
+        "T4": 12314.215174269313
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.8391052290043532,
+        "T3": 0.8386837689004449,
+        "T4": 0.8363348222420712
+      },
+      "mae_by_model": {
+        "S11": 3.3125314917942523,
+        "T3": 3.3022176137617074,
+        "T4": 3.245707742295549
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 3.245707742295549,
+      "best_expert_oracle_mae": 2.594961051441851,
+      "oracle_selected_expert_counts": {
+        "S11": 1820,
+        "T3": 1774,
+        "T4": 200
+      }
+    },
+    "km_missing": {
+      "n": 816,
+      "population_fraction": 0.1632,
+      "reference_model": "T4",
+      "abs_error_sum": 4531.003104338234,
+      "abs_error_share": 0.3077285577860501,
+      "abs_error_sum_by_model": {
+        "S11": 4477.685236189814,
+        "T3": 4671.3962640378095,
+        "T4": 4531.003104338234
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.29895969810185935,
+        "T3": 0.3127101163395184,
+        "T4": 0.3077285577860501
+      },
+      "mae_by_model": {
+        "S11": 5.487359358075752,
+        "T3": 5.724750323575747,
+        "T4": 5.552699882767444
+      },
+      "best_fixed_expert_by_segment": "S11",
+      "best_fixed_expert_segment_mae": 5.487359358075752,
+      "best_expert_oracle_mae": 4.7219753048288,
+      "oracle_selected_expert_counts": {
+        "S11": 513,
+        "T3": 276,
+        "T4": 27
+      }
+    },
+    "km_present": {
+      "n": 4184,
+      "population_fraction": 0.8368,
+      "reference_model": "T4",
+      "abs_error_sum": 10193.022306031455,
+      "abs_error_share": 0.6922714422139465,
+      "abs_error_sum_by_model": {
+        "S11": 10499.869479777977,
+        "T3": 10267.02759867451,
+        "T4": 10193.022306031455
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.7010403018981399,
+        "T3": 0.687289883660481,
+        "T4": 0.6922714422139465
+      },
+      "mae_by_model": {
+        "S11": 2.5095290343637613,
+        "T3": 2.453878489166948,
+        "T4": 2.436190799720711
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 2.436190799720711,
+      "best_expert_oracle_mae": 2.0081167821535484,
+      "oracle_selected_expert_counts": {
+        "S11": 2513,
+        "T3": 1498,
+        "T4": 173
+      }
+    },
+    "old_le_2011": {
+      "n": 1906,
+      "population_fraction": 0.3812,
+      "reference_model": "T4",
+      "abs_error_sum": 8125.252985839421,
+      "abs_error_share": 0.5518363870872582,
+      "abs_error_sum_by_model": {
+        "S11": 8173.456149534029,
+        "T3": 8261.463645409303,
+        "T4": 8125.252985839421
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.5457136565036335,
+        "T3": 0.5530344915457027,
+        "T4": 0.5518363870872582
+      },
+      "mae_by_model": {
+        "S11": 4.2882770983914105,
+        "T3": 4.334451020676444,
+        "T4": 4.2629868760962335
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 4.2629868760962335,
+      "best_expert_oracle_mae": 3.5871787696515063,
+      "oracle_selected_expert_counts": {
+        "S11": 1175,
+        "T3": 658,
+        "T4": 73
+      }
+    },
+    "recent_gt_2011": {
+      "n": 3094,
+      "population_fraction": 0.6188,
+      "reference_model": "T4",
+      "abs_error_sum": 6598.772424530311,
+      "abs_error_share": 0.44816361291274137,
+      "abs_error_sum_by_model": {
+        "S11": 6804.098566433807,
+        "T3": 6676.960217303032,
+        "T4": 6598.772424530311
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.4542863434963688,
+        "T3": 0.4469655084542979,
+        "T4": 0.44816361291274137
+      },
+      "mae_by_model": {
+        "S11": 2.1991268799075008,
+        "T3": 2.1580349765038886,
+        "T4": 2.132764196680773
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 2.132764196680773,
+      "best_expert_oracle_mae": 1.7511085101211945,
+      "oracle_selected_expert_counts": {
+        "S11": 1851,
+        "T3": 1116,
+        "T4": 127
+      }
+    },
+    "dealer": {
+      "n": 2043,
+      "population_fraction": 0.4086,
+      "reference_model": "T4",
+      "abs_error_sum": 4962.3500383354885,
+      "abs_error_share": 0.33702400668506305,
+      "abs_error_sum_by_model": {
+        "S11": 5035.751145549457,
+        "T3": 5062.235195905621,
+        "T4": 4962.3500383354885
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.3362198463665611,
+        "T3": 0.33887344758916793,
+        "T4": 0.33702400668506305
+      },
+      "mae_by_model": {
+        "S11": 2.464880639035466,
+        "T3": 2.4778439529640828,
+        "T4": 2.4289525395670526
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 2.4289525395670526,
+      "best_expert_oracle_mae": 1.91965139920643,
+      "oracle_selected_expert_counts": {
+        "S11": 1317,
+        "T3": 652,
+        "T4": 74
+      }
+    },
+    "private": {
+      "n": 2957,
+      "population_fraction": 0.5914,
+      "reference_model": "T4",
+      "abs_error_sum": 9761.675372034222,
+      "abs_error_share": 0.6629759933149352,
+      "abs_error_sum_by_model": {
+        "S11": 9941.80357041837,
+        "T3": 9876.188666806702,
+        "T4": 9761.675372034222
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.6637801536334406,
+        "T3": 0.6611265524108318,
+        "T4": 0.6629759933149352
+      },
+      "mae_by_model": {
+        "S11": 3.362124981541552,
+        "T3": 3.3399352948281034,
+        "T4": 3.3012091214184047
+      },
+      "best_fixed_expert_by_segment": "T4",
+      "best_fixed_expert_segment_mae": 3.3012091214184047,
+      "best_expert_oracle_mae": 2.8181415815664557,
+      "oracle_selected_expert_counts": {
+        "S11": 1709,
+        "T3": 1122,
+        "T4": 126
+      }
+    },
+    "old_negotiable_km_missing": {
+      "n": 492,
+      "population_fraction": 0.0984,
+      "reference_model": "T4",
+      "abs_error_sum": 3154.758437169601,
+      "abs_error_share": 0.21425923612898612,
+      "abs_error_sum_by_model": {
+        "S11": 3095.1982879505645,
+        "T3": 3273.485619573207,
+        "T4": 3154.758437169601
+      },
+      "abs_error_share_by_model": {
+        "S11": 0.20665578237886362,
+        "T3": 0.2191319278163024,
+        "T4": 0.21425923612898612
+      },
+      "mae_by_model": {
+        "S11": 6.291053430793831,
+        "T3": 6.653426056043103,
+        "T4": 6.412110644653661
+      },
+      "best_fixed_expert_by_segment": "S11",
+      "best_fixed_expert_segment_mae": 6.291053430793831,
+      "best_expert_oracle_mae": 5.306736579203152,
+      "oracle_selected_expert_counts": {
+        "S11": 264,
+        "T3": 205,
+        "T4": 23
+      }
+    }
+  }
+}

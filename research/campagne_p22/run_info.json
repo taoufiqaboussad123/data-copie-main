@@ -1,0 +1,29 @@
+{
+  "seed": 220319,
+  "s8_parity_max": 0.0,
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "script_sha256": "6bc827aa450befd4b7fc47a1bb501ba6265f1bdeda80754dccef67ddffe6b2d9",
+  "protocol_sha256": "da47edcd1cf777bd1380a18f039c8ab3f79cef2b184da156a652e61ca8e841c7",
+  "params": {
+    "n_estimators": 150,
+    "num_leaves": 15,
+    "learning_rate": 0.04,
+    "min_child_samples": 40,
+    "reg_lambda": 5.0,
+    "n_jobs": 4,
+    "verbosity": -1,
+    "force_col_wise": true
+  },
+  "levels": [
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "seconds": 871.4888007000118
+}

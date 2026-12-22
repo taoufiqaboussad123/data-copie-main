@@ -1,0 +1,31 @@
+{
+  "completed_development_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seed": 947123,
+  "newly_computed_folds": [
+    3,
+    4,
+    5
+  ],
+  "lambdas_only": [
+    1.0,
+    2.0
+  ],
+  "reused_existing_folds": [
+    1,
+    2
+  ],
+  "reserved_partitions_used": [],
+  "outer_folds_shared": true,
+  "nested_auxiliary_predictions": true,
+  "lambda_untuned": true,
+  "external_data": false,
+  "pretrained_models": false,
+  "submission_modified": false,
+  "rows": 5000
+}

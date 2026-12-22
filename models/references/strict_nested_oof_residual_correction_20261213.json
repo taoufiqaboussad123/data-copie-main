@@ -1,0 +1,15 @@
+{
+  "candidate": "market_gap_hgb_plus_strictly_nested_oof_hgb_residual_correction",
+  "reference_type": "reproducible_cross_validation_candidate_recipe_not_full_data_fitted_bundle",
+  "protocol_mae": {
+    "KFold_42": 3.2862838959649117,
+    "KFold_2025": 3.315281443042499,
+    "GroupKFold_seller": 3.2860028273822777
+  },
+  "mean_cv_mae": 3.29585605546323,
+  "method": "Within each outer fold, refit expected-price features, preprocessing and HGB discount model in each inner residual fold; train a shallow quantile HGB on only those inner OOF residuals, then evaluate on the untouched outer fold.",
+  "recipe_and_results": "kit/research_missingness_local_20261213.py and models/missingness_local_results_20261213.json",
+  "external_data_used": false,
+  "n_messages_used_as_predictor": false,
+  "kaggle_submission_created": false
+}

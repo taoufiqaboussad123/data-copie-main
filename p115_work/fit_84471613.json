@@ -1,0 +1,34 @@
+{
+  "focus_point": {
+    "dealer": {
+      "success": true,
+      "nit": 129,
+      "loss": 0.6391981585779425,
+      "init_loss": 0.6941611009357617,
+      "action_abs_mean": 1.0026098630616445
+    },
+    "private": {
+      "success": true,
+      "nit": 118,
+      "loss": 0.4166378009527395,
+      "init_loss": 0.44916070773970684,
+      "action_abs_mean": 0.6337220144341388
+    }
+  },
+  "route_risk": {
+    "dealer": {
+      "success": true,
+      "nit": 183,
+      "loss": 0.6434073711362661,
+      "init_loss": 0.6933355685022368,
+      "action_abs_mean": 3.063558146603658
+    },
+    "private": {
+      "success": true,
+      "nit": 139,
+      "loss": 0.4184131156509264,
+      "init_loss": 0.4486906155158482,
+      "action_abs_mean": 1.8697904186086312
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "status": "pass",
+  "rows": 3000,
+  "columns": [
+    "id",
+    "discount"
+  ],
+  "ids_order_exact": true,
+  "missing": 0,
+  "infinite": 0,
+  "official_check": "pass",
+  "repro_max_abs": {
+    "S8": 0.0,
+    "P22": 0.0,
+    "S11": 0.0,
+    "T3": 0.0,
+    "T4": 0.0,
+    "pit_train": 0.0,
+    "local_level": 0.0,
+    "neighbors": 0.0,
+    "cdf_p0": 0.0,
+    "cdf_pm": 0.0,
+    "cdf_q": 0.0,
+    "cdf_lo": 0.0,
+    "cdf_hi": 0.0,
+    "cdf_amount": 0.0
+  },
+  "repro_exact": {
+    "id": true,
+    "S8": true,
+    "P22": true,
+    "S11": true,
+    "T3": true,
+    "T4": true,
+    "pit_train": true,
+    "local_level": true,
+    "neighbors": true,
+    "cdf_p0": true,
+    "cdf_pm": true,
+    "cdf_q": true,
+    "cdf_lo": true,
+    "cdf_hi": true,
+    "cdf_amount": true
+  },
+  "s11_parity_max": 3.552713678800501e-15,
+  "prediction": {
+    "mean": 4.265178383497197,
+    "min": 0.0,
+    "max": 23.58913457258806,
+    "quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      2.3394420710659682,
+      7.322374236746267,
+      11.575510401751952,
+      18.94370399144189
+    ]
+  },
+  "s11_prediction": {
+    "mean": 4.133494104340004,
+    "min": 0.0,
+    "max": 24.64350425605816,
+    "quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      2.182874496729598,
+      7.101450783223363,
+      11.267066156938803,
+      19.285329734724588
+    ]
+  },
+  "delta_vs_s11": {
+    "mean": 0.13168427915719352,
+    "min": -5.560974945995765,
+    "max": 7.37502846360128,
+    "quantiles": [
+      -2.3196806386773146,
+      -0.6945162995135132,
+      -0.12573526260541273,
+      0.0,
+      0.4339711916080977,
+      1.1578898036753646,
+      2.915252461585536
+    ]
+  },
+  "absolute_delta": {
+    "mean": 0.5278911841806139,
+    "min": 0.0,
+    "max": 7.37502846360128,
+    "quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.2598192238895294,
+      0.7916609718767219,
+      1.4246153614212984,
+      3.0970795922451013
+    ]
+  },
+  "old_segment_test_n": 289,
+  "old_segment_abs_delta": {
+    "mean": 1.0650220633027967,
+    "min": 0.0,
+    "max": 7.37502846360128,
+    "quantiles": [
+      0.0,
+      0.03116486447401703,
+      0.3528672445557426,
+      0.7310162998537262,
+      1.5534992638883534,
+      2.558572409644317,
+      4.480555761490056
+    ]
+  },
+  "neighbor_coverage": 2262,
+  "cpu_affinity_limit": 11,
+  "validation": "P83-quater confirmé, voir research/campagne_p83_quater_reprise/BILAN.md",
+  "external_data": false,
+  "n_messages_used": false,
+  "kaggle_submitted": false
+}

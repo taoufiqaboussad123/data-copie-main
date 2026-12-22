@@ -1,0 +1,26 @@
+[
+  {
+    "file": "BILAN.md",
+    "sha256": "7df56a5f8b5f38329774faec6e2b8026c3b2183919360760c9e8811a11e5da25"
+  },
+  {
+    "file": "pilot.npz",
+    "sha256": "8ee72003bb378709f1c76bf258ad708fce8cc8f90df33ed41a7b51aaf650efbe"
+  },
+  {
+    "file": "PROTOCOLE.md",
+    "sha256": "2f6cbacc33cb3dc459a41cf4388aa9ce305e10bc374ac71961aca16bca1a9d8b"
+  },
+  {
+    "file": "results.json",
+    "sha256": "9887b07b7527110adcf824b3ca807966aa9a517d9127fc1ebf3a83a1bd0dad55"
+  },
+  {
+    "file": "run.py",
+    "sha256": "f6c838a44be23746ad9184f0ace4da0a00d4025e1eb4b32218fb5b9baf507b83"
+  },
+  {
+    "file": "status.json",
+    "sha256": "d266607a05988cefd4cac1978334036fc1d10a2826ed394fbacd6e98179564f2"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "seconds": 588.1,
+  "parity_max_abs": 0.0,
+  "outer_seed": 220319,
+  "fold": 1,
+  "offsets": [
+    0,
+    2000006,
+    3000009,
+    4000012
+  ],
+  "reserved_seeds_used": [],
+  "sha256": {
+    "analyse.py": "9916e162b42c61bab3b46d75c8d591a69df064576397957dfb0661a9de62e7f3",
+    "BILAN.md": "52c20810caad2cf2904221e48108e45f099d4e9999c4b282f78d6dc5d05b237a",
+    "PROTOCOLE.md": "75681ac87e0ee8bef576eb111da3c2658d55eaf139d35f9b05b6214dbffeea6c",
+    "results.json": "e5aeff3e0ece8f47fc8642ac65b63a8786dbbcf55d3c28edec09c82d89d58677",
+    "run.py": "b0b2c1099d501228fd7d49054835fb54c8cb8900e9567dc958597bcab57d7a91",
+    "seed_0.npz": "593b11018b52adaacacff18720943830950e1b607220a17b30d70d27feff6b0d",
+    "seed_2000006.npz": "23544c8285621dcd3f4528e883e0c9c73a0fe5e5f4ca99461571cbe514d88574",
+    "seed_3000009.npz": "c417edf95ab43b406a4b32fcefb0967e73aaf0ffebe37178ef0d6f3f755e9089",
+    "seed_4000012.npz": "794b11a9dd87ead0e325e44915e15f016846b93a1f31cabf390cdc9194fd360d"
+  }
+}

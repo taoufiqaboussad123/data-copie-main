@@ -1,0 +1,105 @@
+{
+  "status": "completed",
+  "config": {
+    "outer_seed": 220319,
+    "outer_fold": 1,
+    "inner_seed": 630017,
+    "model_seed": 630018,
+    "inner_fraction": 0.2,
+    "dimension": 32,
+    "heads": 4,
+    "layers": 1,
+    "feedforward": 64,
+    "dropout": 0.15,
+    "min_category_count": 8,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "max_epochs": 80,
+    "patience": 10,
+    "max_seconds": 600,
+    "bootstrap_seed": 630019,
+    "bootstrap_draws": 2000
+  },
+  "device": "cpu",
+  "torch_version": "2.9.1+cpu",
+  "cuda_runtime": null,
+  "gpu": null,
+  "best_epoch": 32,
+  "inner_best_mae": 3.9544811248779297,
+  "segments": {
+    "all": {
+      "n": 1000,
+      "s11_mae": 3.2097552893830614,
+      "model_mae": 4.083663465023041,
+      "gain": -0.8739081756399791
+    },
+    "firm": {
+      "n": 247,
+      "s11_mae": 2.3372170016447544,
+      "model_mae": 2.3874493927125506,
+      "gain": -0.050232391067796145
+    },
+    "flexible": {
+      "n": 753,
+      "s11_mae": 3.495966387751404,
+      "model_mae": 4.640057722474158,
+      "gain": -1.144091334722754
+    },
+    "old_flexible_km_missing": {
+      "n": 96,
+      "s11_mae": 7.024336284335143,
+      "model_mae": 8.787374094252785,
+      "gain": -1.7630378099176418
+    },
+    "seller_type=dealer": {
+      "n": 401,
+      "s11_mae": 2.722959600708672,
+      "model_mae": 3.5379036415247547,
+      "gain": -0.8149440408160827
+    },
+    "seller_type=private": {
+      "n": 599,
+      "s11_mae": 3.5356402161917933,
+      "model_mae": 4.4490218777489385,
+      "gain": -0.9133816615571456
+    },
+    "photos_0_2": {
+      "n": 324,
+      "s11_mae": 3.558580203613268,
+      "model_mae": 4.630635555070123,
+      "gain": -1.0720553514568556
+    },
+    "photos_3_5": {
+      "n": 361,
+      "s11_mae": 3.2896628632641227,
+      "model_mae": 4.40726804307293,
+      "gain": -1.117605179808808
+    },
+    "photos_6plus": {
+      "n": 315,
+      "s11_mae": 2.7593873326159186,
+      "model_mae": 3.1502024813682312,
+      "gain": -0.3908151487523126
+    }
+  },
+  "gain_ci95": [
+    -1.081486962465467,
+    -0.6653515737438463
+  ],
+  "seconds": 507.7970000000205,
+  "inner_seconds": 268.7820000000065,
+  "cpu_affinity_limit": 11,
+  "cpu_threads": 4,
+  "cpu_seconds": 1954.25,
+  "peak_ram_bytes": 412876800,
+  "peak_cuda_allocated_bytes": null,
+  "peak_cuda_reserved_bytes": null,
+  "source_sha256": {
+    "config.json": "57714b1ca4b3c5ca53e13a86e2a9c102a6d9fea0780c85db9abbc85ea1ff7bb5",
+    "data.py": "6ab14d25779410e7104971afc09d26fcf0b43a325e7e313290f438e3b5ba8f6c",
+    "model.py": "8ca6f3e37d592a7b4a4d3ff36a3e7dee5b6f5785504af0954559ba6c1727b115",
+    "pilot.py": "14405d60e0770f59588675a130b151137e64dad936d042071343f7a632a46ee1",
+    "cpu_limit.py": "9406c78cfd9d673d3ae337c70ac74e10f8a2b8c334bc7851c74bef3fb542f029"
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "rows_train": 5000,
+  "rows_test": 3000,
+  "mae": 2.990841562384679,
+  "top50": {
+    "n": 50,
+    "mae": 25.12148771883314,
+    "total_error_pct": 8.399471250761643,
+    "under": 49,
+    "over": 1,
+    "equal": 0,
+    "km_missing_pct": 52.0,
+    "firm_pct": 66.0,
+    "median_discount": 26.2,
+    "median_prediction": 0.0,
+    "median_price": 49250.0,
+    "median_year": 2007.0
+  },
+  "all_train": {
+    "n": 5000,
+    "mae": 2.990841562384679,
+    "total_error_pct": 100.00000000000001,
+    "under": 2016,
+    "over": 1835,
+    "equal": 1149,
+    "km_missing_pct": 16.32,
+    "firm_pct": 24.12,
+    "median_discount": 1.5,
+    "median_prediction": 2.4132907211297816,
+    "median_price": 108000.0,
+    "median_year": 2013.0
+  },
+  "segments": {
+    "segment": [
+      {
+        "group": "ferme",
+        "n": 1206,
+        "mae": 2.003070297151743,
+        "contribution_mae": 0.4831405556730004,
+        "pct_total_error": 16.154000323834588,
+        "top50": 33,
+        "mean_signed_error": 1.920521004124279
+      },
+      {
+        "group": "negociable_ancien_km_absent",
+        "n": 492,
+        "mae": 6.355956317818591,
+        "contribution_mae": 0.6254261016733493,
+        "pct_total_error": 20.91137523094604,
+        "top50": 12,
+        "mean_signed_error": 1.3570714869523774
+      },
+      {
+        "group": "negociable_ancien_km_present",
+        "n": 950,
+        "mae": 3.9235098428816375,
+        "contribution_mae": 0.7454668701475111,
+        "pct_total_error": 24.924986984370054,
+        "top50": 3,
+        "mean_signed_error": 0.33797290894464754
+      },
+      {
+        "group": "negociable_recent_km_absent",
+        "n": 142,
+        "mae": 4.3678892145857775,
+        "contribution_mae": 0.12404805369423609,
+        "pct_total_error": 4.14759695914247,
+        "top50": 1,
+        "mean_signed_error": 0.780799634616709
+      },
+      {
+        "group": "negociable_recent_km_present",
+        "n": 2210,
+        "mae": 2.2913121746529,
+        "contribution_mae": 1.0127599811965817,
+        "pct_total_error": 33.86204050170685,
+        "top50": 1,
+        "mean_signed_error": 0.5470859147225855
+      }
+    ],
+    "price_firm": [
+      {
+        "group": "0",
+        "n": 3794,
+        "mae": 3.304824732092354,
+        "contribution_mae": 2.5077010067116783,
+        "pct_total_error": 83.8459996761654,
+        "top50": 17,
+        "mean_signed_error": 0.6085099775251639
+      },
+      {
+        "group": "1",
+        "n": 1206,
+        "mae": 2.003070297151743,
+        "contribution_mae": 0.4831405556730004,
+        "pct_total_error": 16.154000323834588,
+        "top50": 33,
+        "mean_signed_error": 1.920521004124279
+      }
+    ],
+    "seller_type": [
+      {
+        "group": "dealer",
+        "n": 2043,
+        "mae": 2.480986477902671,
+        "contribution_mae": 1.0137310748710313,
+        "pct_total_error": 33.8945094123527,
+        "top50": 22,
+        "mean_signed_error": 0.8885197422382344
+      },
+      {
+        "group": "private",
+        "n": 2957,
+        "mae": 3.3431019403342024,
+        "contribution_mae": 1.9771104875136472,
+        "pct_total_error": 66.1054905876473,
+        "top50": 28,
+        "mean_signed_error": 0.9501485804232802
+      }
+    ],
+    "city": [
+      {
+        "group": "Agadir",
+        "n": 346,
+        "mae": 3.4441615458061756,
+        "contribution_mae": 0.23833597896978737,
+        "pct_total_error": 7.968860068259706,
+        "top50": 5,
+        "mean_signed_error": 1.246583829280215
+      },
+      {
+        "group": "Casablanca",
+        "n": 1483,
+        "mae": 2.4370561495739778,
+        "contribution_mae": 0.7228308539636419,
+        "pct_total_error": 24.168142607571273,
+        "top50": 4,
+        "mean_signed_error": 0.6725781989692304
+      },
+      {
+        "group": "Fès",
+        "n": 339,
+        "mae": 3.812525516397019,
+        "contribution_mae": 0.25848923001171786,
+        "pct_total_error": 8.642692186128958,
+        "top50": 10,
+        "mean_signed_error": 1.6838312479906876
+      },
+      {
+        "group": "Kénitra",
+        "n": 298,
+        "mae": 2.7534877358096845,
+        "contribution_mae": 0.1641078690542572,
+        "pct_total_error": 5.4870131242729405,
+        "top50": 3,
+        "mean_signed_error": 0.7168911760501987
+      },
+      {
+        "group": "Marrakech",
+        "n": 524,
+        "mae": 3.9381859569175433,
+        "contribution_mae": 0.41272188828495854,
+        "pct_total_error": 13.799523634942542,
+        "top50": 11,
+        "mean_signed_error": 1.4428606583336714
+      },
+      {
+        "group": "Meknès",
+        "n": 233,
+        "mae": 2.616734894481261,
+        "contribution_mae": 0.12193984608282676,
+        "pct_total_error": 4.077108183076098,
+        "top50": 0,
+        "mean_signed_error": 0.7922160622129318
+      },
+      {
+        "group": "Oujda",
+        "n": 264,
+        "mae": 2.3834287194325543,
+        "contribution_mae": 0.12584503638603886,
+        "pct_total_error": 4.207679803864275,
+        "top50": 0,
+        "mean_signed_error": 0.325502860368452
+      },
+      {
+        "group": "Rabat",
+        "n": 748,
+        "mae": 3.351614340772592,
+        "contribution_mae": 0.5014015053795798,
+        "pct_total_error": 16.764562579496815,
+        "top50": 10,
+        "mean_signed_error": 1.0444685084997514
+      },
+      {
+        "group": "Tanger",
+        "n": 512,
+        "mae": 2.6817135059508863,
+        "contribution_mae": 0.2746074630093708,
+        "pct_total_error": 9.18161184006079,
+        "top50": 3,
+        "mean_signed_error": 0.38376216605268626
+      },
+      {
+        "group": "Tétouan",
+        "n": 253,
+        "mae": 3.3707883644762755,
+        "contribution_mae": 0.17056189124249954,
+        "pct_total_error": 5.702805972326597,
+        "top50": 4,
+        "mean_signed_error": 1.6098995738881787
+      }
+    ],
+    "km_missing": [
+      {
+        "group": "False",
+        "n": 4184,
+        "mae": 2.4986610093874786,
+        "contribution_mae": 2.090879532655442,
+        "pct_total_error": 69.90940472916016,
+        "top50": 24,
+        "mean_signed_error": 0.7469154292562225
+      },
+      {
+        "group": "True",
+        "n": 816,
+        "mae": 5.514473221380127,
+        "contribution_mae": 0.8999620297292368,
+        "pct_total_error": 30.090595270839845,
+        "top50": 26,
+        "mean_signed_error": 1.8379179285494087
+      }
+    ],
+    "old": [
+      {
+        "group": "False",
+        "n": 3094,
+        "mae": 2.1818849594430234,
+        "contribution_mae": 1.350150412903343,
+        "pct_total_error": 45.14282634974591,
+        "top50": 8,
+        "mean_signed_error": 0.7650313491919946
+      },
+      {
+        "group": "True",
+        "n": 1906,
+        "mae": 4.30401665656174,
+        "contribution_mae": 1.6406911494813354,
+        "pct_total_error": 54.857173650254076,
+        "top50": 42,
+        "mean_signed_error": 1.1845898170536837
+      }
+    ],
+    "price_band": [
+      {
+        "group": "(136000.0, 226500.0]",
+        "n": 991,
+        "mae": 2.5123900967724935,
+        "contribution_mae": 0.49795571718030823,
+        "pct_total_error": 16.64935125427623,
+        "top50": 3,
+        "mean_signed_error": 0.843994540966933
+      },
+      {
+        "group": "(226500.0, 1871500.0]",
+        "n": 999,
+        "mae": 2.2625670242648575,
+        "contribution_mae": 0.4520608914481185,
+        "pct_total_error": 15.114839152083942,
+        "top50": 5,
+        "mean_signed_error": 0.7490398883779639
+      },
+      {
+        "group": "(44500.0, 87000.0]",
+        "n": 999,
+        "mae": 3.2236967459233634,
+        "contribution_mae": 0.6440946098354879,
+        "pct_total_error": 21.535564368776992,
+        "top50": 12,
+        "mean_signed_error": 0.9735822726427776
+      },
+      {
+        "group": "(8.499, 44500.0]",
+        "n": 1003,
+        "mae": 4.371735701141285,
+        "contribution_mae": 0.8769701816489418,
+        "pct_total_error": 29.321853510344756,
+        "top50": 24,
+        "mean_signed_error": 1.3155839281433348
+      },
+      {
+        "group": "(87000.0, 136000.0]",
+        "n": 1008,
+        "mae": 2.5781754080943564,
+        "contribution_mae": 0.5197601622718223,
+        "pct_total_error": 17.378391714518084,
+        "top50": 6,
+        "mean_signed_error": 0.7420698182724564
+      }
+    ],
+    "version_group": [
+      {
+        "group": "absente",
+        "n": 1668,
+        "mae": 3.138177008039984,
+        "contribution_mae": 1.0468958498821386,
+        "pct_total_error": 35.003387108457204,
+        "top50": 15,
+        "mean_signed_error": 0.8250553273605612
+      },
+      {
+        "group": "rare_1_9",
+        "n": 3332,
+        "mae": 2.917085402914976,
+        "contribution_mae": 1.9439457125025401,
+        "pct_total_error": 64.9966128915428,
+        "top50": 35,
+        "mean_signed_error": 0.9749828630452989
+      }
+    ],
+    "fold": [
+      {
+        "group": "1",
+        "n": 1000,
+        "mae": 3.2097552893830614,
+        "contribution_mae": 0.6419510578766123,
+        "pct_total_error": 21.463893840125966,
+        "top50": 15,
+        "mean_signed_error": 0.9448484510428261
+      },
+      {
+        "group": "2",
+        "n": 1000,
+        "mae": 2.9595168047036204,
+        "contribution_mae": 0.591903360940724,
+        "pct_total_error": 19.7905288058383,
+        "top50": 9,
+        "mean_signed_error": 0.9215040115712236
+      },
+      {
+        "group": "3",
+        "n": 1000,
+        "mae": 2.9292570708489514,
+        "contribution_mae": 0.5858514141697904,
+        "pct_total_error": 19.58817951234686,
+        "top50": 10,
+        "mean_signed_error": 1.1581087205380678
+      },
+      {
+        "group": "4",
+        "n": 1000,
+        "mae": 2.801803969329833,
+        "contribution_mae": 0.5603607938659666,
+        "pct_total_error": 18.735890289660674,
+        "top50": 9,
+        "mean_signed_error": 0.7405971819727156
+      },
+      {
+        "group": "5",
+        "n": 1000,
+        "mae": 3.053874677657927,
+        "contribution_mae": 0.6107749355315854,
+        "pct_total_error": 20.4215075520282,
+        "top50": 7,
+        "mean_signed_error": 0.8597768205795197
+      }
+    ]
+  },
+  "sha256": {
+    "data\\train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "data\\test.csv": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "research\\campagne_p45\\oof_aligned.npz": "22fcde6244e6816b4c668fc636c65220674396d5a37ba2a3ea1cc6fd1f2e78bc"
+  },
+  "notes": [
+    "Residual = actual minus prediction",
+    "Each segment family partitions the train separately",
+    "Age flag uses reg_year <= 2011; price bands are descriptive train quintiles",
+    "No test target, no new training, no confirmation partitions"
+  ]
+}

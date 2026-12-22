@@ -1,0 +1,45 @@
+{
+  "campaign": "P90",
+  "data": "official train.csv only; no external data",
+  "primary_reference": "P83-quater T4 OOF, seed 84471613",
+  "sensitivity_reference": "P83-quater T4 OOF, seed 84471614 (same observations, not independent)",
+  "outer_seed": 84471613,
+  "outer_folds": 5,
+  "inner_validation": "3-fold GroupKFold by seller_id inside each outer train",
+  "metric": "MAE of weighted conditional median",
+  "neighbor_policy": "exclude query seller from reference pool; no query target enters distance, metric, or CDF",
+  "forbidden_predictors": [
+    "id",
+    "seller_id",
+    "n_messages",
+    "discount for query"
+  ],
+  "allowed_use_seller_id": [
+    "inner grouped CV",
+    "leave-seller-out mask",
+    "paired cluster bootstrap"
+  ],
+  "diagnostic_k_values": [
+    15,
+    35,
+    75
+  ],
+  "adaptive_gaussian_bandwidth_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "metric_objective_A": "regularized nonnegative diagonal fit to continuous absolute target differences on training pairs only",
+  "metric_objective_B": "strongly regularized nonnegative diagonal selected by inner-CV MAE of the exact local weighted median",
+  "honest_tree_proximity": {
+    "n_trees": 64,
+    "structure_fraction": 0.5,
+    "min_samples_leaf": 20,
+    "split_seed": 90090
+  },
+  "confirmatory_sample_available": false,
+  "leaderboard_tuning": false,
+  "pretrained_models": false,
+  "decision_after_diagnostics": "Initial local medians triggered the preregistered stop; an explicit post-diagnostic amendment ran only two low-cost diagonal metric pilots A/B. Both lost on all 5 outer folds and seller-bootstrap CIs were negative; stopped before honest trees, Siamese, residual correction, or blending.",
+  "pilot_amendment": "SUPERVISED_METRIC_AMENDMENT.md"
+}

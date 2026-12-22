@@ -1,0 +1,6 @@
+{
+  "propensity_auc_oof": 0.8246851063214006,
+  "n_missing": 637,
+  "propensity_mean_missing": 0.34595676297357736,
+  "propensity_mean_known": 0.1218345385589553
+}

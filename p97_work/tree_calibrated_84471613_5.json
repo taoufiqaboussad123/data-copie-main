@@ -1,0 +1,246 @@
+{
+  "actions": [
+    "base",
+    "base+0.25*surrogate",
+    "base+0.5*surrogate",
+    "base+0.75*surrogate",
+    "base+1*surrogate",
+    "base+0.25*dist",
+    "base+0.5*dist",
+    "base+0.75*dist",
+    "base+1*dist",
+    "base+0.25*direct",
+    "base+0.5*direct",
+    "base+0.75*direct",
+    "base+1*direct",
+    "base+0.25*ordinal",
+    "base+0.5*ordinal",
+    "base+0.75*ordinal",
+    "base+1*ordinal",
+    "base+0.25*ordinal_focus",
+    "base+0.5*ordinal_focus",
+    "base+0.75*ordinal_focus",
+    "base+1*ordinal_focus",
+    "base+0.25*param",
+    "base+0.5*param",
+    "base+0.75*param",
+    "base+1*param",
+    "base+0.25*param_missing",
+    "base+0.5*param_missing",
+    "base+0.75*param_missing",
+    "base+1*param_missing",
+    "base+0.25*hurdle",
+    "base+0.5*hurdle",
+    "base+0.75*hurdle",
+    "base+1*hurdle",
+    "base+0.25*domain_lad",
+    "base+0.5*domain_lad",
+    "base+0.75*domain_lad",
+    "base+1*domain_lad",
+    "base+0.25*geo_kernel",
+    "base+0.5*geo_kernel",
+    "base+0.75*geo_kernel",
+    "base+1*geo_kernel",
+    "base+0.25*zero",
+    "base+0.5*zero",
+    "base+0.75*zero",
+    "base+1*zero",
+    "base+0.25*atom",
+    "base+0.5*atom",
+    "base+0.75*atom",
+    "base+1*atom",
+    "surrogate+dist",
+    "surrogate+direct",
+    "surrogate+ordinal",
+    "surrogate+ordinal_focus",
+    "surrogate+param",
+    "surrogate+param_missing",
+    "surrogate+hurdle",
+    "surrogate+domain_lad",
+    "surrogate+geo_kernel",
+    "dist+direct",
+    "dist+ordinal",
+    "dist+ordinal_focus",
+    "dist+param",
+    "dist+param_missing",
+    "dist+hurdle",
+    "dist+domain_lad",
+    "dist+geo_kernel",
+    "direct+ordinal",
+    "direct+ordinal_focus",
+    "direct+param",
+    "direct+param_missing",
+    "direct+hurdle",
+    "direct+domain_lad",
+    "direct+geo_kernel",
+    "ordinal+ordinal_focus",
+    "ordinal+param",
+    "ordinal+param_missing",
+    "ordinal+hurdle",
+    "ordinal+domain_lad",
+    "ordinal+geo_kernel",
+    "ordinal_focus+param",
+    "ordinal_focus+param_missing",
+    "ordinal_focus+hurdle",
+    "ordinal_focus+domain_lad",
+    "ordinal_focus+geo_kernel",
+    "param+param_missing",
+    "param+hurdle",
+    "param+domain_lad",
+    "param+geo_kernel",
+    "param_missing+hurdle",
+    "param_missing+domain_lad",
+    "param_missing+geo_kernel",
+    "hurdle+domain_lad",
+    "hurdle+geo_kernel",
+    "domain_lad+geo_kernel"
+  ],
+  "variants": {
+    "d0_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 87,
+        "leaf": true,
+        "mean_loss": 3.005596062722461
+      },
+      "actions": {
+        "param+geo_kernel": 1000
+      }
+    },
+    "d1_n400": {
+      "tree": {
+        "n": 4000,
+        "action": 87,
+        "leaf": false,
+        "mean_loss": 3.005596062722461,
+        "feature": "logprice",
+        "threshold": 10.489176281142036,
+        "gain": 0.06505854918142585,
+        "left": {
+          "n": 600,
+          "action": 92,
+          "leaf": true,
+          "mean_loss": 4.597335596282216
+        },
+        "right": {
+          "n": 3400,
+          "action": 87,
+          "leaf": true,
+          "mean_loss": 2.7073404881821177
+        }
+      },
+      "actions": {
+        "param+geo_kernel": 866,
+        "hurdle+geo_kernel": 134
+      }
+    },
+    "d2_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 87,
+        "leaf": false,
+        "mean_loss": 3.005596062722461,
+        "feature": "logprice",
+        "threshold": 10.489176281142036,
+        "gain": 0.06505854918142585,
+        "left": {
+          "n": 600,
+          "action": 92,
+          "leaf": true,
+          "mean_loss": 4.597335596282216
+        },
+        "right": {
+          "n": 3400,
+          "action": 87,
+          "leaf": true,
+          "mean_loss": 2.7073404881821177
+        }
+      },
+      "actions": {
+        "param+geo_kernel": 866,
+        "hurdle+geo_kernel": 134
+      }
+    },
+    "d2_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 87,
+        "leaf": false,
+        "mean_loss": 3.005596062722461,
+        "feature": "logprice",
+        "threshold": 10.489176281142036,
+        "gain": 0.06505854918142585,
+        "left": {
+          "n": 600,
+          "action": 92,
+          "leaf": true,
+          "mean_loss": 4.597335596282216
+        },
+        "right": {
+          "n": 3400,
+          "action": 87,
+          "leaf": true,
+          "mean_loss": 2.7073404881821177
+        }
+      },
+      "actions": {
+        "param+geo_kernel": 866,
+        "hurdle+geo_kernel": 134
+      }
+    },
+    "d3_n300": {
+      "tree": {
+        "n": 4000,
+        "action": 87,
+        "leaf": false,
+        "mean_loss": 3.005596062722461,
+        "feature": "logprice",
+        "threshold": 10.489176281142036,
+        "gain": 0.06505854918142585,
+        "left": {
+          "n": 600,
+          "action": 92,
+          "leaf": true,
+          "mean_loss": 4.597335596282216
+        },
+        "right": {
+          "n": 3400,
+          "action": 87,
+          "leaf": true,
+          "mean_loss": 2.7073404881821177
+        }
+      },
+      "actions": {
+        "param+geo_kernel": 866,
+        "hurdle+geo_kernel": 134
+      }
+    },
+    "d3_n500": {
+      "tree": {
+        "n": 4000,
+        "action": 87,
+        "leaf": false,
+        "mean_loss": 3.005596062722461,
+        "feature": "logprice",
+        "threshold": 10.489176281142036,
+        "gain": 0.06505854918142585,
+        "left": {
+          "n": 600,
+          "action": 92,
+          "leaf": true,
+          "mean_loss": 4.597335596282216
+        },
+        "right": {
+          "n": 3400,
+          "action": 87,
+          "leaf": true,
+          "mean_loss": 2.7073404881821177
+        }
+      },
+      "actions": {
+        "param+geo_kernel": 866,
+        "hurdle+geo_kernel": 134
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "state_engine": {
+    "overlap": {
+      "strata": 3,
+      "n": 71,
+      "mae_difference": 0.6106136917452476
+    },
+    "folds": [
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      },
+      {
+        "strata": 1,
+        "n": 11,
+        "mae_difference": -1.461241733990153
+      },
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      },
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      },
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      }
+    ]
+  },
+  "state_doors": {
+    "overlap": {
+      "strata": 52,
+      "n": 1223,
+      "mae_difference": 0.39352320204729896
+    },
+    "folds": [
+      {
+        "strata": 7,
+        "n": 62,
+        "mae_difference": -0.24061296114656358
+      },
+      {
+        "strata": 4,
+        "n": 41,
+        "mae_difference": -1.598945267345437
+      },
+      {
+        "strata": 6,
+        "n": 53,
+        "mae_difference": 0.832902966476731
+      },
+      {
+        "strata": 6,
+        "n": 55,
+        "mae_difference": -0.4699404208838568
+      },
+      {
+        "strata": 3,
+        "n": 38,
+        "mae_difference": -0.2094165462760373
+      }
+    ]
+  },
+  "state_fuel": {
+    "overlap": {
+      "strata": 0,
+      "n": 0,
+      "mae_difference": null
+    },
+    "folds": [
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      },
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      },
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      },
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      },
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      }
+    ]
+  },
+  "state_gear": {
+    "overlap": {
+      "strata": 20,
+      "n": 326,
+      "mae_difference": 0.6489979721228497
+    },
+    "folds": [
+      {
+        "strata": 1,
+        "n": 6,
+        "mae_difference": -0.6384381144071115
+      },
+      {
+        "strata": 1,
+        "n": 6,
+        "mae_difference": -1.5161456814538437
+      },
+      {
+        "strata": 2,
+        "n": 18,
+        "mae_difference": 1.1617743771466789
+      },
+      {
+        "strata": 0,
+        "n": 0,
+        "mae_difference": null
+      },
+      {
+        "strata": 1,
+        "n": 7,
+        "mae_difference": 1.2202045231808683
+      }
+    ]
+  }
+}

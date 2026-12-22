@@ -1,0 +1,9 @@
+# P49 · Temps et voisinage géographique
+
+Utiliser les cinq plis 220319 et les OOF S9/S11 archivées. Les partitions de confirmation restent préservées. P37 avait examiné les effets marginaux du mois et du jour. P41 avait comparé des mois pour les vendeurs. P15 incluait les champs temporels dans une politique. P43–P48 ont étudié la géographie.
+
+Dans chaque train externe, réaliser un diagnostic interne à trois plis, graine 490049. Pour mois, jour et tranche horaire de quatre heures, estimer une moyenne par ville, type de vendeur et catégorie temporelle, rétrécie vers la moyenne ville–vendeur avec 30 observations fictives. Comparer la MAE à la médiane ville–vendeur avec une correction de 25 % de l’écart de moyenne. Retenir une famille si le gain interne moyen est positif et au moins deux plis internes sur trois sont favorables.
+
+Pour le voisinage temporel, comparer en interne la moyenne locale uniforme à la moyenne pondérée par 2 pour chaque égalité de mois, jour ou tranche horaire. Employer les 20 voisins géographiques les plus proches à moins de 0,04°, même ville et autre vendeur. La prédiction diagnostique est la moyenne de ville augmentée de 0,5 × n/(n+5) fois l’écart de moyenne locale. Appliquer la même règle de sélection interne.
+
+Sur le pli externe, ajouter à S11 uniquement les corrections des familles retenues en interne. Pour le temps, utiliser le décalage fixe décrit ci-dessus. Pour le voisinage temporel, ajouter à S11 la différence entre corrections pondérée et uniforme. Comparer chaque famille séparément à S11. Bornes [0,100], prix fermes inchangés. Aucun ajustement des poids. Rapporter MAE, plis, segments et bootstrap vendeur de 5 000 tirages. Évaluation exploratoire après réutilisation des plis. CPU limité à la moitié des processeurs accessibles, budget 10 minutes.

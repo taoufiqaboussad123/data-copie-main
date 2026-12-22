@@ -1,0 +1,142 @@
+{
+  "experiment": "P20-A Ridge decomposition of decote_net auxiliary",
+  "seed": 170319,
+  "folds": 5,
+  "train_sha256": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+  "reserved_splits_used": [],
+  "external_data": false,
+  "pretrained_models": false,
+  "submission_created": false,
+  "git_operations": false,
+  "elapsed_seconds": 836.5136704000033,
+  "fold_seconds": [
+    144.55001439999614,
+    181.13240750000114,
+    146.09654050000245,
+    163.47365210000135,
+    200.79992610000772
+  ],
+  "s5_witness": "canonical historical S5 runner on every outer fold",
+  "identity_tolerance": 0.001,
+  "identity_checks": [
+    {
+      "fold": 5,
+      "variant": "S5_Gnet_plus_B",
+      "identity_max_outer": 4.608155739338482e-05,
+      "identity_max_inner": 2.4972944419679455e-05
+    },
+    {
+      "fold": 5,
+      "variant": "S5_A_plus_B",
+      "identity_max_outer": 4.608155739338482e-05,
+      "identity_max_inner": 2.4972944419679455e-05
+    }
+  ],
+  "scores": {
+    "S5_Gnet": {
+      "mae": 3.2032524204118276,
+      "fold_mae": [
+        3.1465525693404053,
+        3.115018648925433,
+        3.3576439917640726,
+        3.1372184236774467,
+        3.2598284683517806
+      ]
+    },
+    "S5_Gnet_plus_B": {
+      "mae": 3.188822198261898,
+      "fold_mae": [
+        3.1462842477720305,
+        3.0917787296558217,
+        3.289018220789881,
+        3.1769385437040736,
+        3.240091249387684
+      ]
+    },
+    "S5_A_plus_B": {
+      "mae": 3.181352551323258,
+      "fold_mae": [
+        3.115730315429185,
+        3.085349062705848,
+        3.3281445734793498,
+        3.1650541507843517,
+        3.212484654217555
+      ]
+    },
+    "S6_rank2": {
+      "mae": 3.221601649832314,
+      "fold_mae": [
+        3.1193880721645604,
+        3.1227697511554084,
+        3.3821761962471117,
+        3.212768212175217,
+        3.270906017419272
+      ]
+    },
+    "P12_50_50": {
+      "mae": 3.191552051756869,
+      "fold_mae": [
+        3.110255745137984,
+        3.105814902304588,
+        3.3400832109219354,
+        3.1548426037768684,
+        3.246763796642972
+      ]
+    }
+  },
+  "gains_vs_p12_bootstrap": {
+    "S5_Gnet_plus_B_vs_P12": {
+      "gain": 0.0027298534949714453,
+      "ci95_percentile": [
+        -0.029566393034400826,
+        0.033111501524515044
+      ],
+      "ci95_simultaneous_max_abs": [
+        -0.033515218172915064,
+        0.03897492516285795
+      ]
+    },
+    "S5_A_plus_B_vs_P12": {
+      "gain": 0.010199500433611605,
+      "ci95_percentile": [
+        -0.02507912723972847,
+        0.04206145243525826
+      ],
+      "ci95_simultaneous_max_abs": [
+        -0.0260455712342749,
+        0.04644457210149811
+      ]
+    }
+  },
+  "gains_vs_s5_bootstrap": {
+    "Gnet_plus_B": {
+      "gain": 0.014430222149929452,
+      "ci95_percentile": [
+        -0.017360700595828938,
+        0.04452395301569336
+      ],
+      "ci95_simultaneous_max_abs": [
+        -0.022884244536577357,
+        0.05174468883643626
+      ]
+    },
+    "A_plus_B": {
+      "gain": 0.02189986908856961,
+      "ci95_percentile": [
+        -0.014550287056705467,
+        0.055634147428590394
+      ],
+      "ci95_simultaneous_max_abs": [
+        -0.015414597597937198,
+        0.05921433577507641
+      ]
+    }
+  },
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 200319,
+    "cluster": "seller_id",
+    "multiple_comparison": "simultaneous max absolute centered deviation across two candidate contrasts"
+  },
+  "interpretation_note": "Auxiliary value-estimation error is not evidence that intrinsic value was recovered."
+}

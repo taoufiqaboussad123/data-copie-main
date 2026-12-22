@@ -1,0 +1,19 @@
+{
+  "sha256": {
+    "data/train.csv": "a9a51a3cd9088a077227bf3af4543fbcf6af9221d822b3696ac81aedcacbeab0",
+    "data/test.csv": "16fb354440f41216043d00b0fd4933fba2c4533d6dee06e96350363db2b90241",
+    "research/campagne_p83_quater/run.py": "4f3c3437f4545b42944cfb21d71d12ff80b1eac891a222efa9a446dadef38156",
+    "research/campagne_p83_quater_reprise/fold_84471613_1.npz": "18aa48dbf97a89271193d45a64406bfce52bad7eca135e41920e97758d9068b7",
+    "research/campagne_p83_quater_reprise/fold_84471613_2.npz": "84eaa3868059c0e38a6c57840ef7930444b629f32bf9e7b34be6f502881b7e2e",
+    "research/campagne_p83_quater_reprise/fold_84471613_3.npz": "2c5273a3e68d7f80d7315ca2e77b1ffa78229e1a58ec274f26d150f3a47f80b0",
+    "research/campagne_p83_quater_reprise/fold_84471613_4.npz": "ca1cb6efedfb17b0caa6ce80d335c756867e3e45186bd7accbc1ffc5f3d9af56",
+    "research/campagne_p83_quater_reprise/fold_84471613_5.npz": "150268ffd88fe043f974b2b4d196a7424b13b82096b7af17c9ce96466ecb2d1f",
+    "research/campagne_p89/config.json": "79b6dc5bbc5465b23aa74142e813f6e44c4d4df70bc1c441ba1febf99c98913f",
+    "research/campagne_p89/discover_target.py": "aafa3d34b7de1fd791c7051fcaf1617fdf0a391685a99d735c081410c78e43a7",
+    "research/campagne_p89/symbolic_quantile_pilot_v2.py": "9c6a0c9aa1f020f8ac79361d7e69e47c3fd17ad844ffab4851c973a5ebab35a4"
+  },
+  "validation_seed": 84471613,
+  "validation_folds": 5,
+  "n_rows": 5000,
+  "note": "v2 follows documented protocol amendment and is post-discovery; original P83 inputs are read-only."
+}

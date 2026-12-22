@@ -1,0 +1,123 @@
+{
+  "split_results": [
+    {
+      "folds": [
+        1,
+        2
+      ],
+      "sellers": 52,
+      "ads": 1089,
+      "mean": {
+        "pearson": 0.06443403206388479,
+        "spearman": -0.016221292580893023,
+        "median_abs_difference": 0.166520369048417
+      },
+      "median": {
+        "pearson": 0.08563885908305105,
+        "spearman": -0.008366771962776402,
+        "median_abs_difference": 0.20352868587377948
+      },
+      "shrink_zero": {
+        "pearson": 0.1375279715724915,
+        "spearman": 0.04934687953555879,
+        "median_abs_difference": 0.07648781773777223
+      }
+    },
+    {
+      "folds": [
+        2,
+        3
+      ],
+      "sellers": 52,
+      "ads": 1086,
+      "mean": {
+        "pearson": -0.04785406599667067,
+        "spearman": -0.05873815418765474,
+        "median_abs_difference": 0.1708793741476604
+      },
+      "median": {
+        "pearson": -0.02741654556623266,
+        "spearman": -0.013147784512934345,
+        "median_abs_difference": 0.1318412621136953
+      },
+      "shrink_zero": {
+        "pearson": 0.007815022765699372,
+        "spearman": -0.05771365149833518,
+        "median_abs_difference": 0.06554715499932423
+      }
+    },
+    {
+      "folds": [
+        3,
+        4
+      ],
+      "sellers": 51,
+      "ads": 1076,
+      "mean": {
+        "pearson": -0.01094152741519924,
+        "spearman": -0.041085972850678734,
+        "median_abs_difference": 0.1852016639327487
+      },
+      "median": {
+        "pearson": 0.0197116204388081,
+        "spearman": -0.0669683257918552,
+        "median_abs_difference": 0.21251360473655456
+      },
+      "shrink_zero": {
+        "pearson": 0.0019883576829583353,
+        "spearman": -0.018099547511312215,
+        "median_abs_difference": 0.07378962539526335
+      }
+    },
+    {
+      "folds": [
+        4,
+        5
+      ],
+      "sellers": 50,
+      "ads": 1068,
+      "mean": {
+        "pearson": -0.10811962600370399,
+        "spearman": -0.07169267707082833,
+        "median_abs_difference": 0.1736505442899688
+      },
+      "median": {
+        "pearson": -0.031006170032804325,
+        "spearman": -0.017623049219687877,
+        "median_abs_difference": 0.1716336308423494
+      },
+      "shrink_zero": {
+        "pearson": 0.040033980238007416,
+        "spearman": 0.022232893157262904,
+        "median_abs_difference": 0.06827616426807291
+      }
+    },
+    {
+      "folds": [
+        5,
+        1
+      ],
+      "sellers": 53,
+      "ads": 1094,
+      "mean": {
+        "pearson": -0.11635263114804716,
+        "spearman": -0.1551362683438155,
+        "median_abs_difference": 0.21507223371779416
+      },
+      "median": {
+        "pearson": -0.10326417938850577,
+        "spearman": -0.2171423963876794,
+        "median_abs_difference": 0.22333292753611467
+      },
+      "shrink_zero": {
+        "pearson": -0.043927038188324025,
+        "spearman": -0.09595226576358651,
+        "median_abs_difference": 0.08794446328682085
+      }
+    }
+  ],
+  "n": 1435,
+  "sellers": 129,
+  "between_variance_fraction": 0.08059490473885722,
+  "note": "Comparaisons descriptives à poids égal par vendeur, au moins 3 annonces de chaque côté. Les cinq découpages se recouvrent. Références de marché hors vendeur et hors pli ; pas de cible dans les écarts."
+}
